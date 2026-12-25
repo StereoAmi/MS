@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#08152a">
-<title>借我九秒 ｜ 一年的時間・撿手機模擬器</title>
+<title>借我九秒 ｜ 日常與餘溫・撿手機模擬器 V5</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","PingFang SC","Microsoft JhengHei","Noto Sans CJK TC",Arial,sans-serif;--mut:#85858e;--blue:#0677ed;--line:#dfdfe4;--paper:#f3f3f8;color:#151518;font-size:16px}
@@ -50,6 +50,10 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .recicon{display:grid;place-items:center;background:#fce0de;color:#ef4244;border-radius:10px;width:43px;height:43px;flex:none}.recicon.big{width:78px;height:78px;margin:0 auto 18px;border-radius:22px}.recicon.big svg{width:38px;height:38px}.altPlayer{padding-bottom:12px!important}.smallcopy{font-size:.79rem;margin:14px auto 0;text-align:center}.transcript{background:#fff;border-radius:17px;padding:16px;margin:12px 14px 18px}.transcript h2{margin:0 0 12px;font-size:1.02rem}.transcriptline{padding:8px 6px;color:#474952;line-height:1.75;border-radius:8px;transition:background .18s}.transcriptline.readNow{background:#ffe8d7;color:#222;font-weight:550}
 .attachmentLink{display:block;background:#f4f2ec;border-radius:13px;color:#926500;margin-top:24px;padding:14px 12px;width:100%;text-align:left}.paper p{overflow-wrap:anywhere;font-size:1.02rem;line-height:1.93}.paper .scroll{padding-bottom:36px}.notecell b{white-space:normal}.photo .picture{height:45cqh;min-height:34cqh}.caption{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:360px){.chatbase{padding-left:5px;padding-right:5px}.home{gap:2cqh}.app{font-size:.76rem}}
+</style><style>
+.extraApps{margin-top:-.6cqh}.fileglyph{width:42px;height:50px;display:grid;place-items:center;background:linear-gradient(135deg,#edf7ff,#d7edff);color:#217cc0;border-radius:9px;font-size:1.6rem;flex:none}
+.filedetail{background:#dbe3e7}.filepaper{background:#fff;padding:22px 18px;margin:8px 0 20px;border-radius:4px;box-shadow:0 4px 15px #132e4519;min-height:60cqh;overflow-wrap:anywhere}.fileheader{display:flex;align-items:center;gap:10px;border-bottom:1px solid #dbe3ea;padding-bottom:17px}.fileheader h1{font-size:1.42rem;margin:4px 0 0!important}.filebig{width:40px;display:grid;place-items:center;color:#28769c;font-size:2rem;flex:none}.filedate{color:#767d89;font-size:.82rem;margin:16px 0}.filebody{white-space:pre-wrap;font-size:1.03rem;line-height:1.95;color:#30343c}.filestamp{border-top:1px dotted #ccd2d4;margin-top:30px;padding-top:12px;text-align:right;color:#8b959a;font-size:.75rem}.filepaper.receipt .filebody{font-family:ui-monospace,monospace}.filepaper.air{border-top:8px solid #247cae}.filepaper.draft{border-top:6px solid #97bb98}.filepaper .paperpic{max-width:100%;margin-top:18px}
+@media(max-height:650px){.home{gap:1.7cqh}.extraApps{margin-top:0}}
 </style></head>
 <body>
 <noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px}</style><h1>借我九秒</h1><p>這個預覽視窗沒有啟用 JavaScript，暫時無法解鎖故事裡的手機。</p><p>請先儲存完整的 HTML 檔，再用支援 JavaScript 的瀏覽器開啟。若手機只顯示預覽，可以用電腦瀏覽器開啟同一份檔案。</p></noscript>
@@ -82,6 +86,7 @@ const btn=(act,inner,cl='',a='')=>`<button type="button" data-act="${act}" class
 function logo(type){
  let inner={
  line:'<rect width="64" height="64" fill="#06c755"/><path fill="white" d="M57 29c0-11-11-20-25-20S7 18 7 29c0 10 9 18 21 20 3 .5 2 2 1.6 5.6-.3 2.1.8 2.8 3.1 1.5C44 49 57 39 57 29Z"/><text x="32" y="34" text-anchor="middle" font-size="14" font-weight="900" font-family="Arial,sans-serif" fill="#06c755">LINE</text>',
+ files:'<rect width="64" height="64" fill="#f9fafc"/><path d="M8 20h21l5 5h22v24H8z" fill="#68bdfa"/><path d="M8 18h19l5 5h24v7H8z" fill="#2f93e3"/>',
  notes:'<rect width="64" height="19" fill="#ffc636"/><path stroke="#cdcdd0" stroke-width=".9" d="M0 30H64M0 41H64M0 52H64"/><path stroke="#aaa" stroke-dasharray="2 1" d="M0 22H64"/>',
  calls:'<rect width="64" height="64" fill="#31d654"/><path d="M18 11c-4 1-9 5-7 13 4 14 16 26 30 29 7 1 11-4 12-8 0-2-10-9-13-9-2 0-5 5-7 5-3 0-12-10-11-12 0-2 5-4 5-7 0-2-6-12-9-11Z" fill="white"/>',
  safari:'<circle cx="32" cy="32" r="29" fill="#139bfc"/><circle cx="32" cy="32" r="25" stroke="#c8eeff" stroke-width="4" stroke-dasharray=".8 2" fill="none"/><path fill="white" d="M12 52l16-24 8 8Z"/><path fill="#ff3432" d="M52 12L28 28l8 8Z"/>',
@@ -509,10 +514,358 @@ const calendarData={
 };
 
 
-const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],version:4});
-const key='nine-seconds-a-year-v4';
+// 版本 5：所有行程、訊息、情感與生活細節皆是虛構故事道具。
+const revised=[
+[
+['待辦','2026年12月24日 21:22',`☐ 洗衣精（無香）
+☐ 雞蛋
+☐ 去工作室拿外套
+☐ 記得買他上次說好吃的那種麵
+☐ 陳信宏
+
+最後一個到底誰加的？
+
+要買陳信宏去哪裡買，線上有免運嗎。`],
+['上海 22–23','2025年12月23日 02:46',`讓阿邦幫我看一下最早一班機票。
+不要先跟陳信宏說。
+
+→ 晚餐取消了。
+→ 水放床頭左邊。衣服不要讓他自己換。
+→ 手機的充電線很短，去買一條長一點的。
+
+睡著了才看到他原本還把受傷的那隻手藏在被子裡。怕我罵他嗎？
+
+靠北。
+
+我哪裡捨得。`],
+['跨年','2026年1月1日 05:18',`剛剛在車上他嫌我剝的橘子有白白的絲。說吃到嘴裡很不舒服。幫他弄乾淨他又說不餓。
+
+我自己把那顆橘子吃掉了。他大概沒看到，還閉著眼睛靠在我肩膀上。
+
+想問他今天很累嗎。才講完第一個字，他就說你回去好好睡喔。
+
+也不是生氣。
+
+只是我不想每次問他一句話，都要先想他是不是又會叫我回家。
+
+我的外套在他那邊。明天去拿。不要叫人送。`],
+['香港','2026年3月31日 03:12',`他又問我同一個問題。
+
+早上叫了酒店的早餐，蛋煎得有點硬，他用叉子戳了半天，轉過來問我要不要吃掉他盤子裡的培根。本來以為這個早上還不錯，沒想到下午排完練，他坐到我旁邊突然問我：「阿翊，你那時候真的沒有想過不要組團嗎？」
+
+我回答沒有。
+
+他說喔，然後笑了一下。
+
+明明該說的也已經說了，為什麼我看到他那麼乖地點頭，反而很想把他拉過來？
+
+我很愛我走過的這些年。有很多時候當然也很辛苦，也會想家，也有好多來不及的事。但是今天早上他把叉子伸進我盤子裡的時候，我是真的很開心啊。
+
+我不知道怎麼說才會讓他相信。
+
+晚點去買他喜歡的麵包。明天早餐不要再點同一間了。`],
+['4/20','2026年4月20日 23:48',`家裡今天很熱鬧。好多訊息要回。
+
+阿信傳了很長一段祝福，還傳了兩顆紅色愛心。回完他，他又很快地叫我不要忙著回。
+
+想問他吃過飯了沒，打到一半又被叫去拿東西。
+
+晚上回來訊息還停在那句「好好的哦」。
+
+傳：
+「你也是。」
+
+希望他看得懂是什麼意思。`],
+['柏林','2026年6月12日 02:14',`帽子那天本來是我的。他在牆邊一直弄頭髮，髮尾被風吹進嘴巴裡面，索性把帽沿拉到眼睛下面。
+
+我拍完往前走三步，他還站在原地。問他是不是要我背，他居然真的把手搭到我肩上。
+
+兩個人笑到蹲在地上。那天路邊的咖啡很苦，回去以後他還說睡不著，隔著兩張枕頭一直踢我。
+
+日期是後來他幫我補的。2015.09.26。
+
+他說這麼重要的事情怎麼可以忘記。
+
+白痴，我哪有忘記。`,2],
+['剪輯批註','2026年9月26日 01:36',`VCR 那一段：
+阿信媽媽的背影，不要切得太快。
+詠詠喊阿嬤的聲音留著。
+再長九秒。
+
+之前知道是阿信的媽媽來演，本來以為自己應該可以很平靜地看完。結果聽到那聲阿嬤，眼睛就糊掉了。
+
+沒有想過有一天可以這樣聽到。
+
+轉過頭，陳信宏也在哭，還一直捧著我拿給他的水不喝。
+
+靠北，眼睛紅成這樣還跟我說冷氣太乾。
+
+我也沒好到哪裡去。把他的手握得很緊，到走出影廳的時候才發現自己忘了放開。
+
+很想跟你講謝謝。
+
+但你要記得，你不是欠我一聲阿嬤才做這些事的。`],
+['11/28','2026年11月28日 23:58',`第一個願望，大家都平平安安。
+第二個願望，明年吉他彈得越來越好。
+
+草莓很大顆。切蛋糕的時候給他了。
+
+他問怎麼沒許第三個。還說不可以把願望浪費在吉他上，要許有點難度的。
+
+我覺得明年要再把吉他彈得更好就是很有難度的事，陳信宏你根本不懂。`],
+['客廳 03','2026年12月20日 03:12',`錄音最後九秒不要剪。
+
+那人打了個呵欠，把腳伸到我旁邊。我以為他要睡了，結果問我等一下吃什麼。
+
+要吃早餐還是晚餐都分不清楚。
+
+好久沒有看到他這麼放鬆的樣子。
+
+音檔存起來吧。不要傳群組，他一定又要說自己的聲音好難聽。`]
+],
+[
+['採買','2026年12月24日 23:32',`黑色羊毛線
+洗衣精（不要香味）
+高麗菜
+雞蛋
+尺
+給阿翊的麵要加蔥。
+
+帽子洗小了……
+不可以丟掉。
+（去找一顆跟阿翊頭一樣大的高麗菜。）`],
+['未寄出','2025年12月23日 04:08',`昨天很怕他看到我的手。
+
+其實沒有想過他會出現在那個地方。一抬頭看到溫尚翊，剛才辛辛苦苦維持住的笑容好像一下子就沒有了。
+
+回酒店以後他去拿東西，我想自己把外套脫掉。袖口卡住了，好半天也弄不下來，只好站在那裡等他回來。
+
+好丟臉哦。
+
+他幫我把袖子往外拉的時候也沒有罵我，動作好慢，讓我突然想起二十幾歲那時候出去工作，溫尚翊也會幫我整理歪掉的領口。那時候大家都很年輕，什麼都不用害怕。
+
+等他忙完，我拉住他的衣擺。
+
+其實想說好想你。
+
+可是大概一開口就要哭了。
+
+所以我就這樣拉著他，不想放手。`],
+['1月1日','2026年1月1日 06:12',`台中。
+
+新的一年第一餐是溫尚翊剝的橘子，吃了一瓣。叫他把白絲剝掉，他叫我自己去買橘子機。
+
+跨年的時候好冷，好像燈亮到最後一秒，也沒有辦法把人曬暖。阿翊趁沒人注意摸了一下我的手背。我知道他在找我的手。
+
+沒有牽好。
+
+不是不想牽。
+
+有時候我會覺得自己好貪心，想把舞臺留住，想把時間留住，又想他明明已經好累了還能陪在我旁邊。
+
+外套在門邊。不要傳訊息叫阿邦拿回去。
+
+想自己還給他。`],
+['寄不出去的信','2026年4月1日 01:02',`阿翊：
+
+早餐培根不好吃，下次不點了。
+
+有時候我真的好想問你，如果那一年沒有答應我，你會過著什麼樣的生活。你一定還是很喜歡彈吉他。也許還是會在某個我不知道的地方，抱著琴把自己弄到忘記時間，等肚子餓了才想起要吃東西。
+
+可是那樣的你，在過去的很多個晚上，是不是可以早一點回家呢。
+
+我知道你一定又要跟我說你沒有後悔，也知道你最討厭我反覆問你這些事情。可我真的不知道要怎麼把那麼多來不及的事放下。
+
+我真的好愛你哦，溫尚翊。
+
+好愛你，也好怕有一天你想到自己走過的這麼多年，會覺得好辛苦。
+
+如果你今天很累，不用急著回我這封信。
+
+……
+
+不寄了。阿翊很討厭我這種寫了一大堆字，又跟他說不用回的行為。`],
+['祝福（草稿）','2026年4月20日 21:49',`今天想到那麼久以前的事。
+
+如果可以的話，好希望家裡那些來不及見面的人也能有一次見面的機會。即使只是在電影裡面。
+
+想到一個畫面。改天先問問自己的媽媽願不願意，再問阿翊。
+
+阿翊，恭喜你。要平平安安喔。
+
+我也會好好的。（已送出祝福）`],
+['2015.09.26','2026年6月12日 03:02',`如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。
+
+那頂帽子裡面還有他的溫度。我故意把帽沿拉到眼睛前面，想看看這個人到底要走幾步才發現我不見了。
+
+三步。就三步。
+
+還很得意地說「啊你不是很會走。」
+
+靠北，我沒有眼睛要怎麼走啦！
+
+他笑起來的樣子好好看。可惜拍照的是他，我沒有拍到。
+
+過了這麼久，我還是會把手伸出去，等他自己走過來握住。`,2],
+['5525／備註','2026年9月25日 02:11',`我媽媽答應了。
+
+今天把詠詠朝那個背影喊阿嬤的段落又看了一遍。明明知道那是媽媽，是自己請她演的，卻還是在聽到那聲阿嬤的時候鼻子發酸。
+
+好想看看如果阿翊的媽媽還在，聽到詠詠這樣叫她的時候會不會笑得很開心哦。
+
+我不知道我做的這些事情對阿翊來說算不算有意義。又怕他知道我有多想彌補那麼久以前的遺憾，會生氣地說我到底在想什麼。
+
+看完影片的時候想去找他，手指已經打了幾個字。
+
+「你後不後悔……」
+
+刪掉。
+
+「阿翊，我好想你哦。」`],
+['11/28','2026年11月28日 11:52',`壽星今天許願：
+第一，大家都平平安安。
+第二，明年吉他彈得越來越好。
+
+他給我最大顆的草莓，還嫌我買的蛋糕太大。
+
+很想跟他說以後不要再許這麼笨的願望了。
+
+可是這樣的溫尚翊真的好可愛。
+
+所以我也偷偷許了一個願望。
+
+明年還要一起吃蛋糕。`],
+['客廳 03','2026年12月20日 03:19',`今天想牽他的手就牽了。想跟他說我好餓哦，就真的說出來了。
+
+拿著吉他的溫尚翊轉頭看我，說都幾點了還餓。
+
+我說那你不煮麵給我吃嗎？
+
+他把吉他放下來。去廚房路上還捏了我的臉一下。
+
+真的是好奇怪哦。
+
+明明這麼多年都在看那一雙眼睛，還是會因為他偏偏轉頭看向我而覺得好幸福。
+
+我好愛你哦，阿翊。`]
+]];
+notes.splice(0,2,...revised);
+const firstShanghai=lineMain.findIndex(r=>r[0]===''&&r[1].startsWith('2025年12月31日'));
+lineMain.splice(0,firstShanghai,
+['','2025年12月22日 · 上海'],
+[0,'阿澤說你在醫院？','21:31'],[0,'陳信宏','21:34'],[1,'沒事啦 剛剛手機放在他那邊','21:41'],[1,'你不要擔心哦','21:42'],[0,'晚一點再打給你','21:44'],
+['','2025年12月23日'],
+[1,'阿翊','00:03'],[1,'真的有一點點痛','00:04'],[1,'已收回訊息','00:04'],[0,'我知道','00:06'],[1,'你什麼時候可以來抱抱我','00:08'],[0,'開門','00:09'],
+[0,'水杯左邊 手機我放在枕頭旁邊','08:41'],[1,'你怎麼買了這麼多早餐','08:45'],[0,'不知道你能吃什麼','08:46'],[1,'阿翊買的都可以吃','08:47'],[0,'那先吃一點 不要只喝咖啡','08:48'],[1,'知道了啦溫師傅','08:50']);
+const newYear=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年1月1日');
+lineMain.splice(newYear+8,0,[1,'你外套在我這','09:12'],[0,'我晚上拿','09:16'],[1,'要不要我叫阿邦送去','09:16'],[0,'不要 我自己去','09:17'],[1,'好哦 嗯……晚餐要吃嗎','09:18'],[0,'吃啊 幹嘛問這種問題','09:18'],[1,'好耶','09:20']);
+const hk=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年3月31日');
+lineMain.splice(hk+7,0,[1,'阿翊這個蛋真的不好吃','10:31'],[0,'我剛剛也是這樣說','10:31'],[1,'你吃得比我快耶','10:32'],[0,'因為你一直講話','10:32'],[1,'不跟你講話了','10:33'],[0,'培根給你','10:33'],[1,'好耶','10:34']);
+const april=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年4月20日');
+lineMain.splice(april,0,['','2026年4月1日'],
+[1,'昨天問了很煩的問題對不起','08:13'],[0,'你怎麼還在想','08:15'],[1,'沒有啦','08:16'],[1,'阿翊我真的好愛你哦','08:17'],[0,'我也愛你啊 白痴','08:17'],[0,'你下來 早餐換一家','08:18'],[1,'好！','08:18']);
+const filmDate=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年9月25日');
+lineMain.splice(filmDate,0,['','2026年7月16日 · 休息日'],[1,'我要去買豆花','14:05'],[0,'我在等你換衣服欸','14:06'],[1,'你先幫我點！','14:07'],[0,'……你人在哪','14:08'],[1,'鏡子前面','14:09'],[0,'好 過來 我們一起去','14:09']);
+const xmas=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年12月24日');
+lineMain.splice(xmas,0,['','2026年12月23日'],[1,'阿翊阿翊','18:12'],[0,'怎樣','18:12'],[1,'你頭多大','18:13'],[0,'蛤？','18:13'],[1,'沒事','18:15'],[0,'你又幹嘛了','18:15'],[1,'什麼都沒有！','18:16']);
+band.splice(0,1,['','2025年12月22日']);
+studio[0][0][1]='2025年12月22日';
+studio[1][0][1]='2025年12月23日';
+histories[0][1][0]='2025/12/22';histories[1].at(-1)[0]='2025/12/22';
+recordings[0][0][1]='2025年12月23日 02:23';
+calendarData['2025-12-22']=[['21:31','上海 · 行程調整','file0'],['晚上','晚餐（已取消）','file1']];
+calendarData['2025-12-23']=[['上午','休息','note1']];delete calendarData['2025-12-18'];delete calendarData['2025-12-19'];
+calendarData['2026-04-01']=[['08:30','換一家早餐','chat0']];
+// Re-enactment sequence from the creator's corrected brief, not archival footage.
+for(const row of lineMain){
+ if(row[1]==='那一段可以不要剪那麼快嗎')row[1]='阿嬤那一幕可以不要剪那麼快嗎';
+ if(row[1]==='很久以前 那一段')row[1]='我媽媽的背影 詠詠喊阿嬤那裡';
+}
+for(const row of studio[0]){
+ if(row[1]==='前面那段素材有找到清楚一點的版本')row[1]='VCR 背影那段已整理好，原聲也留了';
+ if(row[1]==='要剪掉最後面嗎')row[1]='詠詠喊阿嬤之後要直接切走嗎';
+}
+for(const row of studio[1]){
+ if(row[1]==='舊影像那幾段還有留，別擔心')row[1]='妳媽媽出演那幾段和詠詠的原聲都還有留，別擔心'.replace('妳媽媽','你媽媽');
+}
+calendarData['2026-09-26']=[['全天','那一年在柏林','photo2'],['01:30','VCR 段落確認','note6']];
+histories[0][5]=['2026/09/26','影片 剪輯 如何保留原聲','不要消掉那聲阿嬤。'];
+const phoneFiles=[
+[
+['電子機票','2025年12月22日 21:49','行程確認','air',`TPE  →  SHA
+旅客：溫尚翊
+備註：請協助更動為最早可搭乘航班
+狀態：行程已調整
+
+阿邦：哥，到了跟我說一聲。
+回覆：好。先不要通知他。`],
+['晚餐預約取消通知','2025年12月22日 22:04','確認信','receipt',`預約：兩位
+靠窗座位
+狀態：已取消
+
+取消原因：臨時行程
+下次再約，記得點他之前說要吃的那一道。`],
+['香港．早餐','2026年4月1日 08:01','電子收據','receipt',`兩份吐司
+兩顆太陽蛋（不要太熟）
+熱茶 × 1
+咖啡 × 1
+
+備註：不要加冰。
+餐具：兩人份`],
+['5525 VCR 審片清單','2026年9月26日 01:12','工作檔｜未完成','list',`畫面 A　阿信媽媽出演阿翊媽媽的背影
+畫面 B　詠詠叫阿嬤
+聲音 B　保留原聲
+畫面結尾先不要急著切走
+
+備註：阿信說想讓她們在電影裡相遇。
+等他有空再一起確認。不催他。`],
+['生日蛋糕訂單','2026年11月27日 23:11','阿信轉發','receipt',`草莓蛋糕一個
+蠟燭兩支
+不需要姓名牌
+備註：不要酒味
+
+阿信：記得跟我一起吃哦！
+阿翊：到底多大啦。`]
+],
+[
+['未送出訊息','2025年12月23日 00:04','LINE 草稿','draft',`阿翊，我想你了。
+
+（已儲存，未送出。）`],
+['休息日行程','2025年12月23日 08:30','行事曆通知','list',`上午　睡覺
+晚餐　兩位
+
+原訂行程已變更。
+收到的訊息：不要自己偷偷跑去工作。
+
+回覆：好啦我有乖。`],
+['咖啡店帳單','2026年3月31日 10:28','電子收據','receipt',`烤吐司 × 2
+培根 × 1
+煎蛋 × 2
+熱美式 × 1
+
+手寫：不要再點他們的煎蛋。
+阿翊說像鞋底。`],
+['想留下的畫面','2026年4月20日 23:10','剪輯靈感','list',`想請媽媽來演一個背影。
+
+如果詠詠能在電影裡叫一聲阿嬤，就好了。
+
+先記下來。要跟家人和阿翊確認。
+不用拍正臉，不用做成很悲傷的樣子。`],
+['2015_09_26.jpg','2026年6月12日 03:02','收藏備份','photo',`柏林。帽子。三步。
+這張如果再弄不見，我要跟拍照的人生氣。`],
+['Birthday','2026年11月28日 00:00','私人提醒','draft',`買蛋糕。
+叫他許願。
+不要講太多工作。
+今天要很認真地跟怪獸說生日快樂。
+
+週年不是只有舞臺上的週年。`]
+]
+];
+
+const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],version:5});
+const key='nine-seconds-a-year-v5';
 let state=fresh();
-try{const v=JSON.parse(localStorage.getItem(key));if(v?.version===4&&[0,1].includes(v.id)&&Array.isArray(v.hearts)&&Array.isArray(v.extra))state=v}catch(e){}
+try{const v=JSON.parse(localStorage.getItem(key));if(v?.version===5&&[0,1].includes(v.id)&&Array.isArray(v.hearts)&&Array.isArray(v.extra))state=v}catch(e){}
 let id=state.id,screen='lock',light=false,tipTimer=0,routeAfterPhoto='photos',busy=false,historyOpen=-1,returnScroll={},year=2026,month=12,day=24,showInfo=false,zoomed=false,recIndex=2,recBack='player',recT=0,playing=false,timer=null,jumpDate='';
 
 const save=()=>{state.id=id;try{localStorage.setItem(key,JSON.stringify(state))}catch(e){}};
@@ -537,6 +890,7 @@ function home(){
  <div class="twin">${btn('photo'+(id?12:13),pic(id?12:13,'','照片'),'picturew','照片小工具') }
  ${btn('cal','<span class="wday">星期四</span><b>24</b><span class="wEvent">平安夜</span><small>明天 14:30　練團</small>','plan')}</div>
  <div class="row">${app('calls','電話')}${app('cal','行事曆')}${app('safari','Safari')}${app('find','尋找')}</div>
+ <div class="row extraApps">${app('files','檔案')}</div>
  <div class="grow"></div>
  ${btn('switch',ic('swap')+owners[1-id]+'的 iPhone','shortcut')}
  <div class="dock row">${app('line','LINE',!state.read[id])}${app('photos','照片')}${app('notes','備忘錄')}${app('player','語音備忘錄')}</div></div>`
@@ -545,7 +899,7 @@ function find(){
  return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','回到 23:56','','',ic('refresh')))))
 }
 function about(){
- return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、行程、文字與時間均屬虛構。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有訊息皆在故事裡收發。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
+ return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、行程、文字與時間均屬虛構。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
 }
 function linkPic(k,name,href){return `<a class="cell" target="_blank" rel="noopener noreferrer" href="${href}">${pic(k,'smallpic')}${name}</a>`}
 function reset(){return page(top('','find','返回')+scroll(`<h1>回到 23:56？</h1><p class="copy">清除這一次的閱讀記錄、故事內新增訊息及喜好項目。</p><br>${btn('wipe','重新開始','primary') }${btn('find','取消','secondary')}`))}
@@ -553,32 +907,58 @@ function reset(){return page(top('','find','返回')+scroll(`<h1>回到 23:56？
 const safe=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 
-const keywordSets=[
- [{rx:/後悔|后悔|組團|组团|樂團|乐团|虧欠|亏欠/,lines:['你怎麼又想到這個','我沒有覺得你欠我什麼啦','等一下見面再講 好不好']},
- {rx:/媽媽|妈妈|電影|电影|5525|影像/,lines:['那段舊影像我很想留下來','謝謝你記得','等可以看的時候一起去看']},
- {rx:/香港|跨年|上海|受傷|受伤|對不起|对不起|累|痛/,lines:['那時候我不知道怎麼講','我現在會慢慢跟你講了','你不要走太快 我要跟上去']},
- {rx:/吃|飯|饭|食慾|食欲|粥|麵|面/,lines:['我今天有吃飯喔','麵要加蛋']},
- {rx:/柏林|2015|帽|926|09\/26/,lines:['帽子不要丟喔','我很喜歡那一張','你再傳一次給我']},
- {rx:/吉他|願望|愿望|生日|1128/,lines:['明年要繼續彈給我聽','我也會好好過日子的']},
- {rx:/愛|爱|想你|抱|親|亲|男朋友|晚安|九秒/,lines:['我很想你','等一下要抱久一點']}],
- [{rx:/後悔|后悔|組團|组团|樂團|乐团|虧欠|亏欠/,lines:['沒有啊','我有很多想做的事','其中也有跟你一起做的事']},
- {rx:/媽媽|妈妈|電影|电影|5525|影像/,lines:['我知道你一直記得','不用想說做這些是因為你欠我','一起看電影吧']},
- {rx:/香港|跨年|上海|受傷|受伤|對不起|对不起|累|痛/,lines:['你不用每次都跟我說對不起','想我就跟我講','我會回來的']},
- {rx:/吃|飯|饭|食慾|食欲|粥|麵|面/,lines:['麵買了 加蛋','吃不完就給我']},
- {rx:/柏林|2015|帽|926|09\/26/,lines:['2015年9月26日啊','那頂帽子是我的欸','好啦 給你']},
- {rx:/吉他|願望|愿望|生日|1128/,lines:['大家都平平安安','吉他越彈越好','明年你也要許願喔']},
- {rx:/愛|爱|想你|抱|親|亲|男朋友|晚安|九秒/,lines:['在樓下了','過來抱啊']}]
-];
+// 雙向的固定反應均為虛構角色台詞。以玩家文字選擇，並非真實的訊息或真人模型。
+function pairReply(person,msg){
+ const m=msg.trim().toLowerCase().replace(/[\s，。！？、,.!?~～…♡❤❤️]/g,'');
+ const chen=person===0, simp=/爱|亲|吗|你们|觉|饭|想你了|早上好|晚安|对不起|谢谢|饿|说|没|见|后悔/.test(msg);
+ const love=simp?'我也爱你':'我也愛你';
+ const kiss=simp?'亲亲':'親親';
+ const thanks=simp?'谢谢':'謝謝';
+ let r;
+ if(/不[愛爱]你|不[愛爱]我|分手/.test(m))r=chen?['蛤？','你不要亂講啦 阿翊']:['怎麼了？','過來慢慢講'];
+ else if(/早上好/.test(m))r=['早上好',chen?'阿翊睡飽了嗎？':'醒了喔，先去吃早餐'];
+ else if(/早安|^早$|^早哦$|morning/.test(m))r=['早安',chen?'阿翊～':'起床了喔'];
+ else if(/午安|中午好|中午安/.test(m))r=['午安',chen?'肚子餓了沒':'吃飯了沒有？'];
+ else if(/晚上好|晚好/.test(m))r=['晚上好',chen?'今天還好嗎？':'晚上想吃什麼'];
+ else if(/晚安|睡[覺觉]|去睡|要睡|goodnight/.test(m))r=['晚安',chen?'阿翊，明天見哦':'睡吧，明天見'];
+ else if(/我[愛爱]你|[愛爱]你|loveu|loveyou|[愛爱]死你|最[愛爱]你/.test(m))r=[love,chen?'阿翊！要抱抱':'過來，抱一下'];
+ else if(/[愛爱]我|喜[歡欢]我/.test(m))r=[chen?(simp?'当然爱你':'當然愛你'):(simp?'爱啊，怎么会不爱':'愛啊，怎麼會不愛'),chen?'怎麼又問這個啦':'笨蛋'];
+ else if(/想你|好想|missyou/.test(m))r=[simp?'我也想你':'我也想你',chen?'你什麼時候回來':'等一下就回來'];
+ else if(/抱抱|抱我|抱一下|抱你|想抱|hug/.test(m))r=chen?['抱抱！','這次不可以太快放手']:['過來抱啊','在這裡'];
+ else if(/親親|亲亲|親我|亲我|親一下|亲一下|kiss/.test(m))r=chen?[kiss+'！','再一下']:[kiss,'夠了嗎，主唱大人'];
+ else if(/生日快[樂乐]|happybirthday/.test(m))r=[thanks,chen?'阿翊的蛋糕呢？':'今天也要開開心心'];
+ else if(/後悔|后悔|組團|组团|樂團|乐团|虧欠|亏欠/.test(m))r=chen?['阿翊……我知道你是真的在回答我','只是好想抱抱你']:['沒有啊','問一萬次也是一樣的答案'];
+ else if(/阿[嬤嬷]|[詠咏][詠咏]|媽媽|妈妈|電影|电影|5525|vcr|背影/.test(m))r=chen?['那一聲阿嬤，我想留下來','謝謝阿翊願意跟我一起看']:['謝謝你記得','不用想說這些是你欠我的'];
+ else if(/香港|跨年|上海|醫院|医院|受[傷伤]|受傷|痛|疼/.test(m))r=chen?['阿翊……現在有好很多了','你可以來抱我嗎']:['哪裡不舒服？','不要自己忍著，跟我說'];
+ else if(/對不起|对不起|抱歉/.test(m))r=chen?['不要跟我說對不起了啦','我又沒有生氣']:['笨蛋','不用對不起，慢慢講'];
+ else if(/難過|难过|哭|累|不開心|不开心|委屈/.test(m))r=chen?['好想抱著你哦','阿翊不要自己撐著啦']:['累了就休息','我陪你，其他的等一下再說'];
+ else if(/[餓饿]|肚子|吃|[飯饭]|食[慾欲]|粥|[麵面]|早餐|晚餐/.test(m))r=chen?['我想吃你煮的麵！','可以加一顆蛋嗎']:['想吃什麼','麵加蛋，還是老樣子？'];
+ else if(/咖啡|美式|拿鐵|拿铁/.test(m))r=chen?['想喝一點點啦','不會空腹喝的！']:['吃東西再喝喔','不要又只喝咖啡'];
+ else if(/帽|柏林|2015|926|09\/26/.test(m))r=chen?['帽子還在我這裡欸','我又沒有說要還你']:['那頂我的啦','好啦，給你'];
+ else if(/吉他|彈琴|弹琴|願望|愿望|1128/.test(m))r=chen?['明年還要彈給我聽哦','我會認真聽'] :['大家都平平安安','吉他也要越彈越好'];
+ else if(/九秒|錄音|录音|客廳|客厅/.test(m))r=chen?['最後那九秒不可以刪掉喔','我很喜歡']:['好啦，留給你','沒有要剪掉'];
+ else if(/在哪|[哪哪]裏|哪里|到家|回家|回來|回来/.test(m))r=chen?['在家哦','等阿翊回來']:['快到了','不要站在外面等，會冷'];
+ else if(/在[嗎吗]|^在$|^欸$|^喂$|^哈[囉啰]+$|^hi$|^hello$/.test(m))r=[simp?'在呀':'在啊',chen?'怎麼啦阿翊':'怎樣'];
+ else if(/謝謝|谢谢/.test(m))r=chen?['不客氣啦','要我幫忙還是想我？']:['謝什麼啦','自己人欸'];
+ else if(/加油|辛苦|很棒|好棒/.test(m))r=chen?['阿翊也是！','好想你哦']:['嗯 謝啦','你也很棒'];
+ else if(/阿翊|怪獸|怪兽|溫尚翊|温尚翊/.test(m))r=chen?['阿翊～','幹嘛自己叫自己啦']:['嗯？','怎麼了'];
+ else if(/阿信|陳信宏|陈信宏|貓貓|猫猫/.test(m))r=chen?['有！','怎樣呀阿翊']:['你叫自己幹嘛啦','我在'];
+ else if(/冷|下雪|下雨|小樽/.test(m))r=chen?['好冷哦','等一下把手放你口袋裡']:['圍巾戴好','手冷就給我'];
+ else if(/哈哈|笑死|白痴|笨蛋|笨笨/.test(m))r=chen?['哈哈哈哈哈','不可以笑我！']:['你又在笑什麼啦','等一下再來'];
+ else r=chen?['嗯嗯，我有看到哦','等你回來再跟我講']:['嗯，我在聽','回來慢慢講'];
+ return r;
+}
 function sendText(n,raw){
  const msg=raw.trim().slice(0,160);if(!msg)return;
  const arr=state.extra[id][n]??=[];const other=n===0?1-id:n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
- const stamp='23:57', hit=n===0?keywordSets[id].find(k=>k.rx.test(msg)):null;
- let reply=hit?hit.lines:n===0?(id?['我有看到','回來慢慢講']:['好啦 我知道了','等一下見']):n===1?['明天見啦']:n===2?['你們自己去問本人啦']:['好，收到。'];
- let rows=[[id,safe(msg),stamp],...reply.map(v=>[other,v,stamp])];
+ const stamp='23:57';
+ const reply=n===0?pairReply(id,msg):n===1?['明天見啦']:n===2?['你們自己去問本人啦']:['好，收到。'];
+ let rows=[[id,safe(msg),stamp],...reply.map(v=>[other,safe(v),stamp])];
  arr.push(...rows);
  if(n===0)(state.extra[other][0]??=[]).push(...rows);
  delete returnScroll['chat'+n];paint();
 }
+
 function conversations(){
  return [[nick[id],wall[1-id],lineMain],['五月天 (5)',5,band],['瑪莎',0,priv[id]],[id?'艾姐':'阿邦',5,studio[id]],[id?'阿哲':'艾姐',id?1:3,daily[id]]].map(([t,im,chat],n)=>[t,im,[...chat,...(state.extra[id][n]||[])]]);
 }
@@ -718,9 +1098,20 @@ function scene(){
 }
 
 
+
+function files(){
+ const cards=phoneFiles[id].map(([name,date,type,kind],n)=>btn('file'+n,'<span class="fileglyph">'+(kind==='air'?'✈':kind==='receipt'?'▤':kind==='photo'?'▧':kind==='draft'?'✉':'▥')+'</span><div class="grow"><b>'+safe(name)+'</b><small>'+safe(date)+' · '+safe(type)+'</small></div>'+ic('next'),'cell'));
+ return page(top('','home','主畫面')+scroll('<h1>檔案</h1>'+sub('我的 iPhone · 最近項目')+group(cards.join(''))+'<div class="center"><small>'+cards.length+' 個項目</small></div>'),'filesview');
+}
+function file(n){
+ const [name,date,type,kind,body]=phoneFiles[id][n];
+ const icon=kind==='air'?'✈':kind==='receipt'?'▤':kind==='draft'?'✉':'▥';
+ return page(top('預覽','files','檔案')+scroll('<article class="filepaper '+kind+'"><div class="fileheader"><span class="filebig">'+icon+'</span><div><small>'+safe(type)+'</small><h1>'+safe(name)+'</h1></div></div><div class="filedate">'+safe(date)+'</div><div class="filebody">'+safe(body)+'</div>'+(kind==='photo'?btn('photo2',pic(2,'paperpic','柏林留影'),'fullwidth'):'')+'<div class="filestamp">架空故事文件</div></article>'),'filedetail');
+}
+
 function paint(){
- const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene}[screen];
- let html=v?v():screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):home();
+ const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files}[screen];
+ let html=v?v():screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
  phone.style.setProperty('--wall',id?'var(--rabbit)':'var(--cat)');phone.classList.toggle('lamp',light);root.innerHTML=html;status();save();
  const sc=$('.scroll');
  if(screen.startsWith('chat')&&sc)sc.scrollTop=returnScroll[screen]??sc.scrollHeight;
