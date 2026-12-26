@@ -34,6 +34,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .chatlist{background:#fff}.chatlist .cell{padding:14px 0;gap:13px}.chatlist .avatar{width:55px;height:55px}.chatlist .cell b{font-size:1.03rem}.chatlist p{color:#7a7c85}.chatlist .badge{position:static;display:inline-block;text-align:center;background:#00bc53}.chat{background:#96b0d2}.chat .top{background:#9ab3d4;--accent:#192431;border-bottom:.5px solid #57719033}.messages{padding:10px 12px 12px;background:linear-gradient(#9ab3d4,#adc6df);display:flex;flex-direction:column;gap:9px}.messages>*{flex:none}.bubbleRow{display:flex;align-items:end;gap:6px}.bubbleRow.me{flex-direction:row-reverse}.bubble{position:relative;background:white;border-radius:17px;max-width:73%;padding:9px 12px;white-space:pre-line;line-height:1.45;font-size:1rem;overflow-wrap:anywhere;text-align:left}.bubbleRow.me .bubble{background:#9af07e;border-top-right-radius:5px}.bubbleRow:not(.me) .bubble{border-top-left-radius:5px}.bubbleRow .avatar{width:33px;height:33px;align-self:start}.bubbleRow small{color:#304967;font-size:.69rem;margin-bottom:2px;white-space:pre-line;text-align:right}.bubble .who{font-size:.75rem;font-weight:600;display:block;color:#4272ac;margin-bottom:3px}.when{align-self:center;padding:4px 11px;border-radius:40px;background:#405a7f61;color:white;font-size:.75rem;margin:5px 0}.bubble.image{background:transparent!important;padding:0}.bubble.image img{width:min(49cqw,192px);aspect-ratio:1;border-radius:13px}.bubble.attach{display:flex;align-items:center;gap:9px;padding:11px}.attach svg{width:30px;height:30px;background:#ffffffac;color:#304659;padding:5px;border-radius:50%}.attach div{font-weight:530;font-size:.94rem}.attach small{display:block;text-align:left;font-size:.78rem}.chatfoot{padding:9px 10px;background:white;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;font-size:.88rem;min-height:51px;width:100%;color:#294665}.appview.chat{padding-bottom:0}.chatbase{background:white;padding-bottom:var(--bot)}
  .composer{display:flex;gap:9px;align-items:center;padding:7px 12px;background:#fff;border-top:1px solid #e8e8eb}.composer input{min-width:0;flex:1;border:1px solid #e4e4e8;border-radius:20px;background:#f5f5f7;padding:9px 13px;font-size:16px;outline:none}.composer .sender{flex:none}.chatbase .draft{padding-top:3px;padding-bottom:4px}
  .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style>
 
 <style>
@@ -44,6 +45,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 @media(max-height:670px){.twin .plan small{display:none}.twin button{border-radius:17px}}
 @media(max-height:530px){.twin{display:none}.photo .picture{min-height:47cqh}.lockbase .hintbtn{padding:4px}.notify{top:57%;font-size:.9rem}}
 .sender{width:41px;height:42px;display:grid;place-items:center}.draft{gap:4px;padding-right:0}.draft span{text-align:left}.bubble.image img[alt]{object-position:50% 41%}.exitzoom{border:1px solid #fff4}.fin p{margin-bottom:.90em}.plan{overflow:hidden}.home>.grow{min-height:0}.photo .strip{display:flex;gap:4px;overscroll-behavior:contain;overflow:auto;scrollbar-width:none}.photo .strip button{flex:1;max-width:40px}.photo .strip img{max-width:100%} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style>
 
 <style>
@@ -55,22 +57,27 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 @media(max-width:355px){:root{font-size:15px}.notify{padding:11px;gap:8px}.top button{font-size:.9rem}.home{padding-left:5%;padding-right:5%}.cal strong{font-size:8cqw}.lockbase{padding:0 6%}}
 @media(prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
  .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style>
 <style>.portrait{width:92px;height:92px;border-radius:50%;margin:12px auto}.entry{width:100%;text-align:left}.fullwidth{width:100%}.entry strong{display:block}.notes{--accent:#a46b00} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style><style>
 .archivebar{padding:7px 12px 0;background:#fff}.archivebar select,#calendarMonth{background:#f1f2f6;border:1px solid #e0e1e7;border-radius:12px;padding:8px 12px;font:inherit;font-size:.83rem;color:#3a4553;max-width:100%}
 .recicon{display:grid;place-items:center;background:#fce0de;color:#ef4244;border-radius:10px;width:43px;height:43px;flex:none}.recicon.big{width:78px;height:78px;margin:0 auto 18px;border-radius:22px}.recicon.big svg{width:38px;height:38px}.altPlayer{padding-bottom:12px!important}.smallcopy{font-size:.79rem;margin:14px auto 0;text-align:center}.transcript{background:#fff;border-radius:17px;padding:16px;margin:12px 14px 18px}.transcript h2{margin:0 0 12px;font-size:1.02rem}.transcriptline{padding:8px 6px;color:#474952;line-height:1.75;border-radius:8px;transition:background .18s}.transcriptline.readNow{background:#ffe8d7;color:#222;font-weight:550}
 .attachmentLink{display:block;background:#f4f2ec;border-radius:13px;color:#926500;margin-top:24px;padding:14px 12px;width:100%;text-align:left}.paper p{overflow-wrap:anywhere;font-size:1.02rem;line-height:1.93}.paper .scroll{padding-bottom:36px}.notecell b{white-space:normal}.photo .picture{height:45cqh;min-height:34cqh}.caption{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:360px){.chatbase{padding-left:5px;padding-right:5px}.home{gap:2cqh}.app{font-size:.76rem}}
  .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style><style>
 .extraApps{margin-top:-.6cqh}.fileglyph{width:42px;height:50px;display:grid;place-items:center;background:linear-gradient(135deg,#edf7ff,#d7edff);color:#217cc0;border-radius:9px;font-size:1.6rem;flex:none}
 .filedetail{background:#dbe3e7}.filepaper{background:#fff;padding:22px 18px;margin:8px 0 20px;border-radius:4px;box-shadow:0 4px 15px #132e4519;min-height:60cqh;overflow-wrap:anywhere}.fileheader{display:flex;align-items:center;gap:10px;border-bottom:1px solid #dbe3ea;padding-bottom:17px}.fileheader h1{font-size:1.42rem;margin:4px 0 0!important}.filebig{width:40px;display:grid;place-items:center;color:#28769c;font-size:2rem;flex:none}.filedate{color:#767d89;font-size:.82rem;margin:16px 0}.filebody{white-space:pre-wrap;font-size:1.03rem;line-height:1.95;color:#30343c}.filestamp{border-top:1px dotted #ccd2d4;margin-top:30px;padding-top:12px;text-align:right;color:#8b959a;font-size:.75rem}.filepaper.receipt .filebody{font-family:ui-monospace,monospace}.filepaper.air{border-top:8px solid #247cae}.filepaper.draft{border-top:6px solid #97bb98}.filepaper .paperpic{max-width:100%;margin-top:18px}
 @media(max-height:650px){.home{gap:1.7cqh}.extraApps{margin-top:0}}
  .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style></head>
 <body>
 <noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+ .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
 </style><h1>借我九秒</h1><p>這個預覽視窗沒有啟用 JavaScript，暫時無法解鎖故事裡的手機。</p><p>請先儲存完整的 HTML 檔，再用支援 JavaScript 的瀏覽器開啟。若手機只顯示預覽，可以用電腦瀏覽器開啟同一份檔案。</p></noscript>
 <main id="phone" aria-label="借我九秒，虛構互動番外">
 <div id="screen">
@@ -1549,7 +1556,7 @@ function returnMessage(n,msg){
  const arr=state.extra[id][n]??=[],stamp=currentTime();
  arr.push([finderSpeaker,safe(msg),stamp]);
  let reply=[];
- if(p[id]===3)reply=['這部手機已經交到本人手上了，謝謝你！'];
+ if(p[id]===3)reply=[chapterState().handoff[id]==='staff'?'工作人員已收到手機，會交給本人，謝謝你！':'這部手機已經交到本人手上了，謝謝你！'];
  else if(p[id]===2)reply=['確認過了！接待桌那邊有人在等，直接過來就好。'];
  else if(p[id]===1&&isClue){
   p[id]=2;reply=['對，就是那個。謝謝你特地找一下。','我已經請他在接待桌旁等了，手機可以直接交給本人喔。'];
@@ -1565,8 +1572,8 @@ function returnMessage(n,msg){
 function returnAction(n){
  if(n!==3)return '';
  const p=returnProgress()[id];
- if(p===1)return '<div class="returnInline">'+btn('returnCalendar','查看 12/25 行事曆','secondary')+'</div>';
- if(p===2)return '<div class="returnInline">'+btn('returnDesk','前往接待桌','primary')+'</div>';
+ if(p===1)return '<div class="returnInline">'+btn('returnCalendar','查看 12/25 行事曆','secondary')+btn('returnStaffGive','交給接待人員','secondary')+'</div>';
+ if(p===2)return '<div class="returnInline">'+btn('returnDesk','前往接待桌','primary')+btn('returnStaffGive','交給接待人員','secondary')+'</div>';
  if(p===3)return '<div class="returnInline">'+btn(returnComplete()?'returnEnding':'switch',returnComplete()?'回想那一天':'查看另一部手機','secondary')+'</div>';
  return '';
 }
@@ -1578,12 +1585,12 @@ function returnDesk(){
  ?'走廊裡的人不算多。桌上的白色純真兔被一疊資料壓住了一隻耳朵。艾姐坐在接待桌後面，看到我手上的手機，朝旁邊招了招手。\n\n陳信宏推開門走出來，身上的外套還沒拉好。他低頭看了看我手裡的東西，露出一個有些不好意思的笑。\n\n「真的找到了喔？謝謝你欸。」'
  :'接待桌旁有個牛皮紙袋，一隻粉色 Gloomy 熊歪著頭坐在袋子旁邊。阿邦伸手指了指身後。\n\n溫尚翊正拿著兩杯咖啡從走廊的另一頭走過來。看見我手裡的手機，他停了一下，把其中一杯放在桌上。\n\n「喔！原來在你這裡，謝謝謝謝。」';
  return page(top('接待桌','chat3','LINE')+scroll('<article class="returnStory"><div class="returnEyebrow">北廊 · 架空場景</div><h1>終於找到你了。</h1><p>'+safe(prose)+'</p></article>'+
- btn('returnGive','把手機交給'+owners[id],'primary')+btn('home','晚點再還','secondary')));
+ btn('returnGive','把手機交給'+owners[id],'primary')+btn('returnStaffGive','交給接待人員','secondary')+btn('home','晚點再還','secondary')));
 }
 function givePhone(){
  const p=returnProgress();if(p[id]<2)return go('returnInfo');
  if(p[id]!==3){
-  p[id]=3;const c=returnStaff();
+  p[id]=3;chapterState().handoff[id]='person';const c=returnStaff();
   (state.extra[id][3]??=[]).push([c.speaker,'已經交回本人了，謝謝你幫忙。',currentTime()]);
  }
  save();go(returnComplete()?'returnEnding':'returnAfter');
@@ -1591,6 +1598,7 @@ function givePhone(){
 function returnAfter(){
  const p=returnProgress(),c=returnStaff();
  if(returnComplete())return returnEnding();
+ if(chapterState().handoff[id]==='staff')return staffAfter();
  const prose=id
  ?'陳信宏接過手機，按亮螢幕確認了一下，又抬起頭。\n\n「你有沒有……一起看到另一支手機啊？」\n\n他想了想，補充：「黑色的，桌布是一隻貓。」'
  :'溫尚翊把手機塞進外套裡，手才伸出來，就看向了走廊另一頭。\n\n「你有沒有也撿到另外一支？他剛剛還找很久。」\n\n我點了點頭。他的肩膀好像一下子鬆了下來。';
@@ -1620,13 +1628,424 @@ const returnedStory=`兩支手機都亮起來了。
 function goViewGuard(){return returnProgress()[id]===3?returnAfter():returnInfo()}
 function returnEnding(){
  if(!returnComplete())return goViewGuard();
- return page(top('歸還完成','find','返回')+scroll('<article class="returnStory endingStory"><div class="returnEyebrow">尾聲 · 架空同人故事</div><h1>物歸原主</h1><p>'+safe(returnedStory)+'</p><div class="returnEnd">兩部手機，已歸還。<br>謝謝你替他們保管這些日子。</div></article>'+btn('home','回到故事收藏','secondary')));
+ return finalChapter();
+}
+
+/* V11：所有聊天、私人文字、相簿註記與錄音轉錄為同人故事，不是本人紀錄。
+   2024–2025 跨年已公開播出阿嬤 VCR；2026 年的故事僅重看舊素材及談起緣由。 */
+notes[0][6][2]=notes[0][6][2].replace('VCR 那一段：','重看 2024–2025 跨年那段 VCR，電影版批註：').replace('之前知道是阿信的媽媽來演','那年知道是阿信的媽媽來演');
+notes[1][6][2]=notes[1][6][2].replace('我媽媽答應了。','那一年我媽媽答應來幫忙。2024–2025 跨年已經播過的畫面，今天又拿出來看。');
+phoneFiles[0][3][4]=phoneFiles[0][3][4].replace('畫面 A','舊版跨年 VCR（2024–2025），電影版保留素材。\n\n畫面 A');
+phoneFiles[1][3][0]='想留下的舊畫面';
+phoneFiles[1][3][4]='2024–2025 跨年時留下的那個背影。\n\n詠詠叫阿嬤那一聲已經有了，不用重新拍。\n\n電影版如果要再用，要跟阿翊和家人確認。\n可以留原本的聲音，別急著切走。';
+for(const a of [lineMain,...studio])for(const r of a){
+ if(typeof r[1]==='string'&&r[1].includes('我媽媽的背影 詠詠喊阿嬤那裡'))r[1]='以前跨年拍的那段，我媽媽的背影，詠詠喊阿嬤那裡';
+}
+function addStoryDay(arr,label,list){
+ const num=s=>{const m=s.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);return m?Number(m[1])*10000+Number(m[2])*100+Number(m[3]):0};
+ const target=num(label),existing=arr.findIndex(r=>r[0]===''&&num(r[1])===target);
+ if(existing>=0){let end=arr.findIndex((r,i)=>i>existing&&r[0]==='');if(end<0)end=arr.length;const combined=[...arr.slice(existing+1,end),...list].sort((a,b)=>String(a[2]||"").localeCompare(String(b[2]||"")));arr.splice(existing+1,end-existing-1,...combined);return}
+ let pos=arr.findIndex(r=>r[0]===''&&num(r[1])>target);if(pos<0)pos=arr.length;
+ arr.splice(pos,0,['',label],...list);
+}
+const mainMore=[
+['2025年12月27日 · 台中',[[0,'手還會痛嗎','11:36'],[1,'不會欸 我今天要去笑瑪莎','11:42'],[0,'你不要亂比手勢啦','11:43'],[1,'你不給我比心喔','11:45'],[0,'靠北 你吃了沒','11:45'],[1,'吃了兩口','11:46'],[0,'兩口也算吃喔','11:46']]],
+['2026年2月16日',[[0,'新年快樂','23:35'],[1,'阿翊新年快樂～','23:36'],[1,'詠詠睡了嗎','23:36'],[0,'剛睡著 剛剛跟我說等一下要起來看煙火','23:37'],[1,'哈哈哈 又睡著了哦','23:38'],[0,'她說夢裡也可以看','23:39'],[1,'好可愛','23:40']]],
+['2026年3月25日 · 香港',[[0,'終於見到你欸','11:48'],[1,'不是有一直見面嗎 視訊啦','11:49'],[0,'視訊你一半時間都是鼻孔','11:50'],[1,'靠北喔','11:50'],[0,'菠蘿包我先拿了一個','12:06'],[1,'留一口給我','12:07'],[0,'剩半個','12:07']]],
+['2026年4月22日',[[1,'剛看到你傳的照片','13:11'],[1,'手指好小喔','13:12'],[0,'對啊 哈哈','13:16'],[1,'那我下次來帶東西','13:18'],[0,'不要再買一大堆喔','13:18'],[1,'我還沒說要買什麼欸','13:19'],[0,'我還不知道你喔','13:20']]],
+['2026年5月10日 · 北京',[[1,'今天那段你還好嗎','00:18'],[0,'嗯','00:22'],[0,'你媽媽最近好嗎','00:23'],[1,'很好欸 昨天還唸我不要一直熬夜','00:24'],[0,'哈哈哈 她說得對','00:25'],[1,'下次回去一起吃飯吧','00:28'],[0,'好','00:28']]],
+['2026年5月11日',[[0,'影片我也發了','21:41'],[1,'有看到喔','21:44'],[1,'今天想吃什麼','21:44'],[0,'不要又是雞腿啦','21:45'],[1,'你不吃喔','21:45'],[0,'吃','21:46']]],
+['2026年7月3日 · 台北',[[0,'三天才回訊息喔 陳信宏','23:18'],[1,'不是在說你啦','23:18'],[0,'好啦 那你今天回幾天','23:19'],[1,'三秒','23:19'],[0,'靠北哈哈哈哈','23:20'],[1,'你現在在哪','23:20'],[0,'你後面','23:21']]],
+['2026年7月5日',[[1,'今天那個跆拳道姊姊','23:34'],[0,'我真的沒想到她會這樣講','23:35'],[1,'你剛剛都不講話了','23:36'],[0,'你自己也一樣','23:36'],[1,'想說如果是詠詠 你一定很驕傲','23:39'],[0,'她不用保護任何人啊 她快樂就好','23:42'],[1,'嗯','23:43'],[0,'我也想保護她','23:45'],[1,'我知道啊','23:46']]],
+['2026年7月8日',[[0,'今天要去哪裡哭？','23:08'],[1,'哈哈哈哈哈','23:08'],[1,'大安森林公園啦','23:09'],[0,'現在很熱喔 你自己去','23:09'],[1,'你不陪我喔','23:10'],[0,'買冰給你啦 白痴','23:11']]],
+['2026年7月12日',[[0,'我現在連這首歌是第幾次彈都不知道','16:09'],[1,'我幫你算','16:10'],[0,'免了 你先去躺一下','16:10'],[1,'好啊 你也來','16:11'],[0,'我現在去拿便當','16:12'],[1,'我一樣那個～～','16:12']]],
+['2026年7月13日 · 收官',[[1,'今天回家先睡覺 好不好','23:58'],[0,'好啊','23:58'],[1,'明天會不會覺得很奇怪','23:59'],[0,'明天就明天再說啊','23:59']]],
+['2026年7月14日',[[1,'醒了','13:27'],[0,'你今天真的不用去場館啦','13:30'],[1,'我知道啦 可是手還是習慣去拿耳機','13:31'],[0,'找我吃飯啊','13:32'],[1,'好主意','13:33']]],
+['2026年7月28日',[[0,'吉他錄好了 檔名不要又改掉','20:42'],[1,'好哦 傳我','20:43'],[0,'你那邊錄了沒','20:43'],[1,'剛錄完～','21:08'],[0,'有一個地方我留空給你','21:12'],[1,'聽到了！','21:25'],[1,'隔這麼遠還是知道你想彈什麼','21:26'],[0,'靠北又在講什麼啦','21:26']]],
+['2026年8月9日',[[1,'冰箱裡那個優格是你的嗎','15:39'],[0,'是啊','15:40'],[1,'我吃掉了','15:40'],[0,'那你問屁喔','15:41'],[1,'跟你報備嘛','15:42']]],
+['2026年9月26日 · 柏林照片',[[1,'欸 9/26','01:03'],[0,'知道啦','01:05'],[1,'十一年欸','01:06'],[0,'那頂帽子還在喔','01:08'],[1,'我今天在杭州 晚點再打給你','01:09'],[0,'好啊 你先睡','01:10'],[1,'你也是','01:10']]],
+['2026年11月28日 · 生日',[[1,'阿翊生日快樂！','00:00'],[0,'謝啦','00:01'],[1,'晚上我要去大巨蛋 先跟你說哦','00:02'],[0,'我知道啦 唱好一點','00:03'],[1,'蛋糕留給我','00:03'],[0,'想太多','00:04'],[1,'拜託啦','00:04'],[0,'好啦 留你的草莓','00:05']]],
+['2026年12月6日 · 不見不散',[[0,'生日快樂啊 陳信宏','00:00'],[1,'謝謝阿翊～～','00:01'],[1,'你今天會來嗎','00:01'],[0,'你不要管我 先唱好','00:03'],[1,'好哦','00:03'],[1,'花我看到了 一場夠嗎是怎樣','17:31'],[0,'字面意思啊哈哈','17:32'],[1,'你來了我就不緊張了','17:34'],[0,'少來啦','17:35']]],
+['2026年12月15日 · 台北大巨蛋',[[0,'耳機放錯盒了','12:08'],[1,'怎麼又是你','12:09'],[0,'很久沒拿了啊','12:09'],[1,'你看你 不是我一個人在退步','12:10'],[0,'靠北 我在練喔','12:11'],[1,'等一下一起走','12:12']]],
+['2026年12月21日 · 上海',[[1,'昨天你的手怎麼樣','11:47'],[0,'早就恢復了啦','11:48'],[1,'暖暖包要多拿兩個','11:49'],[0,'你自己穿多一點','11:50'],[1,'哦 我有','11:50'],[0,'你每次都說有','11:51']]],
+['2026年12月24日 · 舊影像',[[1,'今天又看到以前的VCR','17:46'],[0,'嗯嗯 2024跨年那段喔','17:50'],[1,'對 那時候真的很想讓詠詠叫一聲阿嬤','17:53'],[0,'我知道','17:55'],[1,'如果可以再聽一次就好了','17:56'],[0,'檔案還在啊 等你回來一起看','17:58']]]
+];
+for(const [d,v] of mainMore)addStoryDay(lineMain,d,v);
+const groupMore=[
+['2026年3月25日',[[3,'誰拿走最後一個菠蘿包','12:04'],[0,'我只有吃半個','12:05'],[1,'另一半我吃了','12:05'],[3,'你們兩個是怎樣','12:06'],[4,'還有一盒在我這','12:09'],[2,'謝謝救命','12:10']]],
+['2026年5月10日',[[2,'母親節快樂，大家記得打電話回家喔','10:01'],[3,'有打啦','10:04'],[1,'晚點唱完再打一次','10:07'],[0,'嗯','10:08'],[4,'今天大家加油','10:09']]],
+['2026年7月8日',[[3,'請問大安森林公園今年有哭泣場嗎','23:42'],[0,'你問主唱','23:43'],[1,'我有說要買票嗎','23:44'],[2,'我負責帶面紙','23:46'],[4,'哈哈哈哈','23:47']]],
+['2026年7月12日',[[3,'我剛才是不是在這裡開過演唱會','15:58'],[0,'你剛剛是夢到的啦','15:59'],[4,'再過三個小時又要飛機了','15:59'],[2,'先吃吧','16:00'],[1,'誰拿錯我的水瓶','16:01'],[3,'你先看一下你手上那瓶','16:02']]],
+['2026年7月14日',[[4,'今天可以睡到自然醒嗎','10:33'],[3,'你不要問 已經醒了','10:35'],[2,'謝謝大家喔','11:07'],[0,'辛苦了各位','11:08'],[1,'大家平安就好 先休息喔','11:12']]],
+['2026年7月28日',[[1,'吉他的檔案已經收到了','21:26'],[3,'請問我們團有新歌了嗎','21:27'],[0,'沒有啦 是翻唱','21:27'],[3,'好 我又可以睡了','21:28'],[2,'哈哈哈哈','21:29']]],
+['2026年11月28日',[[2,'團長生日快樂！','00:07'],[4,'生日快樂 平安健康','00:08'],[3,'生日快樂 今年不要把蛋糕放到明年','00:09'],[0,'哈哈哈謝謝','00:12'],[1,'生日快樂阿翊！！','00:13'],[3,'你剛剛不是私訊過了嗎','00:14'],[1,'可以再一次啊','00:15']]],
+['2026年12月6日',[[3,'祝壽星一切順利','10:06'],[2,'加油！生日快樂','10:07'],[4,'今天好好唱喔','10:08'],[0,'一場夠嗎？','10:09'],[1,'你們煩死了哈哈哈哈謝謝','10:11']]],
+['2026年12月15日',[[3,'我沒有忘記key是忘記帶腦','22:35'],[0,'很誠實喔','22:36'],[1,'所以我們明天還要不要彩排','22:37'],[2,'先吃晚餐好嗎','22:38'],[4,'大家辛苦了','22:41']]],
+['2026年12月21日',[[2,'手都還好嗎？','10:35'],[0,'好啦可以彈','10:36'],[1,'暖暖包再多準備一些','10:36'],[3,'我的頭髮才是命脈','10:38'],[0,'好了知道了哈哈哈','10:39']]]
+];
+for(const [d,v] of groupMore)addStoryDay(band,d,v);
+for(const d of [
+ ['2026年5月10日',[[0,'今天他媽媽有打電話來嗎','11:02'],[3,'你問他比較快吧','11:03'],[0,'沒事啦 想說晚點去吃飯','11:04'],[3,'吃啊 你也要吃喔','11:04']]],
+ ['2026年7月5日',[[0,'剛剛那個姊姊真的很厲害','23:55'],[3,'小朋友比我們勇敢很多','23:57'],[0,'嗯啊','23:58'],[3,'你不要回家就讓她學跆拳道喔哈哈','23:59'],[0,'靠北不會啦','23:59']]]
+])addStoryDay(priv[0],...d);
+for(const d of [
+ ['2026年7月3日',[[1,'我明明不是每次都三天才回','23:29'],[3,'你居然還記得要回喔','23:31'],[1,'你閉嘴','23:32'],[3,'欸哈哈哈','23:32']]],
+ ['2026年11月28日',[[1,'你等一下有要跟怪獸吃飯嗎','14:02'],[3,'他有家裡的安排 你要不要下班再問他','14:07'],[1,'噢好 我先去場館','14:08'],[3,'有空就吃 不用硬要今天','14:09']]],
+ ['2026年12月6日',[[1,'他真的來了欸','19:01'],[3,'我就問你現在是在驚訝什麼','19:02'],[1,'哈哈哈哈','19:03'],[3,'好好唱啦 壽星','19:04']]]
+])addStoryDay(priv[1],...d);
+for(const d of [
+ ['2026年2月16日',[[0,'詠詠睡了嗎','22:15'],[8,'還在堅持要等年到了再睡','22:16'],[0,'我晚點打回去 她如果睡了不要叫她','22:17'],[8,'好啦 你也不要太晚','22:18']]],
+ ['2026年3月27日',[[0,'今天給她的那張圖有收到嗎','12:04'],[8,'有，她說恐龍的尾巴很長','12:05'],[0,'哈哈哈 她畫的是什麼','12:05'],[8,'妳自己問她啦','12:06'],[0,'好 等彩排完打電話','12:07']]],
+ ['2026年5月10日',[[0,'我今天很想給詠詠抱一下','13:11'],[8,'她在畫畫，晚點跟你講喔','13:14'],[0,'不要叫她特地等我','13:15'],[8,'知道啦','13:15'],[0,'幫我跟她說爸爸很愛她','13:17']]],
+ ['2026年7月6日',[[0,'她如果想學什麼就讓她試試看 不一定要學琴','10:27'],[8,'你不是昨天才說要買小吉他給她','10:28'],[0,'那是玩具啦哈哈哈','10:29'],[8,'好啦 你自己去問她','10:29']]],
+ ['2026年8月21日',[[8,'她畫了一個好大的恐龍','16:22'],[0,'可以留給我嗎','16:24'],[8,'有啦 放在桌上','16:25'],[0,'不要折到喔 我去買資料夾','16:26']]],
+ ['2026年11月28日',[[8,'詠詠說要自己插蠟燭','17:09'],[0,'好啊 注意燙喔','17:10'],[8,'知道啦 生日快樂','17:11'],[0,'謝謝妳','17:12']]],
+ ['2026年12月20日',[[0,'台北還冷嗎 詠詠有穿外套嗎','16:03'],[8,'有，她還叫你不要冷','16:05'],[0,'哈哈哈 幫我親一下她','16:06'],[8,'她說你回來自己親','16:07'],[0,'好啦哈哈','16:08']]],
+ ['2026年12月24日',[[0,'她那張畫不要丟喔','21:07'],[8,'沒丟啦 你已經講第三次了','21:08'],[0,'那就好哈哈','21:09']]]
+])addStoryDay(spouseChat,...d);
+for(const d of [
+ ['2026年9月26日',[[6,'杭州今天是第一場，走位彩排再確認一下','11:01'],[1,'收到，幫我把行程裡柏林那張備份留著喔','11:04'],[6,'好，我另外存一份','11:05']]],
+ ['2026年11月28日',[[6,'今晚大巨蛋19點，流程已確認','11:32'],[1,'知道了！今天麻煩妳了','11:38'],[6,'先吃午餐喔','11:39'],[1,'好','11:39']]]
+])addStoryDay(studio[1],...d);
+for(const d of [
+ ['2026年9月26日',[[9,'Ready for tonight, bro?','17:42'],[1,'準備好了 你呢','17:43'],[9,'Let’s do it! See you backstage.','17:44']]],
+ ['2026年11月28日',[[9,'Soundcheck all good?','15:18'],[1,'好了 一起加油～','15:21'],[9,'See you on stage!','15:22']]]
+])addStoryDay(vanChat,...d);
+// 備忘錄都是架空的日常，不把公開事件解讀為私人事實。
+notes[0].push(
+ ['詠詠的畫','2026年8月21日 23:14',`她今天畫了一隻恐龍。說爸爸在恐龍旁邊，我找了半天找不到，那個黑色小點原來是我。
+
+問她為什麼爸爸這麼小，她說因為恐龍太大了啊。
+
+很合理。哈哈哈。
+
+找一個放畫的資料夾，跟吉他譜分開。以前我媽會把我的東西收得很好，我小時候還嫌她佔地方。現在想一想，靠北，我也一樣。`],
+ ['詠詠的吉他','2026年7月6日 20:49',`她坐在沙發上要我把琴給她。手太小，按不到弦，學我把頭低下來看琴頸的樣子倒是學得很像。
+
+「爸爸，你聽。」
+
+叮。
+
+「很好聽欸。」
+
+又叮了一聲。她笑得很開心，我也笑了。她想不想彈琴都好，不用很厲害。是她自己喜歡就好。
+
+那個小指甲好像太長，下次記得問她要不要剪。`],
+ ['母親節','2026年5月11日 01:23',`今天唱到那一首歌的時候，有一點想媽。
+
+想起以前回家的時候，還沒推開門就知道有人在裡面。廚房有聲音，桌上的碗不需要自己去找。
+
+現在回家換我先去找碗。詠詠有時候不肯吃飯，碗裡的青菜挑得比我小時候還乾淨。
+
+我會叫她多少吃一口，她會皺眉頭。媽以前是不是也是這樣看著我。`],
+ ['休息第一天','2026年7月14日 14:03',`睡到下午。醒來的時候摸到手機，本來要看今天的場館流程，沒有。
+
+群組裡有人說要繼續睡，有人問要不要吃飯。陳信宏傳訊息給我，說手還是習慣去拿耳機。
+
+晚點去找他吃東西吧。有人跟你一起工作了這麼久，突然不用每天起床就知道幾點會看到他，還真有點不習慣。`],
+ ['今天留一口','2026年11月28日 23:49',`女兒幫我把蠟燭插得歪歪斜斜。
+
+第一個願望，大家平平安安。
+第二個願望，明年吉他彈得越來越好。
+
+第三個不用許，明天醒來她還會在家裡叫爸爸，就夠了。
+
+冰箱裡有一塊草莓蛋糕，留給陳信宏。叫他別拿去當早餐就好。`],
+ ['備份','2026年12月23日 22:46',`要整理手機了。重複的照片好多。
+
+相簿和備忘錄那個鎖先不要改。不是生日，四個數字就好。
+
+柏林那天的日期。反正我不會忘記。
+
+整理到最後，明明同一張照片有兩三份，還是每一張都先放大看了一次。`]
+);
+notes[1].push(
+ ['三月的未完成','2026年12月24日 00:26',`3/28 記：想跟他說的話很多，講出來的卻不是自己想說的。
+
+4/20 補：有時候為一個人開心，不需要急著得到他的回應。也不用急著把每一件事情都解釋清楚。
+
+7/5 補：台上那個姊姊說要保護弟弟，阿翊突然安靜下來。那一瞬間我才想起，我曾經那麼喜歡看他笑。
+
+12/24 補：今天有話就好好講吧。不要再寫了。`],
+ ['7/3 · 鬼才回訊','2026年7月4日 00:13',`怪獸回後台第一件事就是問我三天才回訊息是怎樣。跟他說三秒好了，他還笑。
+
+有時候遠處的人只看見我打了一行字，離我最近的那個人知道我打完字之後會把手機扣在桌上。
+
+這個人也很煩。有時候根本不用傳訊息，回頭就看見他在後面。`],
+ ['跆拳道姊姊','2026年7月5日 23:57',`今天那個女孩說想保護弟弟，我一時不知道怎麼接話。身旁那個人也不太會講話了。
+
+回程路上一直想到詠詠。阿翊說她不用保護任何人，她開心就好。
+
+好像突然懂了一件事。那樣簡單的願望，其實不是每個大人都會記得。`],
+ ['兩個不同的檔案','2026年7月29日 00:39',`阿翊的檔案收到的時候，我立刻把耳機戴上。
+
+分開錄音的好處是不需要等他。壞處是我想講垃圾話的時候，只有自己的回音。
+
+中間留的空白剛剛好。都已經這麼多年了，我還是覺得他的吉他好好聽。`],
+ ['台北的雨','2026年7月13日 23:52',`原本是10號的那場，結果改來改去，今天才真的結束。聽到冠佑說不捨，才發現自己根本也沒有準備好。
+
+下次我們再見面會是什麼時候呢。大概是很普通的一天吧。去工作室寫歌，也可能只是約吃飯。
+
+如果是那樣就好了。`],
+ ['9/26','2026年9月26日 23:43',`杭州收工。回飯店才發現手機螢幕還亮著，是十一年前那天的照片。
+
+他那頂帽子到現在都還在，據說已經不讓我洗了。
+
+我傳給他一個笑臉。他也傳回來一個。沒什麼話，再過十一年也還可以這樣就好了。`,2],
+ ['生日當天','2026年12月6日 17:48',`花籃上四個字，「一場夠嗎？」
+
+靠北，這個人真的沒有要放過我。
+
+坐在休息室的椅子上，手機看了一次又一次，忽然發現今天最想聽到的不是什麼很厲害的祝福。
+
+他有來。好像就沒有剛剛那麼緊張了。`],
+ ['又看了一次舊片','2026年12月24日 18:04',`2024–2025 跨年拍好的片段。不是今年才想起來的事。
+
+那時候請媽媽幫忙，是因為想讓詠詠有一次叫阿嬤的機會。今天再想起來，才發現有好多事情不是努力就能讓它重新來過的。
+
+只是還可以留下來一些東西。
+
+阿翊說檔案還在。等回去跟他一起看。`],
+ ['手機整理','2026年12月24日 21:07',`把最近刪除鎖起來了。這個密碼不要用別人生日。
+
+四個數字。去年上海受傷那天的日期。
+
+十二月二十二日。那通只有九秒的電話，我一直沒有忘。`]
+);
+// 刪除的備忘錄建檔時間與刪除時間分開；不宣稱真實私人記錄。
+const deletedNotes=[
+ [
+ ['去年那通電話','2025年12月22日 23:48','2026年12月24日',`陳信宏的電話是突然打過來的。
+
+那天我在看手機，一直更新訊息，聽到聲音的時候還以為自己按錯了。他在電話裡說喂，接著說沒事啦。
+
+電話掛掉，螢幕上寫九秒。
+
+我盯著那兩個數字看了很久。沒有問出他在哪裡，沒有問出來還痛不痛，甚至沒有來得及跟他說我很害怕。
+
+後來他回來了，真的回來了。
+
+今年上海換他問我手冷不冷。我還跟他說可以啦。想想我也沒比他老實到哪裡去。
+
+如果再有九秒，我希望只是拿來問他早餐要吃什麼。`],
+ ['等一下再說','2026年3月28日 23:47','2026年12月24日',`今天我是真的生氣。可是一回房間還是在想，不知道他有沒有吃東西。
+
+倒了一杯水，放在桌上，沒有喝。
+
+打了幾個字，又一個一個刪掉。明天再說吧。我不希望他不知道自己為什麼要道歉。`]
+ ],
+ [
+ ['九秒','2025年12月22日 23:51','2026年12月24日',`電話裡面阿翊問我怎麼了。我說沒事。
+
+明明想跟他說的不是沒事。那個時候我最想要他在旁邊，偏偏又很怕他會因為我放下手上的事情。
+
+九秒。通話時間只有九秒。
+
+聽見他的聲音就已經有一點想哭了，趕緊掛掉，怕他聽出來。
+
+後來我問過他好多次後不後悔和我組團。他每一次都認認真真地回答，倒是我一直沒有問他，今天晚上想吃什麼。
+
+如果再借我九秒，不用解釋，不用說對不起。只想和他一起好好吃一頓飯。`],
+ ['沒有送出的祝福','2026年4月20日 18:37','2026年12月24日',`阿翊，恭喜你。
+
+這短短幾個字，刪了又打，打了又刪。今天其實好想直接去找你。可是我還想再多等一下，等自己可以很平靜地說恭喜，而不是把心裡其他的事情也一股腦塞給你。
+
+想看小朋友的照片。想看詠詠當姐姐的樣子。想知道你今天有沒有吃飽。
+
+恭喜你。真的。`],
+ ['3/28 草稿','2026年3月28日 23:58','2026年12月23日',`對不起。不是因為你不高興我才覺得自己講錯話。而是那本來就該由你和家人決定。
+
+打完這些又不知道怎麼傳出去。
+
+明明已經認識二十幾年了，好像還是需要重新學怎麼好好說話。`]
+ ]
+];
+// 相片是原有公開影像/創作者提供照片的故事副本，不捏造真實偷拍照。
+const deletedPhotos=[
+ [{asset:25,date:'2026年12月20日',removed:'2026年12月24日',title:'上海 · 舞台照片的副本',caption:'本來想放大看他。光太亮了，還是留下了另一張。'},{asset:2,date:'2015年9月26日',removed:'2026年12月24日',title:'柏林 · 重複備份',caption:'原圖還在收藏裡，這張也看了很久。'}],
+ [{asset:2,date:'2015年9月26日',removed:'2026年12月24日',title:'柏林 · 重複備份',caption:'他說帽子還在。那天的三步，我也還記得。'},{asset:22,date:'2026年12月20日',removed:'2026年12月24日',title:'上海 · 公開舞台影像副本',caption:'放大又縮小了好幾次，想看看他的手。'}]
+];
+const deletedNoteBase=notes.map(x=>x.length),deletedPhotoIds=[[],[]];
+for(let i=0;i<2;i++){
+ for(const [title,date,removed,body] of deletedNotes[i])notes[i].push([title,date,body]);
+ for(const p of deletedPhotos[i]){
+  const n=photos.length;deletedPhotoIds[i].push(n);assets[n]=assets[p.asset];if(photoSources[p.asset])photoSources[n]=photoSources[p.asset];
+  photos.push([p.date,p.title,i===0?p.caption:'',i===1?p.caption:'']);
+ }
+}
+recordings[0].push(['吉他 01','2026年7月6日 20:42',16,['〔一聲很短的弦響，接著椅子輕輕移動。〕','「爸爸，你聽！」','〔又一聲弦響。〕','「很好聽欸，再一次！」','〔笑聲。〕']],['畫畫','2026年8月21日 16:30',18,['〔紙張翻動。〕','「爸爸在哪裡？」','「這裡！」','「蛤，這麼小喔？」','〔父女笑聲。〕']]);
+recordings[1].push(['七月 · 收音確認','2026年7月28日 21:30',18,['〔耳機線碰到桌面。〕','「阿翊，檔案收到了喔。」','〔停頓。〕','「那個空白留得剛剛好。」','〔一聲笑。〕']]);
+// 補充真正存在於故事檔案中的甜蜜關鍵詞；不產生即時「本人」回覆。
+addStoryDay(lineMain,'2026年7月16日',[[0,'早上好','10:06'],[1,'早上好阿翊～～','10:07'],[1,'抱抱','10:08'],[0,'等一下見面再抱啦','10:09'],[1,'親親','10:10'],[0,'靠北 你先去吃早餐','10:11']]);
+addStoryDay(lineMain,'2026年12月23日',[[1,'阿翊','22:02'],[0,'蛤','22:03'],[1,'我愛你','22:03'],[0,'我也愛你','22:04'],[1,'哈哈哈你都不問我幹嘛突然這樣','22:04'],[0,'想講就講啊','22:05'],[1,'那我明天還要講','22:06'],[0,'可以啦','22:06']]);
+callLog[0].push(['阿信','2025/12/22 23:45','來電　9 秒','他只說沒事。我還沒來得及問。',7,0]);
+callLog[1].push(['阿翊','2025/12/22 23:45','撥出　9 秒','想聽一下他的聲音。',6,0]);
+// 公開活動：颱風後更正大巨蛋日期；補上已公開的恆星之城工作行程。
+for(let n=0;n<publicSchedule.length;n++){
+ const e=publicSchedule[n];
+ if(e.date==='2026-07-10'||e.date==='2026-07-11'){
+  const title=e.title+'（因颱風延期）';e.title=title;e.source='https://www.bin-music.com.tw/news/2468';
+  const row=calendarData[e.date].find(r=>r[2]==='public'+n);if(row)row[1]=title+' · 公開';
+ }
+}
+addPublic('2026-07-12','中午','台北大巨蛋・5525+2（7/11 延期場）','https://www.bin-music.com.tw/news/2465');
+addPublic('2026-07-13','晚上','台北大巨蛋・5525+2 收官（7/10 延期場）','https://www.bin-music.com.tw/news/2468');
+addPublic('2026-09-26','晚上','杭州・恆星之城旗艦版','https://www.bin-music.com.tw/news/2530');
+addPublic('2026-09-27','晚上','杭州・恆星之城旗艦版','https://www.bin-music.com.tw/news/2530');
+addPublic('2026-11-28','19:00','台北大巨蛋・恆星之城','https://www.bin-music.com.tw/news/2576');
+addPublic('2026-11-29','19:00','台北大巨蛋・恆星之城','https://www.bin-music.com.tw/news/2576');
+
+/* V11 · 異動可逆，保留原本的喜好及歷史。密碼僅是同人遊戲的本地解謎值。 */
+function chapterState(){
+ if(!state.chapter11){
+  const p=returnProgress();
+  state.chapter11={unlocked:[false,false],restoredNotes:[[],[]],restoredPhotos:[[],[]],keyRead:[false,false],recordHeard:false,handoff:p.map(x=>x===3?'person':null),directUnread:[null,null],legacyPair:[...(state.extra[0][0]||[])]};
+  // 舊版自動回覆留作可選的舊版存檔，現行聊天室只顯示故事與新發送訊息。
+  state.extra[0][0]=[];state.extra[1][0]=[];
+ }
+ return state.chapter11;
+}
+function visibleNote(n){return n<deletedNoteBase[id]||chapterState().restoredNotes[id].includes(n)}
+function photoRows(){return [...rows[id],...chapterState().restoredPhotos[id]].filter((n,i,a)=>a.indexOf(n)===i)}
+const deletedPins=['0926','1222'];
+let vaultKind='notes',vaultError='',vaultDigits='',archiveQuery='';
+function enterVault(kind){
+ vaultKind=kind;vaultError='';vaultDigits='';go(chapterState().unlocked[id]?'vaultList':'vaultPin');
+}
+function vaultPin(){
+ const back=vaultKind==='notes'?'notes':'photos',dots=Array.from({length:4},(_,i)=>'<i class="'+(i<vaultDigits.length?'filled':'')+'"></i>').join('');
+ return page(top('',back,'返回')+scroll('<div class="vaultLock">'+ic('lock')+'<h1>最近刪除</h1><p>輸入此裝置的四位數密碼</p><div class="vaultDots">'+dots+'</div><p class="vaultError" role="alert">'+safe(vaultError)+'</p><div class="vaultKeys">'+[1,2,3,4,5,6,7,8,9,'',0,'⌫'].map(x=>x===''?'<span></span>':btn(x==='⌫'?'vaultBack':'vaultKey'+x,x,'vaultKey',x==='⌫'?'刪除一位':'數字 '+x)).join('')+'</div><p class="copy">此為架空遊戲密碼，並非真實手機密碼。</p></div>'));
+}
+function vaultInput(d){
+ if(screen!=='vaultPin')return;
+ vaultError='';vaultDigits+=d;
+ if(vaultDigits.length===4){
+  if(vaultDigits===deletedPins[id]){chapterState().unlocked[id]=true;vaultDigits='';save();return go('vaultList')}
+  vaultDigits='';vaultError='密碼不正確，請再試一次。';
+ }
+ paint();
+}
+function vaultList(){
+ if(!chapterState().unlocked[id])return vaultPin();
+ const back=vaultKind==='notes'?'notes':'photos',ch=chapterState();
+ const items=vaultKind==='notes'?deletedNotes[id].map((r,k)=>({r,k})).filter(({k})=>!ch.restoredNotes[id].includes(deletedNoteBase[id]+k)):
+ deletedPhotos[id].map((r,k)=>({r,k})).filter(({k})=>!ch.restoredPhotos[id].includes(deletedPhotoIds[id][k]));
+ const list=vaultKind==='notes'?group(items.map(({r,k})=>cell('vaultNote'+k,r[0],r[2]+' 已刪除','notecell')).join('')):
+ '<div class="photos deletedGrid">'+items.map(({r,k})=>btn('vaultPhoto'+k,pic(deletedPhotoIds[id][k]),'',r.title)).join('')+'</div>';
+ return page(top('最近刪除',back,'返回','鎖定','vaultRelock')+scroll('<h1>最近刪除</h1>'+list+'<div class="center"><small>'+items.length+' 個項目</small></div><p class="copy">可復原至原本的'+(vaultKind==='notes'?'備忘錄':'相簿')+'；故事中的刪除日期固定，不會依現實時間清除。</p>'));
+}
+function vaultNote(k){
+ if(!chapterState().unlocked[id])return vaultPin();
+ const r=deletedNotes[id][k];if(!r)return vaultList();
+ if(k===0)chapterState().keyRead[id]=true;
+ return page(top('最近刪除','vaultList','返回')+scroll('<time>'+safe(r[1])+'</time><h1>'+safe(r[0])+'</h1><p class="copy">刪除日期　'+safe(r[2])+'</p><p>'+safe(r[3])+'</p>'+btn('restoreNote'+k,'復原備忘錄','primary')),'paper');
+}
+function vaultPhoto(k){
+ if(!chapterState().unlocked[id])return vaultPin();
+ const r=deletedPhotos[id][k];if(!r)return vaultList();
+ return page(top('最近刪除','vaultList','返回')+scroll('<div class="picture">'+pic(deletedPhotoIds[id][k],'fullpic',r.title)+'</div><div class="caption"><small>'+safe(r.title)+'　'+safe(r.date)+'</small>'+safe(r.caption)+'<p class="copy">刪除日期　'+r.removed+'<br>故事中的照片副本。</p></div>'+btn('restorePhoto'+k,'復原照片','primary')),'photo');
+}
+function restoreVault(kind,k){
+ const ch=chapterState();if(!ch.unlocked[id])return;
+ const n=kind==='notes'?deletedNoteBase[id]+k:deletedPhotoIds[id][k],a=kind==='notes'?ch.restoredNotes[id]:ch.restoredPhotos[id];
+ if(!a.includes(n))a.push(n);
+ if(kind==='notes'&&k===0)ch.keyRead[id]=true;
+ save();go(kind==='notes'?'notes':'photos');toast('已復原');
+}
+function sendPair(msg){
+ const ch=chapterState(),other=1-id,stamp=currentTime(),row=[id,safe(msg),stamp];
+ (state.extra[id][0]??=[]).push(row);
+ (state.extra[other][0]??=[]).push([...row]);
+ ch.directUnread[other]=safe(msg);state.read[other]=false;archiveQuery=msg;delete returnScroll.chat0;paint();
+}
+function normSearch(v){
+ return String(v).toLowerCase().replace(/[愛爱]/g,'愛').replace(/[還还]/g,'還').replace(/[後后]/g,'後').replace(/[悔]/g,'悔').replace(/[親亲]/g,'親').replace(/[組组]/g,'組').replace(/[團团]/g,'團').replace(/[樂乐]/g,'樂').replace(/[想]/g,'想').replace(/[嗎吗]/g,'嗎').replace(/[詠咏]/g,'詠').replace(/[媽妈]/g,'媽').replace(/[獸兽]/g,'獸').replace(/[翊]/g,'翊').replace(/[陳陈]/g,'陳').replace(/[信]/g,'信').replace(/[錄录]/g,'錄').replace(/[電話电话]/g,c=>({'電':'電','电':'電','話':'話','话':'話'}[c])).replace(/[\s。！!？?，,、～~·]/g,'');
+}
+function chatArchiveSearch(){
+ const q=normSearch(archiveQuery),aliases=/愛你|我愛你/.test(q)?['愛你','喜歡你','我也愛你']: /早上好|早安|早啊/.test(q)?['早安','早上好','早餐']: /晚安|晚安啦/.test(q)?['晚安','睡覺','睡啦']: /想你/.test(q)?['想你','想見','想你了']: /後悔/.test(q)?['後悔','組團']: /九秒|9秒/.test(q)?['九秒','9秒','00:09']:q?[q]:[];
+ const matches=t=>aliases.some(a=>normSearch(t).includes(normSearch(a))), hits=[];
+ let date='',marker=0;
+ lineMain.forEach(([a,v,time],k)=>{if(a===''){date=v;marker=k}else if(q&&matches(v))hits.push({who:names[a],v,date,time,marker})});
+ const noteHits=q?notes[id].map((r,n)=>({r,n})).filter(({r,n})=>visibleNote(n)&&matches(r[0]+' '+r[2])):[];
+ const fileHits=q?phoneFiles[id].map((r,n)=>({r,n})).filter(({r})=>matches(r[0]+' '+r[4])):[];
+ const old=chapterState().legacyPair;
+ return page(top('搜尋聊天記錄','chat0','返回')+scroll('<form class="archiveSearch" id="archiveSearchForm"><input id="archiveQuery" placeholder="搜尋舊訊息、備忘錄或草稿" value="'+safe(archiveQuery)+'" maxlength="80"><button type="submit">搜尋</button></form>'+
+ (q?sub('舊聊天')+group(hits.slice(0,70).map((h,i)=>btn('archiveJump'+h.marker,'<div class="grow"><b>'+safe(h.who)+'　'+safe(h.v)+'</b><small>'+safe(h.date)+'　'+safe(h.time)+'</small></div>'+ic('next'),'cell')).join('')||'<div class="empty">找不到相符的舊訊息</div>')+sub('備忘錄')+group(noteHits.map(({r,n})=>cell('note'+n,safe(r[0]),safe(r[1]))).join('')||'<div class="empty">沒有相符的備忘錄</div>')+sub('檔案與草稿')+group(fileHits.map(({r,n})=>cell('file'+n,safe(r[0]),safe(r[2]))).join('')||'<div class="empty">沒有相符的草稿</div>'):'<div class="empty">輸入關鍵詞，尋找已存在的故事紀錄。</div>')+
+ (old.length?btn('legacyPair','查看舊版互動存檔','secondary'):'')
+ ));
+}
+function legacyPair(){
+ return page(top('舊版互動存檔','chatArchiveSearch','返回')+scroll('<p class="copy">V10 以前的模擬對話留存，不是現在發出的訊息。</p>'+group(chapterState().legacyPair.map(([a,v,t])=>cell('chat0',safe(names[a]||'訊息')+'：'+v,safe(t||''),'')).join(''))));
+}
+function endingKind(){
+ if(!returnComplete())return null;
+ const ch=chapterState();
+ if(ch.handoff.some(x=>x==='staff'))return 'ordinary';
+ if(ch.keyRead.every(Boolean)&&ch.recordHeard)return 'true';
+ return 'hidden';
+}
+function giveViaStaff(){
+ const p=returnProgress();if(p[id]<1)return go('chat3');if(p[id]===3)return go(returnComplete()?'returnEnding':'returnAfter');
+ p[id]=3;chapterState().handoff[id]='staff';
+ (state.extra[id][3]??=[]).push([returnStaff().speaker,'手機已經收到，我會交給本人，謝謝你。',currentTime()]);
+ save();go(returnComplete()?'returnEnding':'returnAfter');
+}
+function staffAfter(){
+ return page(top('歸還完成','chat3','LINE')+scroll('<article class="returnStory"><div class="returnEyebrow">接待桌 · 架空場景</div><h1>已交給工作人員。</h1><p>他把手機收進寫著名字的信封，認真地向我道謝。我沒有再逗留。還有另一部手機，要把它也送回去。</p></article>'+btn('switch','去還另一部手機','primary')+btn('home','返回故事收藏','secondary')));
+}
+const ordinaryEnding=`工作人員在接待桌上寫下兩個名字。
+ 
+他把兩部手機收進各自的袋子，朝我笑了一下，說謝謝，會親手交給他們。
+ 
+走出門的時候天色已經暗了。隔著一扇門，裡面有人喊大家吃飯。
+ 
+我沒有再回頭。手機裡那些亮過又暗下去的照片、備忘錄和對話，終於回到了它們原本該在的地方。
+ 
+願今天之後，也都是平安的日子。`;
+const trueEnding=`我把最後一部手機放進陳信宏手裡。
+ 
+他按亮螢幕，低頭看了一會兒。溫尚翊正把那兩杯咖啡放在桌上，貼了名字的那一杯被他往陳信宏的方向推了推。
+ 
+「還好找到了。」
+ 
+陳信宏看著他，笑了一下。
+ 
+我突然想起兩篇相隔了很久、又在同一天被刪掉的備忘錄。去年十二月二十二日，他們有一通九秒的電話。兩個人都說沒事，兩個人卻都沒有來得及說出真正想說的話。
+ 
+那個時候，九秒怎麼會那麼短。
+ 
+今年十二月二十日，相同的九秒裡，沒有人在擔心電話突然掛斷。只有兩個人討論著吃什麼，一個人在笑，另一個人在罵白痴。
+ 
+原來他們真正想留住的，不是那一天能重來一次。只是希望下一個早晨，再醒過來的時候，還有一個可以問他要吃什麼的人。
+ 
+溫尚翊將外套拉好，拿起自己的手機，又看了一眼坐在椅子上的陳信宏。
+ 
+「欸，回家了啦。」
+ 
+「等我一下嘛。」
+ 
+陳信宏把最後一口咖啡喝掉，把手機塞進口袋，跟了上去。
+ 
+我沒再往前走。窗外的路燈一盞一盞亮起來，兩個背影慢慢融進人群裡。
+ 
+希望他們以後還會有很多很多個九秒。
+ 
+普通到沒有人需要特地把它錄下來的九秒。`;
+function finalChapter(){
+ const k=endingKind();if(!k)return goViewGuard();
+ const t=k==='ordinary'?'物歸原主':k==='hidden'?'不見不散':'借我九秒';
+ const body=k==='ordinary'?ordinaryEnding:k==='hidden'?returnedStory:trueEnding;
+ return page(top('歸還完成','find','返回')+scroll('<article class="returnStory endingStory"><div class="returnEyebrow">尾聲 · 架空同人故事</div><h1>'+t+'</h1><p>'+safe(body)+'</p><div class="returnEnd">兩部手機，已歸還。<br>謝謝你替他們保管這些日子。</div></article>'+btn('home','回到故事收藏','secondary')+btn('replayReturn','重新探索歸還結局','secondary')));
+}
+function replayReturn(){
+ state.returnPhone=[0,0];chapterState().handoff=[null,null];save();change(0);
 }
 
 const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],returnPhone:[0,0],version:5});
 const key='nine-seconds-a-year-v5';
 let state=fresh();
 try{const v=JSON.parse(localStorage.getItem(key));if(v?.version===5&&[0,1].includes(v.id)&&Array.isArray(v.hearts)&&Array.isArray(v.extra))state=v}catch(e){}
+chapterState();
 let id=state.id,screen='lock',light=false,tipTimer=0,routeAfterPhoto='photos',busy=false,historyOpen=-1,returnScroll={},year=2026,month=12,day=24,showInfo=false,zoomed=false,recIndex=2,recBack='player',recT=0,playing=false,timer=null,jumpDate='';
 
 const save=()=>{state.id=id;try{localStorage.setItem(key,JSON.stringify(state))}catch(e){}};
@@ -1652,7 +2071,7 @@ function status(){
  $('#bottom').setAttribute('aria-label',screen==='lock'?'解鎖':'回到主畫面')
 }
 function lock(){
- let unread=!state.read[id],contact=nick[id],message=id?'好，我快到了。':'那你快一點';
+ let unread=!state.read[id],contact=nick[id],message=chapterState().directUnread[id]||(id?'好，我快到了。':'那你快一點');
  let notify=unread?btn('chat0',`<span class="notifAvatar">${pic(id?6:7)}${logo('line')}</span><span class="notifcopy"><span class="spread"><b>${contact}</b><small>現在</small></span>${message}</span>`,'notify'):'';
  return `<div class="full sky lock ${light?'lit':''}" data-act="home"><div class="locktop">${ic('key')}<div class="date">${localDate()}</div><div class="clock">${currentTime()}</div></div>${notify}<div class="lockbase">${btn('light',ic('flash'),'circle '+(light?'on':''),'手電筒')}${btn('home','<span>'+owners[id]+'的 iPhone</span>','hintbtn','解鎖手機')}${btn('photos',ic('camera'),'circle','照片')}</div></div>`
 }
@@ -1669,10 +2088,10 @@ function home(){
  <div class="dock row">${app('line','LINE',!state.read[id])}${app('photos','照片')}${app('notes','備忘錄')}${app('player','語音備忘錄')}</div></div>`
 }
 function find(){
- return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','物歸原主','已歸還兩部手機','',ic('check')):''))))
+ return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','歸還尾聲','已歸還兩部手機','',ic('check')):''))))
 }
 function about(){
- return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
+ return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；最近刪除與密碼是虛構遊戲機關，並非本人資訊；2024–2025 跨年已公開阿嬤 VCR，2026 年僅重看舊影像。日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).filter(([k])=>!deletedPhotoIds.flat().includes(+k)).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
 }
 function linkPic(k,name,href){return `<a class="cell" target="_blank" rel="noopener noreferrer" href="${href}">${pic(k,'smallpic')}${name}</a>`}
 function reset(){return page(top('','find','返回')+scroll(`<h1>重新開始？</h1><p class="copy">清除這一次的閱讀記錄、故事內新增訊息及喜好項目。</p><br>${btn('wipe','重新開始','primary') }${btn('find','取消','secondary')}`))}
@@ -1763,7 +2182,7 @@ function greetingReply(n,msg){
 }
 
 function sendText(n,raw){
- const msg=raw.trim().slice(0,160);if(!msg)return;if(returnMessage(n,msg))return;
+ const msg=raw.trim().slice(0,160);if(!msg)return;if(n===0){sendPair(msg);if(returnStart.test(msg))toast('也可以在尋找中聯絡 '+returnStaff().contact+'。');return;}if(returnMessage(n,msg))return;
  const arr=state.extra[id][n]??=[];const other=n===0?1-id:n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
  const stamp=currentTime();let answer=greetingReply(n,msg);
  if(answer){ /* 日常問候已匹配 */ }else if(n===0)answer=pairReply(id,msg).map(v=>[other,safe(v),stamp]);
@@ -1810,7 +2229,7 @@ function line(){
 }
 function chat(n){
  const [t,photo,records]=conversations()[n];
- if(n===0)state.read[id]=true;
+ if(n===0){state.read[id]=true;chapterState().directUnread[id]=null;}
  let messages=records.map(([a,v,time],k)=>{
  if(a===''||v==='已收回訊息')return '<span class="when" data-date="'+k+'">'+(v==='已收回訊息'?(a===id?'您':names[a])+'已收回訊息':v)+'</span>';
  let me=a===id||a===finderSpeaker,idx=v.slice(1);
@@ -1822,26 +2241,28 @@ function chat(n){
 
  if(n>=0){
    const stamps=records.map(([a,v],k)=>a===''?[k,v]:null).filter(Boolean);
-   foot='<div class="archivebar"><select id="archive" aria-label="跳至聊天日期"><option value="">聊天日期 ⋯</option>'+stamps.map(([k,v])=>'<option value="'+k+'">'+safe(v)+'</option>').join('')+'</select></div>'+foot;
+   foot='<div class="archivebar"><select id="archive" aria-label="跳至聊天日期"><option value="">聊天日期 ⋯</option>'+stamps.map(([k,v])=>'<option value="'+k+'">'+safe(v)+'</option>').join('')+'</select>'+(n===0?btn('chatArchiveSearch','搜尋','archiveSearchBtn','搜尋舊訊息及草稿'):'')+'</div>'+foot;
  }
  return page(top(t+'<small>架空故事</small>','line','聊天',ic('home'),'home')+scroll(messages+returnAction(n),'messages')+'<div class="chatbase">'+foot+'</div>','chat')
 }
 
 function noteList(){
  const ns=notes[id], c=ns.map(([t,date,body],n)=>cell('note'+n,t,date+'　'+body.split('\n')[0].slice(0,16),'notecell'));
- return page(top('','home','主畫面')+scroll('<h1>備忘錄</h1>'+sub('已釘選')+group(c[0])+sub('2026年12月 – 2025年12月')+group(ns.map((x,n)=>({n,sort:x[1].match(/\d+/g).slice(0,5).map(v=>v.padStart(2,'0')).join('')})).filter(x=>x.n!==0).sort((a,b)=>b.sort.localeCompare(a.sort)).map(x=>c[x.n]).join(''))+'<div class="center"><small>'+ns.length+' 則備忘錄</small></div>'),'notes');
+ return page(top('','home','主畫面')+scroll('<h1>備忘錄</h1>'+sub('已釘選')+group(c[0])+sub('2026年12月 – 2025年12月')+group(ns.map((x,n)=>({n,sort:x[1].match(/\d+/g).slice(0,5).map(v=>v.padStart(2,'0')).join('')})).filter(x=>x.n!==0&&visibleNote(x.n)).sort((a,b)=>b.sort.localeCompare(a.sort)).map(x=>c[x.n]).join('')) +'<div class="center"><small>'+ns.filter((_,n)=>visibleNote(n)).length+' 則備忘錄</small></div>'+sub('資料夾')+group(cell('vaultNotes','最近刪除','','',ic('lock')))),'notes');
 }
 function note(n){
+ if(!visibleNote(n))return page(top('最近刪除','notes','返回')+scroll(btn('vaultNotes','開啟最近刪除','secondary')));
  const [title,date,body,photo]=notes[id][n];
  return page(top('','notes','備忘錄')+scroll('<time>'+safe(date)+'</time><h1>'+safe(title)+'</h1><p>'+safe(body)+'</p>'+(photo!==undefined?btn('photo'+photo,pic(photo,'paperpic','查看附圖'),'fullwidth'):'')+(n===8?btn('rec2','客廳 03.m4a　00:09','attachmentLink'):'')),'paper')
 }
 
 function gallery(favs=false){
- const r=rows[id].filter(n=>!favs||state.hearts[id].includes(n));
- return page(top('','home','主畫面',favs?'全部照片':'喜好項目',favs?'photos':'loved')+scroll(`<h1>${favs?'喜好項目':'照片'}</h1><div style="padding:10px 15px 14px">最近項目</div><div class="photos">${r.map(n=>btn('photo'+n,pic(n)+(state.hearts[id].includes(n)?ic('heart'):''),'',photos[n][0]+' '+photos[n][1])).join('')}</div><div class="center" style="padding:22px 0"><small>${r.length} 張照片</small></div>`,''),'gallery')
+ const r=photoRows().filter(n=>!favs||state.hearts[id].includes(n));
+ return page(top('','home','主畫面',favs?'全部照片':'喜好項目',favs?'photos':'loved')+scroll(`<h1>${favs?'喜好項目':'照片'}</h1><div style="padding:10px 15px 14px">最近項目</div><div class="photos">${r.map(n=>btn('photo'+n,pic(n)+(state.hearts[id].includes(n)?ic('heart'):''),'',photos[n][0]+' '+photos[n][1])).join('')}</div><div class="center" style="padding:22px 0"><small>${r.length} 張照片</small></div>`+(!favs?sub('工具程式')+group(cell('vaultPhotos','最近刪除','','',ic('lock'))):''),''),'gallery')
 }
-function film(){return routeAfterPhoto==='loved'?rows[id].filter(n=>state.hearts[id].includes(n)):rows[id]}
+function film(){return routeAfterPhoto==='loved'?photoRows().filter(n=>state.hearts[id].includes(n)):photoRows()}
 function photo(n){
+ if(deletedPhotoIds.flat().includes(n)&&!chapterState().restoredPhotos[id].includes(n))return page(top('最近刪除','photos','返回')+scroll(btn('vaultPhotos','開啟最近刪除','secondary')));
  const p=photos[n],fav=state.hearts[id].includes(n),credit=photoSources[n],r=film();
  let tag=fav?ic('heart'):'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="'+paths.heart+'"/></svg>';
  if(zoomed)return `<div class="full enlarged">${btn('zoom',pic(n,'','縮小'),'bigpic','縮小照片') }</div>${btn('zoom',ic('close'),'exitzoom','關閉')}`;
@@ -1878,6 +2299,7 @@ function rec(n){
 function syncRecording(){
  if(!/^rec\d+$/.test(screen)||!$('#elapsed'))return;
  const d=recordings[id][recIndex][2],lines=recordings[id][recIndex][3],fraction=recT/d;
+ if(recIndex===2&&recT>=d&&!chapterState().recordHeard){chapterState().recordHeard=true;save();}
  $('#elapsed').textContent='00:'+String(Math.floor(recT)).padStart(2,'0');
  $('.playToggle').innerHTML=ic(playing?'pause':'play');
  document.querySelectorAll('.wave i').forEach((el,i,list)=>el.classList.toggle('past',i/list.length<fraction));
@@ -1947,8 +2369,8 @@ function file(n){
 }
 
 function paint(){
- const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files,returnInfo,returnDesk,returnAfter,returnEnding}[screen];
- let html=v?v():/^public\d+$/.test(screen)?publicEvent(+screen.slice(6)):screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
+ const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files,returnInfo,returnDesk,returnAfter,returnEnding,vaultPin,vaultList,chatArchiveSearch,legacyPair}[screen];
+ let html=v?v():/^vaultNote\d+$/.test(screen)?vaultNote(+screen.slice(9)):/^vaultPhoto\d+$/.test(screen)?vaultPhoto(+screen.slice(10)):/^public\d+$/.test(screen)?publicEvent(+screen.slice(6)):screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
  phone.style.setProperty('--wall',id?'var(--rabbit)':'var(--cat)');phone.classList.toggle('lamp',light);root.innerHTML=html;status();save();
  const sc=$('.scroll');
  if(screen.startsWith('chat')&&sc)sc.scrollTop=returnScroll[screen]??sc.scrollHeight;
@@ -1974,6 +2396,16 @@ function act(a){
  if(a==='base')return go('home');
  if(a==='returnCalendar'){year=2026;month=12;day=25;return go('cal')}
  if(a==='returnGive')return givePhone();
+ if(a==='returnStaffGive')return giveViaStaff();
+ if(a==='replayReturn')return replayReturn();
+ if(a==='vaultNotes')return enterVault('notes');
+ if(a==='vaultPhotos')return enterVault('photos');
+ if(a==='vaultRelock'){chapterState().unlocked[id]=false;save();return enterVault(vaultKind)}
+ if(/^vaultKey\d$/.test(a))return vaultInput(a.slice(-1));
+ if(a==='vaultBack'){vaultDigits=vaultDigits.slice(0,-1);vaultError='';paint();return}
+ if(/^restoreNote\d+$/.test(a))return restoreVault('notes',+a.slice(11));
+ if(/^restorePhoto\d+$/.test(a))return restoreVault('photos',+a.slice(12));
+ if(/^archiveJump\d+$/.test(a)){const m=a.slice(11);go('chat0');root.querySelector('[data-date="'+m+'"]')?.scrollIntoView({block:'start'});return}
  if(a==='light'){light=!light;paint();return}
  if(a==='switch')return change(1-id);
  if(a==='wipe'){state=fresh();return change(0)}
@@ -1997,9 +2429,10 @@ phone.addEventListener('touchend',e=>{
  if(dy<-42&&Math.abs(dy)>Math.abs(dx)&&(screen==='lock'||bottom)){ignoreClick=Date.now()+325;act('base')}
  else if(!strip&&/^photo\d/.test(screen)&&Math.abs(dx)>52&&Math.abs(dx)>Math.abs(dy)){ignoreClick=Date.now()+325;photoStep(dx<0?1:-1)}
 },{passive:true});
-phone.addEventListener('submit',e=>{let f=e.target.closest('.composer');if(!f)return;e.preventDefault();sendText(+f.dataset.chat,f.querySelector('input').value)});
+phone.addEventListener('submit',e=>{if(e.target.id==='archiveSearchForm'){e.preventDefault();archiveQuery=e.target.querySelector('input').value.trim().slice(0,80);paint();return;}let f=e.target.closest('.composer');if(!f)return;e.preventDefault();sendText(+f.dataset.chat,f.querySelector('input').value)});
 phone.addEventListener('click',e=>{if(Date.now()<ignoreClick)return;let b=e.target.closest('[data-act]');if(b)act(b.dataset.act)});
 document.addEventListener('keydown',e=>{
+ if(screen==='vaultPin'&&/^[0-9]$/.test(e.key)){e.preventDefault();vaultInput(e.key);return;}if(screen==='vaultPin'&&e.key==='Backspace'){e.preventDefault();act('vaultBack');return;}
 
 
  if(screen==='lock'&&e.key==='Enter'&&!e.target.closest('button'))return act('base');
