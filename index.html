@@ -26,15 +26,15 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 #bottom{z-index:6;position:absolute;bottom:0;left:25%;height:var(--bot);width:50%;display:flex;align-items:end;padding-bottom:8px;justify-content:center}#bottom span{display:block;width:68%;height:5px;background:currentColor;border-radius:8px}
 .lock{user-select:none;text-shadow:0 1px 12px #03122c35;touch-action:pan-x;cursor:pointer}.locktop{display:flex;flex-flow:column;align-items:center;position:absolute;top:max(var(--top),7cqh);width:100%;gap:0}.locktop svg{margin-bottom:1.4cqh;width:21px;height:24px}.date{font-size:clamp(17px,5.2cqw,23px);font-weight:520}.clock{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:min(25cqw,13.6cqh);letter-spacing:-.066em;line-height:1.03;font-weight:570;transform:scaleY(1.06);margin:0 1.7cqw 0 0;font-variant-numeric:tabular-nums}
 .notify{position:absolute;top:65%;width:93%;left:3.5%;background:linear-gradient(120deg,#eef6ffb8,#e6edfacc);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);display:flex;gap:11px;align-items:center;border-radius:23px;padding:14px 15px;text-align:left;color:#111923;box-shadow:0 .5px 0 #fffc inset,0 6px 19px #0314271f;text-shadow:none}.notify img,.avatar{width:46px;height:46px;flex:none;border-radius:50%;object-position:50% 60%}.notifAvatar{position:relative;flex:none}.notifAvatar .logo{width:20px;height:20px;border-radius:5px;position:absolute;bottom:-2px;right:-2px;box-shadow:0 0 0 1px #c9d9e7}.notifcopy{flex:auto;font-size:clamp(14px,4cqw,17px);line-height:1.42}.notifcopy small{font-size:.78rem;color:#465466}.notifcopy b{font-size:1rem}.spread,.between{display:flex;justify-content:space-between;align-items:center}.lockbase{position:absolute;bottom:calc(var(--bot) + 1.6cqh);width:100%;padding:0 8%;display:flex;align-items:center;justify-content:space-between}.circle{display:grid;place-items:center;border-radius:50%;background:#11192780;border:1px solid #ffffff35;width:clamp(42px,13cqw,53px);aspect-ratio:1;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}.circle.on{background:#fff;color:#1b1c24}.hintbtn{display:flex;align-items:center;flex-direction:column;gap:5px;padding:12px 4px;font-size:.88rem;letter-spacing:.035em;font-weight:520}.hintbtn small{color:#e1e7f4;font-size:.75rem}.lit{box-shadow:0 0 100px #fff8 inset}#phone.lamp{box-shadow:0 0 0 1px #737577,0px -45px 160px 16px #fffcda8c,4px 20px 45px #000}
-.pin{background:#10244e66;backdrop-filter:blur(34px);-webkit-backdrop-filter:blur(34px);text-align:center;display:flex;align-items:center;justify-content:space-evenly;flex-direction:column;padding:var(--top) 0 var(--bot)}.pin h2{font-weight:500}.pin small{color:#edf1f9}.pinText{display:grid;justify-items:center;gap:1.4cqh}.pinText svg{margin-bottom:1cqh}.dots{display:flex;gap:24px;margin:1.4cqh auto}.dots i{display:block;width:13px;height:13px;border:1.6px solid white;border-radius:50%}.dots .hit{background:#fff}.pad{display:grid;grid-template-columns:repeat(3,min(19.7cqw,9.5cqh));gap:1.65cqh min(6cqw,3.9cqh)}.pad button{border-radius:60px;background:#eef3ff35;display:flex;flex-direction:column;justify-content:center;align-items:center;aspect-ratio:1;font-size:min(9cqw,4.8cqh);line-height:1.06;font-family:Arial,sans-serif}.pad small{font-size:10px;letter-spacing:.15em;font-weight:bold;height:1.3em;padding-top:2px}.pad button:active{background:#fff8}.pinAction{width:80%}.pinAction button{padding:10px;font-size:.94rem}.mistake{animation:shake .3s ease}@keyframes shake{25%,75%{transform:translateX(-8px)}50%{transform:translateX(8px)}}
+
 .home{padding:calc(var(--top) + 1.8cqh) 6% var(--bot);display:flex;flex-direction:column;gap:3cqh}.widget{background:linear-gradient(120deg,#07265f80,#9bbcef36);border:.5px solid #fbfdff32;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:26px;display:flex;align-items:center;padding:clamp(14px,2.4cqh,24px) 5.5%;gap:12px;text-align:left;box-shadow:0 4px 16px #01215218}.widget>img{width:min(15cqw,7cqh);height:min(15cqw,7cqh);border-radius:50%}.widget b{font-size:1.12rem}.widget small{color:#e2edff;font-size:.81rem;display:block;margin-top:4px}.grow{flex:1;min-width:0}.ring{border-radius:100%;width:43px;height:43px;background:conic-gradient(#cbeeff var(--pie),#cee7ff42 0);padding:3px;flex:none}.ring span{background:#334f7a;height:100%;border-radius:50%;display:grid;place-items:center;font-size:.81rem;font-variant-numeric:tabular-nums}
 .row{display:grid;grid-template-columns:repeat(4,1fr);gap:5%}.app{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;white-space:nowrap;text-shadow:0 1px 3px #0008;font-size:.82rem}.logo{display:grid;place-items:center;border-radius:23%;width:min(16.2cqw,8.4cqh);aspect-ratio:1;box-shadow:0 1px 6px #0001;overflow:hidden;position:relative;text-shadow:none;background:white}.logo svg{width:100%;height:100%}.badge{position:absolute;top:-6px;right:-1px;background:#ff363f;border-radius:50px;color:white;font:500 .84rem/23px Arial;min-width:23px;text-shadow:none}.cal{line-height:1;color:#000;display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center}.cal strong{font-size:min(9cqw,4.9cqh);font-weight:350;font-family:-apple-system,Arial}.cal em{font-size:min(3.3cqw,1.7cqh);color:#ed3543;font-style:normal;font-weight:550}
 .shortcut{align-self:center;background:#10223e92;border:.5px solid #ffffff42;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:28px;display:flex;align-items:center;padding:8px 15px;gap:7px;font-size:.87rem}.shortcut svg{width:18px}.shortcut.win{background:#feecd8;color:#33201a;border:0;box-shadow:0 1px 20px #e4986340}.dock{padding:4.4% 3% 3%;margin:0 -3%;background:#bdcee933;border:.5px solid #ffffff26;backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);border-radius:29px;gap:2%}
 .appview{display:flex;flex-direction:column;background:var(--paper);padding:var(--top) 0 var(--bot);--accent:var(--blue)}.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 10px;min-height:49px;flex:none;gap:3px}.top button{height:44px;display:flex;align-items:center;color:var(--accent);white-space:nowrap;justify-self:start;font-size:.96rem;gap:1px}.top button:last-child{justify-self:end;padding:0 5px}.top strong{font-size:1.05rem;text-align:center}.top small{display:block;font-size:.73rem;font-weight:400}.scroll{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;position:relative}.scroll::-webkit-scrollbar{display:none}.in{padding:10px 18px 22px}.in h1{margin-bottom:20px}.group{display:flex;flex-direction:column;background:#fff;border-radius:15px;overflow:hidden;margin-bottom:20px}.cell{background:white;color:#18181c;text-align:left;display:flex;align-items:center;gap:12px;padding:14px;width:100%;overflow-wrap:anywhere}.cell+.cell{border-top:.55px solid var(--line)}.cell small{display:block;margin-top:3px}.cell p{margin:4px 0;font-size:.92rem;line-height:1.55}.cell svg{color:var(--mut);width:19px}.cell.checked svg{color:#29b568}.section{color:#71717b;font-size:.87rem;margin:16px 4px 9px}.ellipsis{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.primary{display:block;background:#0676ed;border-radius:16px;color:white;width:100%;padding:13px 10px;font-weight:520}.secondary{color:var(--blue);padding:12px;text-align:center;width:100%}.copy{line-height:1.75;font-size:.95rem;color:#53535e}
 .chatlist{background:#fff}.chatlist .cell{padding:14px 0;gap:13px}.chatlist .avatar{width:55px;height:55px}.chatlist .cell b{font-size:1.03rem}.chatlist p{color:#7a7c85}.chatlist .badge{position:static;display:inline-block;text-align:center;background:#00bc53}.chat{background:#96b0d2}.chat .top{background:#9ab3d4;--accent:#192431;border-bottom:.5px solid #57719033}.messages{padding:10px 12px 12px;background:linear-gradient(#9ab3d4,#adc6df);display:flex;flex-direction:column;gap:9px}.messages>*{flex:none}.bubbleRow{display:flex;align-items:end;gap:6px}.bubbleRow.me{flex-direction:row-reverse}.bubble{position:relative;background:white;border-radius:17px;max-width:73%;padding:9px 12px;white-space:pre-line;line-height:1.45;font-size:1rem;overflow-wrap:anywhere;text-align:left}.bubbleRow.me .bubble{background:#9af07e;border-top-right-radius:5px}.bubbleRow:not(.me) .bubble{border-top-left-radius:5px}.bubbleRow .avatar{width:33px;height:33px;align-self:start}.bubbleRow small{color:#304967;font-size:.69rem;margin-bottom:2px;white-space:pre-line;text-align:right}.bubble .who{font-size:.75rem;font-weight:600;display:block;color:#4272ac;margin-bottom:3px}.when{align-self:center;padding:4px 11px;border-radius:40px;background:#405a7f61;color:white;font-size:.75rem;margin:5px 0}.bubble.image{background:transparent!important;padding:0}.bubble.image img{width:min(49cqw,192px);aspect-ratio:1;border-radius:13px}.bubble.attach{display:flex;align-items:center;gap:9px;padding:11px}.attach svg{width:30px;height:30px;background:#ffffffac;color:#304659;padding:5px;border-radius:50%}.attach div{font-weight:530;font-size:.94rem}.attach small{display:block;text-align:left;font-size:.78rem}.chatfoot{padding:9px 10px;background:white;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;font-size:.88rem;min-height:51px;width:100%;color:#294665}.appview.chat{padding-bottom:0}.chatbase{background:white;padding-bottom:var(--bot)}
  .composer{display:flex;gap:9px;align-items:center;padding:7px 12px;background:#fff;border-top:1px solid #e8e8eb}.composer input{min-width:0;flex:1;border:1px solid #e4e4e8;border-radius:20px;background:#f5f5f7;padding:9px 13px;font-size:16px;outline:none}.composer .sender{flex:none}.chatbase .draft{padding-top:3px;padding-bottom:4px}
- .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+ 
+ 
 </style>
 
 <style>
@@ -44,8 +44,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .photo .picture{display:block;flex:1;min-height:21cqh;width:100%;height:0;overflow:hidden;cursor:zoom-in}.picture img.fullpic{height:100%;width:100%;object-fit:contain;display:block;flex:none}.photo .caption{font-size:.94rem;line-height:1.5;flex:none}.photo .strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;flex:none;margin:0 auto;padding:12px 17px;width:100%}.strip button{min-width:0;max-width:45px;justify-self:center}.photo .strip img{width:100%;height:9cqw;max-height:42px;min-width:0}.photools{display:flex;justify-content:center;gap:40px;align-items:center;flex:none}.photools button{display:grid;place-items:center;width:46px;height:40px}.photools .liked{color:#ff526b}.photools .active,.source a{color:#78baff}.source{margin-top:8px;font-size:.82rem;color:#cfd6e2}.enlarged{overflow:auto;background:black;scrollbar-width:none;display:block}.bigpic{display:block;min-width:100%;min-height:100%;width:max-content;cursor:zoom-out}.bigpic img{width:max(199cqw,78cqh);height:auto;max-width:none}.exitzoom{position:absolute;z-index:6;top:calc(var(--top) + 5px);right:15px;border-radius:50%;background:#0007;width:40px;height:40px;display:grid;place-items:center;color:white}
 @media(max-height:670px){.twin .plan small{display:none}.twin button{border-radius:17px}}
 @media(max-height:530px){.twin{display:none}.photo .picture{min-height:47cqh}.lockbase .hintbtn{padding:4px}.notify{top:57%;font-size:.9rem}}
-.sender{width:41px;height:42px;display:grid;place-items:center}.draft{gap:4px;padding-right:0}.draft span{text-align:left}.bubble.image img[alt]{object-position:50% 41%}.exitzoom{border:1px solid #fff4}.fin p{margin-bottom:.90em}.plan{overflow:hidden}.home>.grow{min-height:0}.photo .strip{display:flex;gap:4px;overscroll-behavior:contain;overflow:auto;scrollbar-width:none}.photo .strip button{flex:1;max-width:40px}.photo .strip img{max-width:100%} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+.sender{width:41px;height:42px;display:grid;place-items:center}.draft{gap:4px;padding-right:0}.draft span{text-align:left}.bubble.image img[alt]{object-position:50% 41%}.exitzoom{border:1px solid #fff4}.fin p{margin-bottom:.90em}.plan{overflow:hidden}.home>.grow{min-height:0}.photo .strip{display:flex;gap:4px;overscroll-behavior:contain;overflow:auto;scrollbar-width:none}.photo .strip button{flex:1;max-width:40px}.photo .strip img{max-width:100%} 
+ 
 </style>
 
 <style>
@@ -53,21 +53,21 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .finale{background:linear-gradient(#091329d9,#111321ef),var(--bg) center/cover;color:#f7f3ed;--accent:#fff}.fin{font-family:"Songti TC","Songti SC","Noto Serif CJK TC",serif;line-height:2;font-size:1.055rem;letter-spacing:.025em;padding:2cqh 7.2% 12px}.fin h1{font-family:inherit;margin:12px 0 28px;font-size:1.9rem}.fin small{color:#ffcfa1;letter-spacing:.1em;font-family:-apple-system,Arial,sans-serif}.fin p{margin-bottom:1.05em;white-space:pre-line}.fin button{display:block;width:100%;margin:12px 0;padding:14px 10px;border-radius:15px;border:1px solid #ffffff50;background:#ffffff10}.fin button:first-of-type{background:#fce6d0;color:#24222a}.fin .end{text-align:center;font-size:.84rem;color:#f9cda5;letter-spacing:.2em;margin:28px 0 20px}.fin img{width:100%;aspect-ratio:1.85;border-radius:10px;margin:12px auto}
 #toast{z-index:8;position:absolute;top:calc(var(--top) + 5px);left:50%;transform:translate(-50%,-10px);max-width:95%;opacity:0;pointer-events:none;transition:opacity .18s,transform .2s;background:#171b23e8;color:white;padding:10px 16px;border-radius:30px;font-size:.85rem;white-space:nowrap;text-align:center}#toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:570px),(max-height:590px) and (orientation:portrait){#phone{width:100vw;height:100vh;height:100dvh;padding:0;border-radius:0;box-shadow:none;--top:max(45px,env(safe-area-inset-top));--bot:max(29px,env(safe-area-inset-bottom))}#screen{border-radius:0;box-shadow:none}#phone:before,#phone:after{display:none}#bar{padding:0 6.7%}body{background:#030405}.island{display:none}}
-@media(max-height:580px){#phone{--top:31px;--bot:22px;width:min(100vw,420px);height:100dvh;border-radius:0;padding:0}#screen{border-radius:0}.island,.locktop>svg,.hintbtn small,.pinText>svg{display:none}.home{gap:2cqh}.widget{padding:8px 12px}.top{min-height:36px}.top button{height:36px}.pad small{display:none}.dots{margin:0}.locktop{top:9cqh}.notify{top:59%;padding:9px 10px}.lockbase{bottom:var(--bot)}.clock{font-size:14cqh}.circle{width:10cqh}.dock{padding:6px 8px}.app{gap:2px}.player{padding-top:0}.strip{padding:4px}.photo .scroll{display:block}.fullpic{min-height:52cqh}.pinAction button{padding:4px}.pad{gap:1.5cqh 6cqw}.pad button{font-size:5.5cqh}.home>.grow{display:none}.home{justify-content:space-between}.shortcut{padding:4px 12px}}
+@media(max-height:580px){#phone{--top:31px;--bot:22px;width:min(100vw,420px);height:100dvh;border-radius:0;padding:0}#screen{border-radius:0}.island,.locktop>svg,.hintbtn small{display:none}.home{gap:2cqh}.widget{padding:8px 12px}.top{min-height:36px}.top button{height:36px}.pad small{display:none}.dots{margin:0}.locktop{top:9cqh}.notify{top:59%;padding:9px 10px}.lockbase{bottom:var(--bot)}.clock{font-size:14cqh}.circle{width:10cqh}.dock{padding:6px 8px}.app{gap:2px}.player{padding-top:0}.strip{padding:4px}.photo .scroll{display:block}.fullpic{min-height:52cqh}.home>.grow{display:none}.home{justify-content:space-between}.shortcut{padding:4px 12px}}
 @media(max-width:355px){:root{font-size:15px}.notify{padding:11px;gap:8px}.top button{font-size:.9rem}.home{padding-left:5%;padding-right:5%}.cal strong{font-size:8cqw}.lockbase{padding:0 6%}}
 @media(prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
- .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+ 
+ 
 </style>
-<style>.portrait{width:92px;height:92px;border-radius:50%;margin:12px auto}.entry{width:100%;text-align:left}.fullwidth{width:100%}.entry strong{display:block}.notes{--accent:#a46b00} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+<style>.portrait{width:92px;height:92px;border-radius:50%;margin:12px auto}.entry{width:100%;text-align:left}.fullwidth{width:100%}.entry strong{display:block}.notes{--accent:#a46b00} 
+ 
 </style><style>
 .archivebar{padding:7px 12px 0;background:#fff}.archivebar select,#calendarMonth{background:#f1f2f6;border:1px solid #e0e1e7;border-radius:12px;padding:8px 12px;font:inherit;font-size:.83rem;color:#3a4553;max-width:100%}
 .recicon{display:grid;place-items:center;background:#fce0de;color:#ef4244;border-radius:10px;width:43px;height:43px;flex:none}.recicon.big{width:78px;height:78px;margin:0 auto 18px;border-radius:22px}.recicon.big svg{width:38px;height:38px}.altPlayer{padding-bottom:12px!important}.smallcopy{font-size:.79rem;margin:14px auto 0;text-align:center}.transcript{background:#fff;border-radius:17px;padding:16px;margin:12px 14px 18px}.transcript h2{margin:0 0 12px;font-size:1.02rem}.transcriptline{padding:8px 6px;color:#474952;line-height:1.75;border-radius:8px;transition:background .18s}.transcriptline.readNow{background:#ffe8d7;color:#222;font-weight:550}
 .attachmentLink{display:block;background:#f4f2ec;border-radius:13px;color:#926500;margin-top:24px;padding:14px 12px;width:100%;text-align:left}.paper p{overflow-wrap:anywhere;font-size:1.02rem;line-height:1.93}.paper .scroll{padding-bottom:36px}.notecell b{white-space:normal}.photo .picture{height:45cqh;min-height:34cqh}.caption{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:360px){.chatbase{padding-left:5px;padding-right:5px}.home{gap:2cqh}.app{font-size:.76rem}}
- .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+ 
+ 
 </style><style>
 .extraApps{margin-top:-.6cqh}.fileglyph{width:42px;height:50px;display:grid;place-items:center;background:linear-gradient(135deg,#edf7ff,#d7edff);color:#217cc0;border-radius:9px;font-size:1.6rem;flex:none}
 .filedetail{background:#dbe3e7}.filepaper{background:#fff;padding:22px 18px;margin:8px 0 20px;border-radius:4px;box-shadow:0 4px 15px #132e4519;min-height:60cqh;overflow-wrap:anywhere}.fileheader{display:flex;align-items:center;gap:10px;border-bottom:1px solid #dbe3ea;padding-bottom:17px}.fileheader h1{font-size:1.42rem;margin:4px 0 0!important}.filebig{width:40px;display:grid;place-items:center;color:#28769c;font-size:2rem;flex:none}.filedate{color:#767d89;font-size:.82rem;margin:16px 0}.filebody{white-space:pre-wrap;font-size:1.03rem;line-height:1.95;color:#30343c}.filestamp{border-top:1px dotted #ccd2d4;margin-top:30px;padding-top:12px;text-align:right;color:#8b959a;font-size:.75rem}.filepaper.receipt .filebody{font-family:ui-monospace,monospace}.filepaper.air{border-top:8px solid #247cae}.filepaper.draft{border-top:6px solid #97bb98}.filepaper .paperpic{max-width:100%;margin-top:18px}
@@ -92,10 +92,18 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 #welcomeDialog .welcomeFiction{color:#92908c;font-size:10px;text-align:center;margin:12px 0 0;letter-spacing:.5px}
 @keyframes welcomeIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#welcomeDialog[open]{animation:none}}
+/* V16 */
+.home{gap:1.7cqh}.home .twin{flex-shrink:0}.home .app{gap:3px;font-size:clamp(10px,3.05cqw,13px)}.home .row{gap:4%;flex-shrink:0}.home .logo{width:min(15.5cqw,7.7cqh)}.home .extraApps{margin-top:0}.home .grow{min-height:0}.home .shortcut{flex:none}.home .dock{flex:none}
+.lifeLogo{font-size:clamp(22px,8cqw,32px);font-weight:500;color:#fff;line-height:1}
+.lifeLogo.orders{background:#b77d58}.lifeLogo.mail{background:#526dac}.lifeLogo.places{background:#497d71}.lifeLogo.weather{background:linear-gradient(160deg,#678dc9,#9bbddb)}
+.lifeView{--accent:#4a687e;background:#f1f2f1}.lifeView .scroll{padding:14px 17px 28px}.lifeView h1{font-size:1.64rem;letter-spacing:-.025em;margin-bottom:14px}.lifeRow{text-align:left;min-height:70px;align-items:center;gap:10px;padding:13px 12px}.lifeRow small{display:block;line-height:1.55}.lifeRow .grow{min-width:0}.lifePreview{font-size:.8rem;color:#787e80;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:4px}.lifeDot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#5279b6;flex:none}.lifeTemp{font-size:1.55rem;font-weight:400;color:#526d8c}.lifePaper{background:#fff;border:1px solid #e4e7e6;border-radius:20px;padding:20px 18px;box-shadow:0 4px 18px #21394a07}.lifePaper h1{margin:7px 0 10px;line-height:1.35}.lifeDate{font-size:.78rem;color:#858889;padding-bottom:17px;border-bottom:1px solid #e5e8e6}.lifeStatus{font-size:.86rem;color:#527569;background:#eaf4ed;display:table;border-radius:20px;padding:6px 12px;margin:16px 0 5px}.lifeItem{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid #eff1ef;font-size:.92rem}.lifeItem b{white-space:nowrap}.lifeNote{margin-top:19px;padding:13px;background:#f4f6f3;border-radius:10px}.lifeNote p,.lifeBody{white-space:pre-wrap;line-height:1.9;font-size:.95rem}.lifeNote small{display:block;margin-bottom:7px}.lifeBody{padding:17px 0;overflow-wrap:anywhere}.lifeAttach{display:flex;align-items:center;gap:12px;text-align:left;width:100%;background:#f4f6f3;border-radius:10px;padding:8px;font-size:.86rem}.lifeAttach span{flex:1}.lifeThumb{width:58px;height:64px;border-radius:6px}.weatherCard{background:linear-gradient(150deg,#799cc5,#abc0d5);color:white;border-radius:15px;margin-top:16px;padding:20px;text-align:center}.weatherSun{font-size:2rem}.weatherCard strong{font-size:3.5rem;font-weight:300;line-height:1.2}.weatherCard p{margin-top:5px;font-size:.93rem}.searchFocus .bubble{outline:2px solid #dba73a;outline-offset:2px}
+.lock .notify.npcNotice{top:76%;padding:10px 13px}.lock .npcNotice.only{top:65%}.npcNotice .notifcopy{min-width:0}.npcNotice .notifcopy{overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+@container (max-height:650px){.home{gap:1.05cqh;padding-top:calc(var(--top) + .8cqh)}.home .logo{width:min(15cqw,7.5cqh)}.home .twin{height:11.5cqh}.home .dock{padding:9px 5px}.home .shortcut{font-size:.8rem;padding:5px 10px}.home .plan{padding:4px 10px}.home .plan small{display:none}.home .wday{font-size:.7rem}.lock .notify.npcNotice{top:74%;padding:7px 10px}.lock .notify.npcNotice.only{top:61%}.lock .notify{padding:9px 10px;top:58%}}
+
 </style></head>
 <body>
-<noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
- .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+<noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px} 
+ 
 </style><h1>借我九秒</h1><p>這個預覽視窗沒有啟用 JavaScript，暫時無法解鎖故事裡的手機。</p><p>請先儲存完整的 HTML 檔，再用支援 JavaScript 的瀏覽器開啟。若手機只顯示預覽，可以用電腦瀏覽器開啟同一份檔案。</p></noscript>
 <main id="phone" aria-label="借我九秒，虛構互動番外">
 <div id="screen">
@@ -153,7 +161,7 @@ const group=html=>`<div class="group">${html}</div>`;
 const sub=t=>`<div class="section">${t}</div>`;
 const cell=(to,title,subtitle='',cl='',pre='',suffix=ic('next'))=>btn(to,`${pre}<div class="grow"><b>${title}</b>${subtitle?'<small>'+subtitle+'</small>':''}</div>${suffix}`,'cell '+cl);
 
-const owners=['溫尚翊','陳信宏'],nick=['阿信','阿翊'],wall=[6,7],code=['1206','1128'];
+const owners=['溫尚翊','陳信宏'],nick=['阿信','阿翊'],wall=[6,7];
 const names=['怪獸','阿信','冠佑','瑪莎','石頭','阿邦','艾姐','阿哲'],avatars=['av_monster','av_ashin','av_ming','av_masa','av_stone','av_abang','av_ai','av_zhe'];
 const photoSources={
  8:['8days','https://www.8days.sg/entertainment/asian/maydays-monster-pays-tribute-late-mother-after-concert-497546'],
@@ -191,334 +199,13 @@ const photos=[
 ];
 const rows=[[2,15,16,17,5,1,6,8,9],[2,18,19,20,0,3,4,7,12,14,10,13,11]];
 /* 微信/LINE、相片註記、備忘錄及所有私人情節皆為架空同人創作。 */
-const notes=[
-[
-['待辦','2026年12月24日 21:22',`☐ 洗衣精（無香）
-☐ 雞蛋
-☐ 把放在工作室的那條圍巾拿回來
-☐ 提醒他明天吃早餐
-☐ 陳信宏
+const notes=[[["待辦","2026年12月24日 21:22","☐ 洗衣精（無香）\n☐ 雞蛋\n☐ 去工作室拿外套\n☐ 記得買他上次說好吃的那種麵\n☐ 陳信宏\n\n最後一個到底誰加的？\n\n要買陳信宏去哪裡買，線上有免運嗎。"],["上海 22–23","2025年12月23日 02:46","陳信宏睡著了，從醫院回酒店已經兩點了，看他卸妝後洗漱完回到床上，哪怕睏得不行了還要和我說今天遇到什麼好笑的事情。\n\n其實你很痛吧陳信宏，你這樣是不想讓我擔心嗎？可是這樣我反而會更加擔心你。\n\n睡著了才看到他原本還把受傷的那隻手藏在被子裡。是在怕我罵他嗎？\n\n靠北。\n\n我哪裡捨得。"],["跨年","2026年1月1日 05:18","剛剛在車上他嫌我剝的橘子有白白的絲。說吃到嘴裡很不舒服。幫他弄乾淨他又說不餓。\n\n我自己把那顆橘子吃掉了。他大概沒看到，還閉著眼睛靠在我肩膀上。\n\n想問他今天很累嗎。才講完第一個字，他就說你回去好好睡喔。\n\n也不是生氣，只是我不想每次一和他講話，他就要問我要不要先回家。好疏離，這不是之前的我們。\n\n我的外套落他那邊。明天去拿。"],["香港","2026年3月31日 03:12","他又問我同一個問題。\n\n早上叫了酒店的早餐，蛋煎得有點硬，他用叉子戳了半天，轉過來問我要不要吃掉他盤子裡的培根。本來以為這個早上還不錯，沒想到下午排完練，他坐到我旁邊突然問我：「阿翊，你那時候真的沒有想過不要和我組團嗎？」\n\n我回答沒有。\n\n他說喔，然後笑了一下。\n\n明明該說的也已經說了，為什麼我看到他那麼乖地點頭，反而很想把他拉過來？\n\n我很愛我走過的這些年，有很多時候當然也很辛苦，也會想家，也有好多來不及的事沒有做到。\n\n我當然也會想，如果那天我能在一點見到媽媽，事情會不會不一樣。\n\n但是今天早上他把叉子伸進我盤子裡的時候，我是真的很開心啊。\n\n我不知道怎麼說才會讓他相信。\n\n晚點去買他喜歡的麵包，我們都要向前看，繼續一起走下去。"],["4/20","2026年4月20日 23:48","下午發文以後手機就一直在震，大家都好開心。看了一下群組，石頭跟冠佑回得很快，瑪莎又在亂講話了。\n\n只是一直沒有看到陳信宏。\n\n等到晚上快要吃飯，還是沒有收到他的訊息。本來想直接打電話找他，後來想起來香港那一晚他低著頭跟我說對不起的樣子，就先把電話放回桌上了。\n\n我在意的是那件事情的決定權，不是不讓他參與我的快樂啊。\n\n到十點多終於收到他的恭喜。字打得很官方，沒有很多驚嘆號，連愛心都沒有，和他以前傳給我的那些訊息好不一樣。\n\n後來他說，原來一整個下午都在想要怎麼回我。\n\n我想跟他說，只要是你真的想講的祝福，我都很想聽到。\n\n結果說完兩句話就又問他有沒有吃東西了。\n\n靠北，陳信宏這個人真的很讓人操心。\n\n今天這麼值得高興的日子，希望身邊的人都可以一起笑，希望他知道。"],["柏林","2026年6月12日 02:14","那頂帽子本來是我的。他在牆邊一直弄頭髮，髮尾被風吹進嘴巴裡面，索性把帽子給他好了，帽子被他拉到眼睛下面。\n\n我拍完怕被旁邊的粉絲發現，就往前走，他還站在原地。問他是不是要我背他，他居然真的把手搭到我肩上。\n\n兩個人笑到蹲在地上。那天路邊的咖啡很苦，回去以後他還說睡不著，隔著兩張輩子一直踢我。\n\n日期是後來他幫我補的。2015.09.26。\n\n他說這麼重要的事情怎麼可以忘記。\n\n白痴，我哪有忘記。",2],["剪輯批註","2026年9月26日 01:36","重看 2024–2025 跨年那段 VCR，電影版批註：\n阿信媽媽的背影，然後鏡頭推進。\n門打開，詠詠跑過去喊阿嬤。\n畫面停留九秒。\n\n那年知道是阿信的媽媽來演，本來以為自己應該可以很平靜地看完。結果聽到那聲阿嬤，眼睛就糊掉了。\n\n沒有想過有一天可以這樣聽到詠詠喊阿嬤，還以為這輩子沒有機會了。\n\n轉過頭，陳信宏也在哭，還一直捧著我拿給他的水不喝，睜著眼睛怕被別人發現。\n\n靠北，眼睛紅成這樣還跟我說是因為冷氣吹的眼睛敏感。\n\n我也沒好到哪裡去。把他的手握得很緊，到走出影廳的時候才發現自己忘了放開。\n\n很想跟你講謝謝。\n\n但你要記得，你不是欠我一聲阿嬤才做這些事的。"],["11/28","2026年11月28日 23:58","第一個願望，大家都平平安安。\n第二個願望，明年吉他彈得越來越好。\n\n他問怎麼沒許第三個。還說不可以把願望浪費在吉他上，要許有點難度的。\n\n我覺得明年要再把吉他彈得更好就是很有難度的事，陳信宏你根本不懂。"],["客廳 03","2026年12月20日 03:12","錄音最後九秒不要剪。\n\n那人打了個呵欠，把腳伸到我的腿中間。我以為他要睡了，結果問我等一下吃什麼。\n\n要吃早餐還是晚餐都分不清楚，也不知道這個傢伙到底需不需要睡眠。\n\n好久沒有看到他這麼放鬆的樣子。\n\n音檔存起來吧。不要被別人聽到了，不然他一定又要說自己的聲音好難聽。"],["20260421","2026年4月21日 10:36","他早上發了很長一篇文。謝謝這個人，謝謝那個人，謝謝大家一起走過這些年。看到最後有一點想哭。\n\n訊息傳過去的時候本來想說你不用這麼辛苦。\n\n後來才覺得我講這些對他也沒有用。陳信宏自己下定決心想做的事情，誰有辦法不讓他做啊。\n\n所以只是說：\n\n「可是你也是五月天啊。」\n\n他隔了一分鐘才回，說我今天很會講話。明明就是很普通的一句話欸。\n\n希望我們都可以記得，最小的成員在慢慢長大，我們也在慢慢變老。在一起的時間不需要每一秒都成為紀念日。一頓晚飯、一個沒唱好的高音，也是我們曾經存在於這個世界的證據。\n\n回頭再問問他，他那份蔥抓餅有沒有吃完。"],["3/28 · 香港","2026年3月29日 00:06","今天有一點生氣。\n\n下午他很興奮地來問我，能不能把家裡即將迎來新成員的事情跟大家分享。我知道他只是覺得那是很值得高興的事情，也知道這些年他很喜歡看大家一起迎接新的開始。\n\n可是這是家裡的事，公開不公開不是我一個人說了算，更不是我們可以在後台臨時決定的事。\n\n我說先不要講。他乖乖點頭。後來在台上聽到他講起新的起點，雖然沒有講是什麼，心還是緊了一下。\n\n下台我跟他講了。他原本還笑笑地說沒有明講啊, 等我說這次是真的生氣了，眼睛就慢慢垂下去。\n\n我不是不喜歡他今天說的那些祝福。只是希望他也聽到我的那句先不要。\n\n回房間的時候想了一下，我是不是話講太重，但也不想為了怕他難過，就把自己在意的事情收回去。\n\n明天五月天生日。\n我希望我們都能好好唱完。\n\n再找個時間跟他講。"],["上海 · 手冷","2026年12月21日 02:14","今天暖氣是不是壞了，後台哪怕三個暖氣機還是好冷。衣服在台北還沒送到，今天上台的時候前五首歌還不錯，後面逐漸感覺不到自己在彈什麼了。\n\n剛進房間的時候陳信宏抓著我的手摸了一下，又把他的兩隻手疊上來。\n\n「你幹嘛？」\n\n「測一下還有沒有知覺啊。」\n\n靠北。那你不要笑得這麼開心好嗎，明明你的話筒也是一個大冰棍。\n\n明天多拿幾個暖暖包給大家。尤其是那個只顧著問別人冷不冷的白痴。"],["桌上的畫","2026年12月23日 21:03","詠詠畫了四個人。很大的一張紙，爸爸的頭髮佔掉快四分之一張。詠說，爸爸的頭髮越來越長了。\n\n……好吧。\n\n翻箱倒櫃找了一個夠大的資料夾，把詠畫的畫全都收藏了起來。她和阿信一樣很喜歡很喜歡畫畫呢，噢對了她的阿信爸爸給她買了一大盒水彩顏料。"],["七月十二日","2026年7月13日 01:52","收工的時候已經不太記得今天是第幾場。把耳機摘下來的瞬間，才聽到後台工作人員聊天的聲音。很普通的一天，卻讓人覺得今天真的結束了。\n\n陳信宏問我回家之後還會不會彈吉他。\n\n廢話。不然這麼多把琴是買來幹嘛的。\n\n他說，喔，那我寫了一段東西，你幫我聽一下。\n\n好啊。\n\n二十幾年了，這句話他還是會問。"],["詠詠的畫","2026年8月21日 23:14","她今天畫了一隻恐龍。說爸爸在恐龍旁邊，我找了半天找不到，那個黑色小點原來是我。\n\n問她為什麼爸爸這麼小，她說因為恐龍太大了啊。\n\n很合理。哈哈哈。\n\n找一個放畫的資料夾。以前我媽會把我的東西收得很好，我小時候還嫌她佔地方。現在想一想，靠北，原來我也一樣。"],["詠詠的吉他","2026年7月6日 20:49","她坐在沙發上要我把琴給她。詠的手太小，按不到弦，學我把頭低下來看琴頸的樣子倒是學得很像。\n\n「爸爸，你聽。」\n\n叮。\n\n「很好聽欸。」\n\n又叮了一聲。她笑得很開心，我也笑了。她想不想彈琴都好，不用很厲害。是她自己喜歡的就好。"],["母親節","2026年5月11日 01:23","今天唱到那一首歌的時候，有一點想我媽。\n\n想起以前從附中回家的時候，還沒推開門就知道有人在裡面。媽媽會從廚房探出頭來問我有沒有餓，馬上就能開飯了。\n\n詠詠有時候不肯吃飯和蔬菜，她的阿信爸爸就會打電話來說，乖小孩都是吃很多蔬菜的，詠很聽阿信爸爸的話。\n\n我有時候會叫她多少吃一口，她會皺眉頭。媽以前是不是也是這樣看著挑食的我的。"],["休息第一天","2026年7月14日 14:03","睡到下午。醒來的時候摸到手機，本來要看今天的場館流程，沒有，原來真的可以休息了。\n\n群組裡有人說要繼續睡，有人問要不要吃飯。陳信宏傳訊息給我，說手還是習慣去拿耳機。\n\n晚點去找他吃東西吧。有人跟你一起工作了這麼久，突然不用每天很早起床，突然不知道幾點會看到他，還真有點不習慣。"],["今天留一口","2026年11月28日 23:49","詠幫我把蠟燭插得歪歪斜斜。\n\n今年過生日家裡變得熱鬧了起來。一家四口在家一起佈置聖誕樹，詠長大了不少，最近不喜歡別人給她拍照。不過詠詠在我心裡一直是最最最重要的小公主。\n\n冰箱裡有一塊草莓蛋糕，留給陳信宏。"],["備份","2026年12月23日 22:46","要整理手機了。重複的照片好多。\n\n相簿和備忘錄還是設置一個密碼吧。不過林北年紀大了，能記住的東西變少了。\n\n但是柏林那天的日期，我不會忘記。\n\n整理到最後，明明一張照片看過無數次了，還是有些捨不得每張都放大看了一次。"]],[["採買","2026年12月24日 23:32","黑色搖粒絨外套\n洗衣精（不要香味）\n高麗菜\n雞蛋\n尺\n\n\n帽子洗小了……\n不可以丟掉。\n（去找一顆跟阿翊頭一樣大的高麗菜。）"],["未寄出","2025年12月23日 04:08","昨天很怕他看到我的手。\n\n其實沒有想過他會出現在那個地方。一抬頭看到溫尚翊，剛才辛辛苦苦維持住的笑容好像一下子就沒有了。\n\n回酒店以後他去拿東西，我想自己把外套脫掉。袖口卡住了，好半天也弄不下來，只好站在那裡等他回來。\n\n好丟臉哦。\n\n他幫我把袖子往外拉的時候也沒有罵我，動作好慢，讓我突然想起二十幾歲那時候出去工作，溫尚翊也會幫我整理歪掉的領口。那時候大家都很年輕，什麼都不用害怕。\n\n等他忙完，我拉住他的衣擺。\n\n其實想說好想你。\n\n可是大概一開口就要哭了。\n\n所以我就這樣拉著他，不想放手。"],["1月1日","2026年1月1日 06:12","台中。\n\n新的一年第一餐是溫尚翊剝的橘子，吃了一瓣。叫他把白絲剝掉，他叫我自己去買橘子機。\n\n跨年的時候好冷，好像燈亮到最後一秒，也沒有辦法把人曬暖。阿翊趁沒人注意摸了一下我的手背。我知道他在找我的手。\n\n沒有牽好。\n\n不是不想牽。\n\n有時候我會覺得自己好貪心，想把舞臺留住，想把時間留住，又想他明明已經好累了還能陪在我旁邊。"],["寄不出去的信","2026年4月1日 01:02","阿翊：\n\n早餐培根不好吃，下次不點了。\n\n有時候我真的好想問你，如果那一年沒有答應我，你會過著什麼樣的生活。你一定還是很喜歡彈吉他。也許還是會在某個我不知道的地方，抱著琴把自己忙到忘記時間，等肚子餓了才想起要吃東西。\n\n可是那樣的你，在過去的很多個晚上，是不是可以早一點回家呢。\n\n我知道你一定又要跟我說你沒有後悔，也知道你最討厭我反覆問你這些事情。可我真的不知道要怎麼把那麼多來不及的事放下。\n\n我真的好愛你哦，溫尚翊。\n\n好愛你，也好怕有一天你想到自己走過的這麼多年，會覺得好辛苦好後悔。\n\n如果你今天很累，不用急著回我這封信。\n\n……\n\n算了。阿翊很討厭我這種寫這種文字。"],["4/20 · 草稿","2026年4月20日 23:45","下午四點多看到阿翊的那篇文章。\n\n第一個反應是好高興。那麼小小的一個人來到這個世界，好想看阿翊以後教他打球，再把自己最喜歡的吉他借給他。\n\n打了好多字。\n\n「阿翊恭喜！！！」\n覺得好像太吵，刪掉。\n\n「你之前說不想講，原來今天可以了。」\n這一句光是看著就覺得自己好笨。刪掉。\n\n「真的好替你們開心哦。」\n這句是真的。可是打完又想到 3/28 那天他很認真地跟我說，那不是只有他一個人的消息。\n\n我好怕我說了什麼不夠好的話，又要讓他在這麼開心的一天特地來安慰我。\n\n直到螢幕暗掉，我都不知道該給他傳什麼訊息。拿起來又看到他po的那篇文，真的很幸福吧團長大人。\n\n\n蔡昇晏說不要每次想到自己以前做錯什麼，就連現在可以做好的事情都不敢去做。\n\n好。\n\n阿翊，恭喜你呀。\n我是真的好高興。\n\n（22:42 傳送。）"],["2015.09.26","2026年6月12日 03:02","如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。\n\n那頂帽子裡面還有他的溫度。我故意把帽沿拉到眼睛前面，想看看這個人到底要走幾步才發現我不見了。\n\n三步。就三步他就回頭了。\n\n還很得意地說「啊你不是很會走。」\n\n靠北，我沒有眼睛要怎麼走啦！\n\n他笑起來的樣子好好看。可惜拍照的是他，我沒有拍到他的影片。本來想讓他和我一起復刻那個姿勢的。\n\n過了這麼久，我還是會把手伸出去，等他走過來握住我。",2],["5525／備註","2026年9月25日 02:11","那一年我媽媽答應來幫忙拍攝演唱會的串場vcr。後來出了點事，2024–2025 跨年的時候才播出來。\n\n今天把詠詠朝那個背影喊阿嬤的段落又看了一遍。明明知道那是我的媽媽，是自己請她演的，卻還是在聽到那聲阿嬤的時候鼻子發酸。\n\n好想看看如果阿翊的媽媽還在，聽到詠詠這樣叫她的時候會不會笑得很開心哦。\n\n我不知道我做的這些事情對阿翊來說算不算有意義。又怕他知道我有多想彌補那麼久以前的遺憾，阿翊一定會生氣地說我到底在想什麼。\n\n看完影片的時候想去找他，手指已經打了幾個字。\n\n「你後不後悔……」\n\n刪掉。\n\n「阿翊，我好想你哦。」"],["11/28","2026年11月28日 11:52","壽星今天許願：\n第一，大家都平平安安。\n第二，明年吉他彈得越來越好。\n\n\n很想跟他說以後不要再許這麼笨的願望了。\n\n可是這樣的溫尚翊真的好可愛，他的生命裡好像真的只有吉他和樂隊。\n\n所以我也偷偷許了一個願望。\n\n明年還要一起繼續唱歌。"],["客廳 03","2026年12月20日 03:19","今天回家的時候想牽他的手就牽了。想跟他說我好餓哦，就真的說出來了。\n\n書房裡抱著吉他的溫尚翊轉頭看我，說都幾點了還餓。\n\n我說那你不煮麵給我吃嗎？\n\n他把吉他放下來。去廚房路上還捏了我的臉一下。\n\n真的是好奇怪哦。\n\n明明這麼多年都在看那一雙眼睛，還是會因為他偏偏轉頭看向我而覺得好幸福。\n\n我好愛你哦，阿翊。"],["4/21 · 寫完","2026年4月21日 09:46","今天很認真地寫了一段字。\n\n這一路不是只有我。有人在鼓前坐了宛如定海神針，有人拿著貝斯彈著那些很難聽見的節奏，有人好不容易回到我們身邊，也有團長大人和家裡的人，讓我們可以走完這麼長的路。很想讓每一個人都知道，我有把這些放在心裡。\n\n可是發出去之後阿翊突然傳了一句「可是你也是五月天啊」。\n\n本來在床上坐得好好的，突然又有點想哭。蔡昇晏還在另一個聊天框裡面叫我去買蔥抓餅。\n\n覺得能認識這些人真的好幸福哦。\n\n溫尚翊的訊息一直停在上面，忍不住又點開一次。\n\n那就答應他吧。\n先好好吃飯。\n下一站也一起認真地唱。"],["3/28 · 想跟他說的話","2026年3月29日 01:12","好久沒看到溫尚翊那麼嚴肅的樣子了。\n\n下午本來興沖沖地跟他講我好想在演唱會上跟大家分享這個開心的消息。他說這件事先不要講，還沒有跟家人決定好。我明明答應了，後來在台上還是忍不住想說一點跟他有關的話。\n\n沒有真的說出口的事情，也是可能被粉絲猜出來的。\n\n下台以後他說他以為我們下午講好了。我才發現自己是真的讓阿翊不舒服了。想說我只是好高興，可是連自己也知道這不能當成理由。\n\n他說他現在真的有點生氣。\n\n我說對不起了。他說明天再講。\n\n有點想去敲他的門，想把頭埋在他胸口撒撒嬌，讓他像以前一樣揉揉我的頭髮。可是這次好像不應該這樣。我想讓他知道，我是真的有聽到他的意思。\n\n所以把已經打好的「抱抱我好不好」刪掉了。\n\n等他們自己準備好了，再一起開心就好。\n\n明天是五月天的生日，還有最後一場演唱會。\n\n阿翊，晚安。"],["暖暖包","2026年12月21日 03:02","本來想將手裡最後一個暖暖包塞進溫尚翊的外套口袋。誰知道伸進去才發現裡面有兩個。\n\n已經用過很久的，倒也還是暖的。\n\n他沒有發現我在摸他的口袋，還在一邊低頭找手機。甚至他還懷疑手機被我順手拿走。刻板印象，這次沒有。\n\n「欸，怪獸。」\n\n「蛤？」\n\n「明天還有一場欸。」\n\n「知道啦，回去睡覺啦。」\n\n明明還有一場，怎麼就已經有點捨不得了。"],["關於那兩個版本","2026年9月26日 02:12","今天把影片看了兩次。\n\n電影播完很久之後我還坐在那裡，手指停在滑鼠上。大抵是怕一動，那個背影就會不見了。\n\n後來去樓下買了杯咖啡。忘記問溫尚翊要喝什麼，索性買了兩杯美式。打開門的時候他正在找插座，把杯子接過去說，啊你買冰的喔。\n\n「不然咧？」\n\n他喝了一口，還是笑了。\n\n沒有跟他說我剛剛看了什麼，下一次和他一起看吧。"],["待處理的工作","2026年12月26日 09:12","□ 回艾姐訊息\n□ 影片字幕最後一版\n□ 確認跨年公開播出資訊\n□ 把相簿的照片傳給怪獸（他說不要每張都拍得那麼近）\n□ 去買咖啡豆\n\n最後那個人昨天說家裡的咖啡豆明明還有。\n\n可是那個豆子不好喝嘛。"],["還有多久","2026年7月12日 23:48","好累喔。坐在後台休息室突然發現自己連鞋帶也沒有力氣解開。溫尚翊蹲下來替我拉了一下，解開了一邊。我抬起另一隻腳，他叫我自己來。\n\n靠北喔。\n\n他笑得要死。手還是伸過來了。\n\n今天好像有很多話想說。等一下，等回到車上再說好了。\n\n後來在車上睡著了。"],["撤回的那些話","2026年12月24日 00:26","3/28 記：想跟他說的話很多，講出來的卻不是自己想說的。\n\n4/20 補：有時候為一個人開心，不需要急著得到他的回應。也不用急著把每一件事情都解釋清楚。\n\n7/5 補：台上那個姊姊說要保護弟弟，阿翊突然安靜下來。那一瞬間我才想起，阿翊真的是一個心思很細膩的男人，他是想到了詠詠和弟弟了嗎？\n\n12/24 補：今天有話就好好講吧。不要再寫了。"],["7/3 · 鬼才回訊","2026年7月4日 00:13","怪獸回後台第一件事就是問我三天才回訊息是怎樣。跟他說三秒好了，他還笑。\n\n這個人也很煩。有時候根本不用傳訊息，回頭就看見他在後面。"],["跆拳道姊姊","2026年7月5日 23:57","今天那個女孩說想保護弟弟，我一時不知道怎麼接話，身旁那個人也不太會講話了。\n\n回程路上一直想到詠詠。阿翊說她不用保護任何人，她開心就好。\n\n好像突然懂了一件事。那樣簡單的願望，其實不是每個大人都會記得。"],["兩個不同的檔案","2026年7月29日 00:39","阿翊給我傳來了他那部分的錄音，周董的新歌很好聽，我立刻把耳機戴上。\n\n分開錄音的好處是不需要等他。壞處是我想講垃圾話的時候，只有自己一個人。\n\n都已經這麼多年了，我還是覺得他的吉他好好聽。"],["台北的雨","2026年7月13日 23:52","原本是10號的那場，結果改來改去，今天才真的結束。聽到冠佑說不捨，才發現自己根本也沒有準備好。\n\n下次我們再見面會是什麼時候呢。大概是很普通的一天吧。去工作室寫歌，也可能只是約吃飯。\n\n如果是那樣就好了，明明我們已經沒有那麼多理由見面了。"],["9/26","2026年9月26日 23:43","杭州收工。回飯店才發現手機螢幕還亮著，是十一年前那天的照片。\n\n他那頂帽子到現在都還在家裡，據說已經不讓我洗了。\n\n我傳給他一個笑臉。他也傳回來一個。沒什麼話，再過十一年也還可以這樣就好了。好想回台北，馬上就到他的身邊。",2],["生日當天","2026年12月6日 17:48","花籃上四個字，「一場夠嗎？」\n\n靠北，這個人真的沒有要放過我。\n\n坐在休息室的椅子上，手機看了一次又一次，忽然發現今天最想聽到的不是什麼很厲害的祝福。\n\n知道他有來，好像就沒有剛剛那麼緊張了。"],["又看了一次之前的影片","2026年12月24日 18:04","2024–2025 跨年拍好的片段。\n\n那時候請媽媽幫忙，是因為想讓詠詠有一次叫阿嬤的機會。今天再想起來，才發現有好多事情不是努力就能讓它重新來過的。我總覺得虧欠阿翊，如果我不叫他一起組樂隊，獸媽會不會現在還好好的？\n\n我只是在努力做一些，還可以留下來的東西，讓大家不要遺憾。\n\n阿翊說他有很多和媽媽的合照，等回去跟他一起看。"],["手機整理","2026年12月24日 21:07","把最近刪除鎖起來了。這個密碼不要用生日了，不然要是有人撿到我的手機一下子就打開了。\n\n用那個日子吧，那通只有九秒的電話，我一直沒有忘。還好你還在我身旁，溫尚翊。"]]];
 
-最後一個是本人自己加的。
+const lineMain=[["","2025年12月22日 · 上海"],[0,"阿澤說你在醫院？","21:31"],[0,"陳信宏","21:34"],[1,"沒事啦 剛剛手機放在他那邊","21:41"],[1,"你不要擔心哦","21:42"],[0,"晚一點再打給你","21:44"],["","2025年12月23日"],[1,"阿翊","00:03"],[1,"真的有一點點痛","00:04"],[1,"已收回訊息","00:04"],[0,"我知道","00:06"],[1,"你什麼時候可以來抱抱我","00:08"],[0,"開門","00:09"],[0,"水杯左邊 手機我放在枕頭旁邊","08:41"],[1,"你怎麼買了這麼多早餐","08:45"],[0,"不知道你能吃什麼","08:46"],[1,"阿翊買的都可以吃","08:47"],[0,"那先吃一點 不要只喝咖啡","08:48"],[1,"知道了啦溫師傅","08:50"],["","2025年12月27日 · 台中"],[0,"手還會痛嗎","11:36"],[1,"不會欸 我今天要去笑瑪莎","11:42"],[0,"你不要亂比手勢啦","11:43"],[1,"你不給我比心喔","11:45"],[0,"靠北 你吃了沒","11:45"],[1,"吃了兩口","11:46"],[0,"兩口也算吃喔","11:46"],["","2025年12月31日 · 台中"],[0,"帽子拿了嗎","17:12"],[1,"拿了！","17:14"],[0,"吃一點再上去","17:15"],[1,"好啦 媽媽","17:16"],[0,"靠","17:16"],["","2026年1月1日"],[1,"新年快樂阿翊","00:27"],[0,"新年快樂","00:28"],[0,"等一下要不要一起走","00:28"],[1,"你早點回家 今年的第一天要睡飽","00:31"],[0,"你咧","00:31"],[1,"我也會睡飽","00:36"],[0,"……","00:36"],[1,"你外套在我這","09:12"],[0,"我晚上拿","09:16"],[1,"要不要我叫阿邦送去","09:16"],[0,"不要 我自己去","09:17"],[1,"好哦 嗯……晚餐要吃嗎","09:18"],[0,"吃啊 幹嘛問這種問題","09:18"],[1,"好耶","09:20"],["","2026年2月16日"],[0,"新年快樂","23:35"],[1,"阿翊新年快樂～","23:36"],[1,"詠詠睡了嗎","23:36"],[0,"剛睡著 剛剛跟我說等一下要起來看煙火","23:37"],[1,"哈哈哈 又睡著了哦","23:38"],[0,"她說夢裡也可以看","23:39"],[1,"好可愛","23:40"],["","2026年3月25日 · 香港"],[0,"終於見到你欸","11:48"],[1,"不是有一直見面嗎 視訊啦","11:49"],[0,"視訊你一半時間都是鼻孔","11:50"],[1,"靠北喔","11:50"],[0,"菠蘿包我先拿了一個","12:06"],[1,"留一口給我","12:07"],[0,"剩半個","12:07"],["","2026年3月28日 · 香港（架空章節）"],[1,"今天talking 的時候可以跟大家講那件開心的事嗎","13:14"],[0,"先不要啦","13:19"],[1,"我沒有要說細節 就說你要有一個新的開始了","13:20"],[0,"可是我還沒想要說","13:21"],[0,"這不是我一個人的消息欸","13:22"],[1,"嗯嗯知道了","13:24"],[0,"等我們都準備好了再講","13:25"],[1,"好","13:26"],[1,"阿翊今天那一段不要笑我","18:03"],[0,"你把詞記熟就好啦","18:05"],[1,"知道了！","18:06"],[0,"剛剛下台那個","22:49"],[0,"我以為我們下午講好了","22:49"],[1,"我沒有說是什麼事情呀","22:51"],[0,"陳信宏","22:52"],[0,"沒有明講 不代表大家不會猜","22:53"],[1,"可是我是真的很替你高興","22:54"],[0,"我知道你高興","22:56"],[0,"但你不能替我決定什麼時候說","22:57"],[1,"……","23:03"],[1,"對不起","23:05"],[0,"我現在真的有點生氣","23:07"],[1,"嗯","23:10"],[1,"那你先回去休息吧","23:11"],[0,"好，有事情明天再講","23:15"],[1,"晚安","23:19"],["","2026年3月29日 · 香港"],[0,"到房間說一聲","23:26"],[1,"到了","23:29"],[0,"有熱水嗎","23:29"],[1,"有","23:30"],[1,"阿翊","23:36"],[0,"嗯","23:37"],[1,"沒事 晚安","23:42"],[0,"晚安","23:43"],["","2026年3月31日"],[1,"昨天是不是又問了很蠢的問題","10:08"],[0,"不會","10:10"],[1,"哈哈 好","10:12"],[0,"真的不會","10:13"],[0,"你下來吃個早餐好不好","10:13"],[1,"十分鐘","10:16"],[1,"阿翊這個蛋真的不好吃","10:31"],[0,"我剛剛也是這樣說","10:31"],[1,"你吃得比我快耶","10:32"],[0,"因為你一直講話","10:32"],[1,"不跟你講話了","10:33"],[0,"培根給你","10:33"],[1,"好耶","10:34"],["","2026年4月1日"],[1,"昨天問了很煩的問題對不起","08:13"],[0,"你怎麼還在想","08:15"],[1,"沒有啦","08:16"],[1,"阿翊我真的好愛你哦","08:17"],[0,"我也愛你啊 白痴","08:17"],[0,"你下來 早餐換一家","08:18"],[1,"好！","08:18"],["","2026年4月20日 · 報喜（架空私訊）"],[0,"我今天發了哦","16:28"],[0,"你有看到嗎","16:29"],[0,"剛才那篇","17:06"],[0,"阿信？","18:22"],[0,"不用急著回我啦","19:41"],[0,"只是想跟你說一聲","19:42"],[1,"阿翊","22:42"],[1,"恭喜你啊。真的很高興 小朋友平平安安的","22:43"],[1,"我今天有看到你的文章","22:43"],[0,"嗯 謝謝","22:45"],[1,"我下午就看到了","22:49"],[1,"對不起 不是故意不回你","22:50"],[0,"你在忙嗎","22:52"],[1,"沒有","22:54"],[1,"已收回訊息","22:54"],[1,"我打了好多次 不知道你會不會又生我的氣","22:57"],[0,"3/28那件事？","22:59"],[1,"嗯","23:00"],[1,"我就只是 好希望大家也會替你開心","23:01"],[1,"可是後來我知道了啦 不該在你還不想說的時候講","23:03"],[0,"那天我有生氣啊","23:05"],[0,"可是今天我傳訊息給你 是想跟你分享好消息","23:06"],[0,"不是要你再跟我說一次對不起","23:06"],[1,"阿翊……","23:09"],[0,"你今天有吃飯嗎","23:11"],[1,"沒有很餓","23:13"],[0,"陳信宏","23:13"],[1,"好啦我等一下去吃","23:14"],[1,"我想幫小朋友買繪本 會不會太早了","23:16"],[0,"早是有一點哈哈哈","23:17"],[1,"那先買起來嘛","23:18"],[0,"好啦","23:19"],[1,"以後我還可以教他玩遊戲嗎","23:21"],[0,"他現在還小欸","23:22"],[1,"我又沒有說現在！！","23:23"],[0,"哈哈哈哈 白痴","23:24"],[1,"阿翊","23:28"],[1,"我真的很愛你哦","23:29"],[0,"我知道","23:31"],[0,"我也愛你","23:31"],["","2026年4月21日"],[0,"早安","09:18"],[0,"看到了你寫的那篇","09:18"],[1,"早安～我改了好久哦","09:20"],[0,"幹嘛把自己放到最後面","09:21"],[1,"哪有 大家都很辛苦呀","09:23"],[0,"可是你也是五月天啊","09:24"],[1,"……","09:25"],[1,"阿翊你今天很會講話欸","09:26"],[0,"哪有啦","09:27"],[0,"下一站也要一起好好唱","09:28"],[1,"好","09:28"],[1,"要記得幫我跟小朋友說我也很期待見到他哦","09:29"],[0,"好啦 你先去吃早餐","09:31"],[1,"我現在就去買蔥抓餅","09:32"],[0,"加蛋？","09:33"],[1,"當然！","09:33"],["","2026年4月22日"],[1,"剛看到你傳的照片","13:11"],[1,"手指好小喔","13:12"],[0,"對啊 哈哈","13:16"],[1,"那我下次來帶東西","13:18"],[0,"不要再買一大堆喔","13:18"],[1,"我還沒說要買什麼欸","13:19"],[0,"我還不知道你喔","13:20"],["","2026年4月29日"],[0,"明天彩排你有收到時間嗎","21:31"],[1,"收到啦 我會早點回去睡","21:32"],[1,"團長大人也要","21:32"],[0,"好","21:33"],["","2026年5月10日 · 北京"],[1,"今天那段你還好嗎","00:18"],[0,"嗯","00:22"],[0,"你媽媽最近好嗎","00:23"],[1,"很好欸 昨天還唸我不要一直熬夜","00:24"],[0,"哈哈哈 她說得對","00:25"],[1,"下次回去一起吃飯吧","00:28"],[0,"好","00:28"],["","2026年5月11日"],[0,"影片我也發了","21:41"],[1,"有看到喔","21:44"],[1,"今天想吃什麼","21:44"],[0,"不要又是雞腿啦","21:45"],[1,"你不吃喔","21:45"],[0,"吃","21:46"],["","2026年6月12日"],[0,"#2","02:18"],[0,"翻到這張","02:18"],[1,"戴帽子的是誰啊哈哈哈哈哈哈","09:03"],[0,"你男朋友拍的","09:04"],[1,"他拍照技術好差欸","09:07"],[0,"哦 那我刪掉","09:07"],[1,"不行！！","09:08"],["","2026年7月3日 · 台北"],[0,"三天才回訊息喔 陳信宏","23:18"],[1,"不是在說你啦","23:18"],[0,"好啦 那你今天回幾天","23:19"],[1,"三秒","23:19"],[0,"靠北哈哈哈哈","23:20"],[1,"你現在在哪","23:20"],[0,"你後面","23:21"],["","2026年7月5日"],[1,"今天那個跆拳道姊姊","23:34"],[0,"我真的沒想到她會這樣講","23:35"],[1,"你剛剛都不講話了","23:36"],[0,"你自己也一樣","23:36"],[1,"想說如果是詠詠 你一定很驕傲","23:39"],[0,"她不用保護任何人啊 她快樂就好","23:42"],[1,"嗯","23:43"],[0,"我也想保護她","23:45"],[1,"我知道啊","23:46"],["","2026年7月8日"],[0,"今天要去哪裡哭？","23:08"],[1,"哈哈哈哈哈","23:08"],[1,"大安森林公園啦","23:09"],[0,"現在很熱喔 你自己去","23:09"],[1,"你不陪我喔","23:10"],[0,"買冰給你啦 白痴","23:11"],["","2026年7月12日"],[0,"我現在連這首歌是第幾次彈都不知道","16:09"],[1,"我幫你算","16:10"],[0,"免了 你先去躺一下","16:10"],[1,"好啊 你也來","16:11"],[0,"我現在去拿便當","16:12"],[1,"我一樣那個～～","16:12"],["","2026年7月13日 · 收官"],[1,"今天回家先睡覺 好不好","23:58"],[0,"好啊","23:58"],[1,"明天會不會覺得很奇怪","23:59"],[0,"明天就明天再說啊","23:59"],["","2026年7月14日"],[1,"醒了","13:27"],[0,"你今天真的不用去場館啦","13:30"],[1,"我知道啦 可是手還是習慣去拿耳機","13:31"],[0,"找我吃飯啊","13:32"],[1,"好主意","13:33"],["","2026年7月16日 · 休息日"],[0,"早上好","10:06"],[1,"早上好阿翊～～","10:07"],[1,"抱抱","10:08"],[0,"等一下見面再抱啦","10:09"],[1,"親親","10:10"],[0,"靠北 你先去吃早餐","10:11"],[1,"我要去買豆花","14:05"],[0,"我在等你換衣服欸","14:06"],[1,"你先幫我點！","14:07"],[0,"……你人在哪","14:08"],[1,"鏡子前面","14:09"],[0,"好 過來 我們一起去","14:09"],["","2026年7月28日"],[0,"吉他錄好了 檔名不要又改掉","20:42"],[1,"好哦 傳我","20:43"],[0,"你那邊錄了沒","20:43"],[1,"剛錄完～","21:08"],[0,"有一個地方我留空給你","21:12"],[1,"聽到了！","21:25"],[1,"隔這麼遠還是知道你想彈什麼","21:26"],[0,"靠北又在講什麼啦","21:26"],["","2026年8月9日"],[1,"冰箱裡那個優格是你的嗎","15:39"],[0,"是啊","15:40"],[1,"我吃掉了","15:40"],[0,"那你問屁喔","15:41"],[1,"跟你報備嘛","15:42"],["","2026年9月25日"],[1,"阿嬤那一幕可以不要剪那麼快嗎","16:20"],[0,"哪一段","16:24"],[1,"以前跨年拍的那段，我媽媽的背影，詠詠喊阿嬤那裡","16:28"],[0,"好啊","16:29"],[0,"照你想的弄吧","16:29"],[1,"……","16:34"],[1,"阿翊","16:34"],[0,"怎樣","16:36"],[1,"我想你","16:42"],[0,"我在外面","16:43"],[0,"出來啊","16:43"],["","2026年9月26日 · 柏林照片"],[1,"欸 9/26","01:03"],[0,"知道啦","01:05"],[1,"十一年欸","01:06"],[0,"那頂帽子還在喔","01:08"],[1,"我今天在杭州 晚點再打給你","01:09"],[0,"好啊 你先睡","01:10"],[1,"你也是","01:10"],["","2026年11月28日"],[1,"生日快樂！！","00:00"],[1,"今年不可以嫌蛋糕太甜","00:00"],[1,"阿翊生日快樂！","00:00"],[0,"到底為什麼要每年買這麼大一個","00:01"],[0,"謝啦","00:01"],[1,"才可以吃到明年","00:02"],[0,"白痴","00:02"],[1,"晚上我要去大巨蛋 先跟你說哦","00:02"],[0,"明年你還要買一個新的","00:03"],[0,"我知道啦 唱好一點","00:03"],[1,"蛋糕留給我","00:03"],[0,"想太多","00:04"],[1,"拜託啦","00:04"],[0,"好啦 留你的草莓","00:05"],[1,"好啊","00:06"],["","2026年12月6日"],[0,"生日快樂","00:00"],[1,"謝謝我男朋友","00:00"],[0,"生日快樂啊 陳信宏","00:00"],[0,"要許願嗎","00:01"],[1,"謝謝阿翊～～","00:01"],[1,"你今天會來嗎","00:01"],[1,"今年有一個很大的願望","00:02"],[1,"想陪你把第二個願望實現","00:03"],[0,"那你可不可以自己也許一個","00:03"],[0,"你不要管我 先唱好","00:03"],[1,"好哦","00:03"],[1,"好 那我想跟你一起吃早餐","00:05"],[0,"這哪要許願","00:05"],[1,"花我看到了 一場夠嗎是怎樣","17:31"],[0,"字面意思啊哈哈","17:32"],[1,"你來了我就不緊張了","17:34"],[0,"少來啦","17:35"],["","2026年12月15日 · 台北大巨蛋"],[0,"耳機放錯盒了","12:08"],[1,"怎麼又是你","12:09"],[0,"很久沒拿了啊","12:09"],[1,"你看你 不是我一個人在退步","12:10"],[0,"靠北 我在練喔","12:11"],[1,"等一下一起走","12:12"],["","2026年12月20日"],[0,"@","02:53"],[1,"後面不要剪喔","02:54"],[0,"最後九秒又沒東西","02:54"],[1,"才有","02:54"],[1,"借我九秒","02:55"],[0,"給你啦","02:55"],["","2026年12月21日 · 上海"],[1,"昨天你的手怎麼樣","11:47"],[0,"早就恢復了啦","11:48"],[1,"暖暖包要多拿兩個","11:49"],[0,"你自己穿多一點","11:50"],[1,"哦 我有","11:50"],[0,"你每次都說有","11:51"],["","2026年12月23日"],[1,"阿翊阿翊","18:12"],[0,"怎樣","18:12"],[1,"你頭多大","18:13"],[0,"蛤？","18:13"],[1,"沒事","18:15"],[0,"你又幹嘛了","18:15"],[1,"什麼都沒有！","18:16"],[1,"阿翊","22:02"],[0,"蛤","22:03"],[1,"我愛你","22:03"],[0,"我也愛你","22:04"],[1,"哈哈哈你都不問我幹嘛突然這樣","22:04"],[0,"想講就講啊","22:05"],[1,"那我明天還要講","22:06"],[0,"可以啦","22:06"],["","2026年12月24日"],[1,"今天又看到以前的VCR","17:46"],[0,"嗯嗯 2024跨年那段喔","17:50"],[1,"對 那時候真的很想讓詠詠叫一聲阿嬤","17:53"],[0,"我知道","17:55"],[1,"如果可以再聽一次就好了","17:56"],[0,"檔案還在啊 等你回來一起看","17:58"],[0,"收了","23:41"],[0,"想吃什麼","23:41"],[1,"麵 加蛋","23:43"],[0,"好","23:44"],[1,"阿翊","23:55"],[0,"嗯？","23:55"],[1,"我在樓下等你","23:56"],[0,"外面冷 進去等","23:56"],[1,"那你快一點","23:56"],[0,"好","23:56"]];
+const band=[["","2025年12月22日 · 上海"],[2,"大家到住的地方報一下平安喔","22:08"],[3,"到了","22:10"],[4,"我也到了","22:11"],[1,"大家不要擔心我喔！早點休息","22:13"],[0,"你先不要一直回訊息","22:13"],[3,"對啦主唱大人今天打字額度用完了","22:15"],[2,"有需要就說，我們在。","22:16"],[4,"明天先別排太滿","22:17"],[1,"嗚嗚我愛大家","22:18"],[3,"好 現在去休息","22:18"],["","2025年12月24日"],[4,"有人把工作室那袋糖果帶走了嗎","15:23"],[1,"不是我","15:24"],[3,"我們還沒說誰嫌疑最大欸","15:24"],[0,"他拿了兩顆","15:25"],[1,"溫尚翊！！！","15:25"],[2,"哈哈哈 聖誕快樂喔各位","15:29"],[4,"聖誕快樂 記得多吃一點","15:30"],["","2025年12月31日 · 台中"],[2,"到後台記得吃東西，等一下忙起來就沒時間了","16:02"],[4,"我帶了熱茶","16:06"],[3,"怪獸你那袋零食放哪裡","16:07"],[0,"你腳旁邊","16:07"],[3,"喔 謝謝 我以為那袋是阿信的","16:08"],[1,"被發現了嗎","16:09"],[0,"你還是不要吃太多","16:10"],[1,"跨年欸～","16:11"],[3,"跨年也不是讓你一口氣吃五包的意思","16:11"],["","2026年1月1日"],[2,"新年快樂！！辛苦大家了","01:17"],[4,"新年快樂 身體健康","01:18"],[3,"新年快樂 我現在要去躺平","01:18"],[0,"好好睡喔大家","01:19"],[1,"大家都要平安！明年還要在這裡一起講這句話","01:22"],[3,"今年才過一個小時你已經在預約明年了","01:23"],[0,"哈哈哈哈哈","01:24"],["","2026年3月24日 · 香港"],[2,"今天大家注意一下彩排流程，先別趕","13:32"],[4,"收到","13:33"],[3,"我有種今天台下比台上更想看彩排的預感","13:34"],[1,"那我今天可以唱錯嗎","13:35"],[0,"不可以故意","13:35"],[1,"我哪有故意","13:35"],[3,"要不然你先在群組練節奏","13:36"],[2,"不要再考他了哈哈","13:36"],[4,"等一下見","13:37"],["","2026年3月25日"],[3,"誰拿走最後一個菠蘿包","12:04"],[0,"我只有吃半個","12:05"],[1,"另一半我吃了","12:05"],[3,"你們兩個是怎樣","12:06"],[4,"還有一盒在我這","12:09"],[2,"謝謝救命","12:10"],["","2026年3月28日 · 香港（架空章節）"],[2,"今晚下台再對一下明天的流程","15:21"],[4,"收到","15:22"],[3,"先幫忙留我的那份便當 我等一下去拿","15:24"],[0,"好","15:25"],[1,"大家今天一起加油！","17:39"],[2,"一起加油","17:40"],[4,"辛苦啦，明天再一起把最後一場唱好","23:37"],[3,"明天也是生日 先不要在群組討論工作了啦","23:38"],[0,"好","23:39"],[1,"大家晚安","23:40"],[2,"晚安！","23:42"],["","2026年3月29日 · 成軍日"],[1,"五月天生日快樂！！","00:00"],[0,"生日快樂🎂","00:00"],[2,"大家生日快樂，真的很謝謝這些年一起走過","00:02"],[4,"生日快樂 好好照顧自己","00:02"],[3,"生日快樂 這群人待太久了吧","00:03"],[0,"那你還要繼續待嗎","00:03"],[3,"不然我現在去哪裡啦","00:04"],[1,"那我們就約下一次生日哦","00:05"],[4,"好","00:05"],[2,"好","00:05"],["","2026年4月20日 · 報喜（架空群聊）"],[4,"恭喜啦團長！大家平安就好","16:26"],[2,"太好了！！辛苦了，恭喜你們～","16:27"],[3,"恭喜 二寶爸！","16:28"],[0,"謝謝大家😊","16:30"],[2,"最近能休息就多休息，有事情跟我們說","16:36"],[3,"對 工作晚點再聊","16:36"],[0,"謝啦各位","16:38"],[4,"改天聚一聚啊","17:08"],[3,"好啊 到時候你們不要又叫我挑餐廳","17:12"],[2,"哈哈哈","17:13"],[1,"恭喜怪獸！！小朋友要快快樂樂平平安安哦❤️","22:47"],[0,"謝謝啦阿信","22:48"],[2,"大家平安真的最重要","22:49"],[1,"我是說真的等長大可以一起玩遊戲嗎！！","23:36"],[3,"主唱大人今天晚上終於出現要搶小朋友玩具了","23:37"],[4,"等他長大啦😂","23:38"],[0,"哈哈哈哈哈","23:38"],["","2026年4月21日"],[1,"早安大家 昨天真的很開心","09:12"],[2,"主唱你有睡嗎","09:13"],[1,"有一點點","09:14"],[4,"記得吃飯，再忙也要顧自己","09:15"],[0,"他昨天一直說要買小朋友玩具","09:16"],[3,"建議只准買一份 不然會變成他自己的玩具","09:16"],[1,"蔡昇晏 我看你很了解我嘛","09:17"],[3,"廢話 快三十年了好不好","09:18"],[2,"哈哈哈","09:18"],[0,"改天大家吃飯","09:19"],[4,"好啊，不用趕","09:19"],["","2026年4月29日 · 鳥巢前夕"],[2,"明天的流程再確認一次，大家早點回去睡","21:08"],[0,"好 先試完這把","21:09"],[4,"我這邊沒問題","21:10"],[3,"主唱要不要把明天的水放在你看得到的地方","21:11"],[1,"你不要用那種我會忘記喝水的語氣","21:12"],[3,"你會喔","21:12"],[0,"哈哈哈","21:12"],[1,"你們兩個！！","21:13"],[4,"晚安各位 明天見","21:15"],["","2026年5月10日"],[2,"母親節快樂，大家記得打電話回家喔","10:01"],[3,"有打啦","10:04"],[1,"晚點唱完再打一次","10:07"],[0,"嗯","10:08"],[4,"今天大家加油","10:09"],["","2026年5月18日"],[4,"辛苦啦 大家收工","23:36"],[2,"辛苦大家了！回去好好休息","23:37"],[3,"我到底在這裡吃了多少頓宵夜","23:38"],[0,"自己算","23:38"],[1,"可是明天不用上台好奇怪哦","23:39"],[3,"拜託你先睡覺再奇怪","23:40"],[1,"遵命","23:41"],["","2026年7月8日"],[3,"請問大安森林公園今年有哭泣場嗎","23:42"],[0,"你問主唱","23:43"],[1,"我有說要買票嗎","23:44"],[2,"我負責帶面紙","23:46"],[4,"哈哈哈哈","23:47"],["","2026年7月12日"],[3,"我剛才是不是在這裡開過演唱會","15:58"],[0,"你剛剛是夢到的啦","15:59"],[4,"再過三個小時又要飛機了","15:59"],[2,"先吃吧","16:00"],[1,"誰拿錯我的水瓶","16:01"],[3,"你先看一下你手上那瓶","16:02"],["","2026年7月14日"],[4,"今天可以睡到自然醒嗎","10:33"],[3,"你不要問 已經醒了","10:35"],[2,"謝謝大家喔","11:07"],[0,"辛苦了各位","11:08"],[1,"大家平安就好 先休息喔","11:12"],["","2026年7月16日"],[3,"你們有沒有看到我放工作室的轉接頭","14:31"],[2,"是不是在鼓那邊的小盒子？","14:32"],[4,"我上次看到一個貼藍色膠帶的","14:33"],[0,"那個我的","14:34"],[1,"那我的咧","14:35"],[3,"你也有喔？？","14:36"],[1,"我想起來我借怪獸了","14:36"],[0,"你借的不是同一個啦","14:37"],[4,"先不要拆工作室找東西😂","14:39"],["","2026年7月28日"],[1,"吉他的檔案已經收到了","21:26"],[3,"請問我們團有新歌了嗎","21:27"],[0,"沒有啦 是翻唱","21:27"],[3,"好 我又可以睡了","21:28"],[2,"哈哈哈哈","21:29"],["","2026年9月25日 · 影像確認"],[2,"今天看片有需要調整的先記下來","13:02"],[4,"好，原始的版本都留著吧","13:03"],[3,"看起來以前的髮型沒有辦法銷毀了","13:05"],[1,"一定要留！","13:06"],[0,"我也覺得要留","13:07"],[3,"兩位可以不要這麼有默契嗎","13:07"],[2,"哈哈哈 沒事 都留下來","13:08"],["","2026年11月28日"],[2,"團長生日快樂 健康平安！🎂","00:01"],[3,"溫尚翊生日快樂！今年蛋糕不要又吃到隔天","00:02"],[4,"生日快樂 期待你新年繼續彈琴","00:02"],[1,"祝我們怪獸先生生日快樂！！！","00:03"],[0,"謝謝大家❤️","00:04"],[3,"樓上請冷靜","00:05"],[1,"不能多一個驚嘆號嗎","00:05"],[0,"可以啦","00:06"],[2,"團長生日快樂！","00:07"],[4,"生日快樂 平安健康","00:08"],[3,"生日快樂 今年不要把蛋糕放到明年","00:09"],[0,"哈哈哈謝謝","00:12"],[1,"生日快樂阿翊！！","00:13"],[3,"你剛剛不是私訊過了嗎","00:14"],[1,"可以再一次啊","00:15"],["","2026年12月6日"],[0,"生日快樂阿信","00:00"],[2,"阿信生日快樂喔！","00:01"],[4,"生日快樂 照顧自己","00:01"],[3,"陳信宏生日快樂 今年不要許願要工作","00:02"],[1,"那我許願大家請我吃飯","00:03"],[3,"你本來就會來蹭飯","00:03"],[0,"好啦生日快樂","00:04"],[1,"愛你們～","00:05"],[3,"祝壽星一切順利","10:06"],[2,"加油！生日快樂","10:07"],[4,"今天好好唱喔","10:08"],[0,"一場夠嗎？","10:09"],[1,"你們煩死了哈哈哈哈謝謝","10:11"],["","2026年12月15日"],[3,"我沒有忘記key是忘記帶腦","22:35"],[0,"很誠實喔","22:36"],[1,"所以我們明天還要不要彩排","22:37"],[2,"先吃晚餐好嗎","22:38"],[4,"大家辛苦了","22:41"],["","2026年12月21日"],[2,"手都還好嗎？","10:35"],[0,"好啦可以彈","10:36"],[1,"暖暖包再多準備一些","10:36"],[3,"我的頭髮才是命脈","10:38"],[0,"好了知道了哈哈哈","10:39"],["","2026年12月24日"],[2,"明天改兩點半喔","15:20"],[3,"看到","15:21"],[0,"好","15:22"],[4,"OK","15:27"],[2,"阿信呢","16:03"],[0,"他說好","16:04"],[1,"手機在充電啦","16:19"],[3,"手機沒電但是怪獸電量是滿的","16:20"],[1,"蔡昇晏聖誕快樂！！","16:21"],[4,"哈哈哈 聖誕快樂","16:22"],[2,"平安夜快樂，大家平安","16:22"]];
+const priv=[[["","2025年12月22日"],[0,"阿信晚點如果傳群組說沒事你不要真的信他","22:16"],[3,"知道啦 我剛剛也有問","22:18"],[3,"你人也不要慌 有事情說","22:19"],[0,"嗯 我去看看","22:20"],[3,"到了說一聲","22:21"],["","2026年1月2日"],[3,"外套找到了沒","16:03"],[0,"拿了","16:04"],[3,"我還以為你外套有三件要輪流忘在那裡","16:04"],[0,"靠北","16:05"],[3,"吃到飯就好啦","16:06"],["","2026年3月28日 · 香港（架空章節）"],[0,"你剛剛有聽他talking嗎","23:27"],[3,"有啊 怎樣","23:28"],[0,"我下午有跟他講那件事先不要提","23:29"],[0,"我知道他替我高興，可是我跟家人都還沒決定什麼時候要公開","23:30"],[3,"那你明天再跟他講清楚啊","23:32"],[0,"我有講了 我是真的有點生氣","23:33"],[3,"那就先各自睡覺","23:34"],[3,"你可以生氣 也可以晚點再好好講 不代表你們的關係就沒了","23:34"],[0,"嗯","23:36"],["","2026年3月31日"],[0,"他又問我那件事","14:12"],[3,"組團？","14:13"],[0,"嗯","14:13"],[0,"我每次都回答沒有，可是講完他就不說了","14:14"],[3,"你有沒有跟他講過你不後悔的是什麼","14:16"],[0,"什麼意思","14:16"],[3,"不是回答考卷啦 你喜歡的日子、很爛的日子都可以說啊","14:18"],[3,"他那個人有時候聽一句好聽的話反而覺得你在騙他","14:19"],[0,"幹有道理","14:20"],[3,"好 我諮詢費記在你帳上","14:21"],["","2026年4月20日"],[3,"再次恭喜二寶爸 群組太吵了","16:49"],[0,"謝啦","16:50"],[3,"工作晚幾天再弄也沒差","16:51"],[0,"大家真的很幫忙","16:52"],[0,"阿信今天有跟你講什麼嗎","19:48"],[3,"剛剛問他有沒有看到 他還沒回我","19:49"],[0,"我怕他想到三月那一天","19:50"],[3,"那你自己有想清楚要跟他講什麼了嗎","19:52"],[0,"我也不是不想讓他高興啊","19:53"],[3,"那就跟他這樣說嘛","19:54"],[0,"嗯","19:56"],[0,"剛剛他回我了","23:39"],[3,"有好好講就好","23:40"],[3,"恭喜你們今天可以早點去睡覺","23:41"],[0,"哈哈哈","23:42"],["","2026年4月21日"],[0,"有看到阿信早上那篇嗎","10:24"],[3,"有","10:24"],[0,"他真的很愛寫","10:25"],[3,"習慣就好 他又不是第一天當主唱","10:25"],[0,"不是啦","10:27"],[0,"他把謝謝都寫到快沒有自己的位置了","10:27"],[3,"那你記得跟他說謝謝","10:29"],[3,"不是謝他發文 是謝他也是這個團的一個人","10:29"],[0,"嗯","10:31"],[3,"這麼認真的對話要不要截圖給我自己表揚一下","10:31"],[0,"你真的很煩哈哈","10:32"],["","2026年5月10日"],[0,"今天他媽媽有打電話來嗎","11:02"],[3,"你問他比較快吧","11:03"],[0,"沒事啦 想說晚點去吃飯","11:04"],[3,"吃啊 你也要吃喔","11:04"],["","2026年7月5日"],[0,"剛剛那個姊姊真的很厲害","23:55"],[3,"小朋友比我們勇敢很多","23:57"],[0,"嗯啊","23:58"],[3,"你不要回家就讓她學跆拳道喔哈哈","23:59"],[0,"靠北不會啦","23:59"],["","2026年7月16日"],[3,"轉接頭找到了 是我包包裡","14:59"],[0,"……","14:59"],[3,"不要這麼冷淡 這不是有進展嗎","15:00"],[0,"恭喜你喔蔡先生","15:00"],["","2026年11月29日"],[3,"昨天蛋糕剩多少","15:08"],[0,"還有一點","15:08"],[3,"我以為你們要吃到明年","15:09"],[0,"他有分給大家啦","15:10"],[3,"終於有進步了","15:11"]],[["","2025年12月22日"],[3,"你晚點不要又跑去處理工作的事","22:22"],[1,"我只有回一下訊息嗎","22:23"],[3,"是叫你先不要回","22:24"],[1,"好啦","22:25"],[3,"怪獸有去找你了嗎","22:26"],[1,"嗯嗯","22:26"],[3,"那我比較放心了","22:27"],[1,"蔡昇晏也去睡覺！","22:28"],["","2026年1月1日"],[3,"是不是有人今年一直喊要一起吃飯然後自己不吃","10:03"],[1,"誰啊","10:09"],[3,"陳姓主唱","10:10"],[1,"那是還沒睡醒！","10:11"],[3,"好好好 你醒了再跟我辯論","10:11"],["","2026年3月28日 · 香港（架空章節）"],[1,"欸 我好像真的把阿翊惹生氣了","23:28"],[3,"你們剛剛怎麼了","23:29"],[1,"我下午有問他能不能跟大家分享他要有新的開始","23:30"],[1,"他說不要 我剛剛沒有講是什麼事情 但他還是不高興","23:31"],[3,"他既然跟你說了先不要 那就不要讓大家猜啦","23:33"],[1,"我知道了 我真的沒有想要讓他為難","23:35"],[3,"我知道啊 可是這個時間點不是你決定的","23:36"],[1,"嗯","23:38"],[1,"我只是好想要大家也跟我一樣替他開心","23:39"],[3,"等他說的時候你再開心一次嘛 你又沒有少掉那份開心","23:41"],[1,"好啦","23:43"],[3,"下次再直接跟他講 先睡","23:44"],["","2026年3月31日"],[1,"欸 如果一件事情過了很久還是會想 怎麼辦","14:02"],[3,"想就想啊","14:04"],[1,"我好怕我每次講了就讓阿翊又要安慰我","14:05"],[3,"那你這次不要先問他後不後悔","14:06"],[3,"先讓自己吃一頓飽的再煩惱啊","14:07"],[1,"我們早餐真的超難吃","14:08"],[3,"靠我又沒問你早餐店評論","14:08"],[1,"哈哈哈哈哈哈","14:09"],[3,"你看 你現在有笑了","14:10"],[1,"嗯 謝謝你","14:11"],["","2026年4月20日"],[3,"看到怪獸的文了嗎","17:12"],[3,"欸？","19:19"],[1,"有啦","21:42"],[3,"你終於出現了","21:43"],[1,"我看了好多次哦","21:43"],[3,"怎麼還沒回他","21:44"],[1,"我不知道怎麼開口欸","21:46"],[3,"你不是說真的很開心嗎","21:47"],[1,"是啊 可是3/28那天……","21:48"],[3,"不要每一次想起自己做得不好的事 就不敢做好現在想做的事","21:50"],[3,"今天他公開了 你現在祝福他 完全沒問題啦","21:51"],[1,"嗯","21:52"],[1,"你有沒有想過送小朋友什麼","22:02"],[3,"先不要買太多 你一定會連自己想玩的也買","22:03"],[1,"哈哈哈哈","22:04"],[3,"去傳訊息啦","22:05"],[1,"好好好","22:05"],[1,"我回他了","23:35"],[3,"恭喜你勇敢地傳了一封訊息","23:36"],[1,"蔡昇晏！！","23:36"],["","2026年4月21日"],[1,"我發文了","09:30"],[3,"看到了","09:31"],[3,"你有吃早餐嗎","09:31"],[1,"沒有 我寫完才發現天亮了","09:32"],[3,"去吃！！！拜託不要什麼都放在自己後面","09:33"],[1,"其實我真的好想好想跟大家繼續唱歌","09:35"],[3,"那就繼續啊","09:36"],[3,"我們又沒有要把你丟掉","09:36"],[1,"你可以不要這麼會講話嗎我會哭欸","09:37"],[3,"請把蔥抓餅買下去不要哭","09:38"],[1,"我要加蛋","09:39"],[3,"對啦！","09:39"],["","2026年7月3日"],[1,"我明明不是每次都三天才回","23:29"],[3,"你居然還記得要回喔","23:31"],[1,"你閉嘴","23:32"],[3,"欸哈哈哈","23:32"],["","2026年9月25日"],[1,"你看影片的時候是不是偷偷擦眼睛","16:51"],[3,"風很大啦","16:52"],[1,"影廳哪來的風","16:53"],[3,"閉嘴","16:53"],[3,"倒是你記得喝水 眼睛紅成那樣","16:54"],[1,"哈哈哈哈哈好","16:56"],["","2026年11月28日"],[1,"你等一下有要跟怪獸吃飯嗎","14:02"],[3,"他有家裡的安排 你要不要下班再問他","14:07"],[1,"噢好 我先去場館","14:08"],[3,"有空就吃 不用硬要今天","14:09"],["","2026年12月6日"],[1,"他真的來了欸","19:01"],[3,"我就問你現在是在驚訝什麼","19:02"],[1,"哈哈哈哈","19:03"],[3,"好好唱啦 壽星","19:04"],["","2026年12月24日"],[1,"欸你知道怪獸頭圍嗎","22:44"],[3,"我為什麼會知道","22:44"],[1,"我把他柏林那頂帽子洗小了啦","22:47"],[3,"你自己頭不是差不多","22:49"],[1,"我拿高麗菜撐著了","23:52"],[3,"……","23:53"],[3,"請你不要拍照給我看","23:54"],[1,"好吧那我傳給怪獸","23:54"],[3,"他看到應該真的會笑死","23:55"]]];
+const studio=[[["","2025年12月22日"],[5,"怪獸哥，行李我先幫你們送過去","07:21"],[0,"好 謝謝你","07:24"],[0,"再幫我留一份早餐 不要辣","07:25"],[5,"收到～","07:26"],["","2026年9月26日"],[5,"VCR 背影那段已整理好，原聲也留了","11:31"],[0,"好 把原始檔先留著","11:34"],[5,"詠詠喊阿嬤之後要直接切走嗎","11:36"],[0,"先不要 我想給阿信看","11:37"],["","2026年12月24日"],[5,"錄音室我收就好，怪獸哥先回去","22:31"],[0,"好 辛苦了","22:34"]],[["","2025年12月19日"],[6,"今天的安排先不要急著確認，你好好休息","08:03"],[1,"不好意思 麻煩妳了","08:06"],[6,"不用不好意思啦","08:07"],["","2026年3月24日"],[6,"彩排的時間都確認了，進場前先吃點東西","12:18"],[1,"好，我跟大家一起過去","12:21"],[6,"場館那邊如果有調整再通知你","12:22"],["","2026年3月29日"],[6,"晚餐要不要先送上來？","18:16"],[1,"不用了 謝謝艾姐","18:18"],[6,"好，想吃的時候跟我說","18:20"],["","2026年4月30日"],[6,"北京今天第一場，衣服跟流程確認好了","12:23"],[1,"收到，石頭他們也都到了嗎","12:31"],[6,"都在準備了 你慢慢來","12:32"],["","2026年7月3日"],[6,"今晚要留時間跟來賓確認一下動線","13:30"],[1,"好 我彩排結束就去找她","13:33"],[6,"先把午餐吃了再去","13:34"],[1,"哈哈哈收到","13:35"],["","2026年9月25日"],[6,"舊影像那幾段還有留，別擔心","17:03"],[1,"好 想再看一次","17:06"],[6,"我讓他們把版本整理好","17:08"],[1,"謝謝妳","17:09"],["","2026年9月26日"],[6,"杭州今天是第一場，走位彩排再確認一下","11:01"],[1,"收到，幫我把行程裡柏林那張備份留著喔","11:04"],[6,"好，我另外存一份","11:05"],["","2026年11月28日"],[6,"今晚大巨蛋19點，流程已確認","11:32"],[1,"知道了！今天麻煩妳了","11:38"],[6,"先吃午餐喔","11:39"],[1,"好","11:39"],["","2026年12月6日"],[6,"今天的行程比較滿，注意休息，生日快樂！","09:02"],[1,"謝謝艾姐！辛苦了","09:23"],[6,"台上就好好唱，其他交給我們","09:25"],["","2026年12月15日"],[6,"首輪盛典流程有最後一版，四位團員都收到","13:08"],[1,"好，石頭的那部分畫面有確認嗎","13:14"],[6,"有的，保留原版","13:15"],["","2026年12月20日"],[6,"上海比較冷，外套先不要脫，暖手包準備好了","14:58"],[1,"怪獸他們都有嗎？","15:03"],[6,"都有，別擔心","15:04"],["","2026年12月21日"],[6,"今天18點開演，大家的時間照昨天版本","12:20"],[1,"收到～今天讓吉他組先確認一下","12:27"],[6,"好，我會跟他們確認","12:28"],["","2026年12月26日"],[6,"跨年的節目播出資訊已經整理到檔案了","09:20"],[1,"好 謝謝艾姐 新年快樂先說","09:27"],[6,"新年快樂！記得休息喔","09:29"]]];
 
-陳信宏你到底是要我去哪裡買你。`],
-['這幾天','2025年12月19日 02:46',`拿冰袋不要直接貼皮膚。明天的行程已經有人處理了。
-衣服放在伸手就拿得到的地方，他不想麻煩人，等他開口就來不及了。
-
-剛才去拿水，回來發現他扶著床沿，自己站起來了。明明痛得嘴唇都白了，還笑著跟我說你看，我走得很好啊。
-
-我那一下真的很生氣。不是氣他不小心，是氣他看到我的第一個反應居然是先笑。
-
-後來他睡著，我把水杯挪近一點，把拖鞋轉過來。搬椅子的時候差點弄出聲音，還好沒吵醒他。
-
-手機亮起來，是他白天傳的那句沒事啦。
-
-我沒有回。人就躺在我眼前，還回什麼。
-
-只是在想，下次能不能不要一邊疼一邊跟我說沒事。`],
-['跨年','2026年1月1日 05:18',`收工，大家都很累。
-
-車上他先睡著。我以為這次總算真的睡了，後來發現我只要動一下，他就會把手收回去。
-
-以前不會的。以前這個人可以把我的腿當枕頭，腿麻了叫他起來，他還會叫我忍耐一下。
-
-今天我問他想不想吃東西，他說不用。問他回去要不要我陪，他也說不用。他說你忙這麼久了，早點回家。
-
-都很正常。每一句都沒有什麼問題。
-
-可是我想了很久，怎麼好像我有了很多可以離開他的理由，唯獨少了一個留下來的理由。
-
-回家才發現我的外套還在他那裡。
-
-算了。明天再去拿。
-
-（希望他不要又叫人送過來。）`],
-['不要刪','2026年3月31日 03:12',`香港。房間的冷氣聲好吵。
-
-他問我那個問題的時候，手上還捏著拆了一半的茶包，一直摳那條細細的線。
-
-我想說不是都講過了嗎。是真的講過很多次了。那個問題放在十幾歲、二十幾歲、四十幾歲的任何時候，我的答案都一樣。
-
-可是我突然想起來，他每次問完都會很快地笑一下，就像他問的其實也不是一件很重要的事。
-
-如果他真的不在乎答案，就不會問這麼多年。
-
-我早就知道自己失去了什麼，也知道自己得到了什麼。這些不是一張可以拿起橡皮擦，擦掉某個名字就變得比較漂亮的帳單。
-
-我也會想家。也會有很想回去的時候。那跟我想要跟他一起走這條路並不衝突。
-
-最麻煩的是他好像一直以為，只要自己再少要求一點，我就會過得比較好。
-
-不然我到底要怎麼跟你講啦，陳信宏。
-
-我想過得好。也想你過得好。
-
-不是二選一。`],
-['四月的照片','2026年4月20日 23:48',`今天是個值得好好記住的日子。新生命來到這個世界，我想讓家裡的每個人都平安。
-
-他傳來一大段祝福，尾巴還加了一個笨笨的笑臉。
-
-後來我回他謝啦，還有你自己也要好好的。
-
-結果他只回了一個好。
-
-明明以前我說好好的，他會回一堆亂七八糟的東西，說自己有多乖，叫我記得誇他。
-
-好想念那個很吵的傢伙。
-
-好想跟他說，喜歡一個人不代表你得把自己擺到最後面。家裡多了一份牽掛，不是誰的位子被擠掉了。
-
-他不用為了祝我幸福，就偷偷把自己從那幅畫裡擦掉。`],
-['柏林','2026年6月12日 02:14',`那天走了好久，他一直喊腳痠。回飯店的路上買了兩杯咖啡，結果晚上兩個人都睡不著。
-
-那頂帽子本來是我的。柏林的風從巷口拐過來，他的耳朵冷得紅紅的，還假裝沒事，手掌一直壓在耳朵上。
-
-我把帽子給他，他說太大。嫌完沒有要還。
-
-拍照的時候叫他退兩步，帽子滑下來把眼睛遮住了。拍完我往前走了三步，才發現後面沒有聲音。
-
-回去牽人。
-
-他這個人很奇怪，明明看不見路，手一伸就知道我會回來。
-
-我其實沒有那麼會記日期。可是那天牽著他的手走了很久，那隻手從冰的慢慢變成暖的，我一直記得。`,2],
-['電影剪輯／我的版本','2026年9月26日 01:36',`看片看到舊影像的時候，先注意到的居然是當時那把琴的背帶。很久沒用了。
-
-如果有一天，女兒能在銀幕上看見沒來得及認識的人，我希望她看到的不只是那個人的臉，也可以知道那時候的我們是怎麼被愛著的。
-
-我很謝謝他記得。
-
-可是我不要他坐在燈關掉的影廳裡，一個人覺得這是他欠我的東西。
-
-有些日子回不去了。不是誰害的。
-
-今天他問我舊影像要不要再停九秒，我說好啊。
-
-其實我想停在的地方，是散場的時候。燈一盞一盞亮起來，他把手放進口袋，沒有立刻站起來。
-
-我想等他一起走。`],
-['11/28','2026年11月28日 23:58',`第一個願望，大家都平平安安。
-第二個願望，明年吉他彈得越來越好。
-
-他問怎麼只有兩個。
-
-說到底我沒有想要什麼天翻地覆的事。
-
-不要讓任何一個人缺席自己的人生，也不要把吉他放太久。
-
-剩下的事，可以慢慢來。
-
-明年還要一起過生日。`],
-['備份','2026年12月20日 03:12',`那個音檔最後九秒不用剪。
-
-本來想刪，因為根本不是歌，也不是什麼很了不起的東西。
-
-他坐在沙發上，抱著我那件穿到袖口有點鬆掉的外套。試音時他打了個呵欠，把腳往我這裡挪了一點。
-
-然後問晚上要吃什麼。
-
-說完又笑，說現在是凌晨了，應該問早餐。
-
-這一年能聽到他這樣講話，我真的很高興。
-
-檔名就叫客廳 03 好了。`]
-],
-[
-['採買','2026年12月24日 23:32',`洗衣精（他不喜歡香的）
-雞蛋
-高麗菜
-黑線
-尺
-
-帽子救不回來就拆掉兩圈重織。
-不要跟溫尚翊講。
-
-高麗菜要買大顆一點的。
-跟他的頭一樣大。`],
-['未寄出','2025年12月19日 04:08',`其實那天最痛的時候我沒有想很多。
-
-先想的是還好有人接住，然後想大家應該都嚇到了。後來回到房間，他蹲下去幫我把鞋帶鬆開，我看著他的頭頂，突然好想哭。
-
-以前他也這樣蹲著替我整理過導線、撿過掉到地上的東西。
-那時候大家都還很年輕，蹲下去再站起來是一下子的事。
-
-我不知道為什麼，今天看他起身扶了一下膝蓋就特別難過。
-
-我很想跟他說我沒有那麼痛了，可是我怕一說出口他就發現我一直在騙他。
-
-溫尚翊睡著以後，我盯著那條從他額頭延伸下去的頭髮看了好久。
-
-有一點白了。
-
-我想摸摸他，又怕他醒過來。
-
-所以最後也沒有碰到。`],
-['1月1日','2026年1月1日 06:12',`台中的夜晚好像怎麼也過不完。
-
-倒數的時候大家都在喊數字，我跟著喊，喊到最後一秒，旁邊那隻手伸過來碰了一下我的手背。
-
-以前只要是他，牽住就好了。
-
-今天我不知道怎麼回事，沒有牽住。
-
-他什麼都沒有說，只是把手放回口袋。我還在笑。台下那麼亮，沒有人看得出來我的手是空的。
-
-回程的車上我靠著他睡。他以為我不知道，每次我快往另一邊滑下去，他都會把自己的肩膀移過來一點。
-
-他讓我睡得很好。
-
-可是我很怕有一天，他已經累得不得了了，還在習慣性地把肩膀往我這裡挪。
-
-到家後我才發現他的外套忘在我這裡了。
-
-本來想讓人送回去。
-
-後來想了想，還是先掛在門邊吧。`],
-['不敢問的第三次','2026年3月31日 04:37',`有時候我會想，如果那一年你沒有遇到我，你現在會過著什麼樣的生活。
-
-你大概還是會彈吉他，只是不用在那麼多個應該回家的晚上，待在一個離家很遠的地方。
-
-我知道這個假設對你不公平。
-
-可是我想了一萬次也想不出來，那些沒來得及說的話該放在哪裡。那個我再怎麼努力也沒有辦法叫回來的下午，那些你後來即使很累也沒有跟我提過的事情。
-
-你跟我說你沒有後悔過。
-
-你說得太快了，快得我差一點以為那是你用來哄我的答案。
-
-我是不是很不知足。
-
-這麼多年，一起站過那麼多舞臺，我還要你一次又一次回答同一個問題。
-
-阿翊，你總說你沒有後悔過。
-
-可是我好希望，有那麼一次，是我可以把你失去的時間還給你。
-
-（刪除？）
-
-不傳了。你明天早上看到又要罵我。`],
-['祝福（草稿）','2026年4月20日 21:49',`今天是一個很美好的日子。有人第一次來到世界上。想要祝福那個小小的人，也祝福你們一家人。
-
-這些字都是真的，沒有一個字是為了讓自己看起來比較大方才寫的。
-
-只是寫完之後，我突然很想起你媽媽。
-
-不是因為誰做錯了什麼，而是希望那些沒有機會見到今天的人，也能知道今天是多麼值得高興的一天。
-
-我想做一件事情，能把那麼久以前的光留一點下來。
-
-等到有一天，孩子們看到我們年輕的樣子，看到那些我們一直想念的人，會知道那些年份不只是黑白的日期。
-
-希望這樣就夠了。
-
-希望不用每一次想到你都帶著歉意。`],
-['2015.09.26','2026年6月12日 03:02',`如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。
-
-照片裡有柏林的牆、有那頂帽子，沒有拿著手機的人。
-
-那天風真的很大。他把自己的帽子蓋在我頭上，我嫌他弄亂我的頭髮，然後把帽沿往下拉，又偷偷聞了一下。
-
-還是暖的。
-
-他走了三步就回頭來牽我。
-
-我記得那時候覺得，反正他一定會回頭。所以我可以故意站在原地，可以任性，可以等。
-
-後來的很多年，我慢慢學會不等了。趁他還沒有回頭就先跟上去，趁他還沒有問就說我沒事，趁他沒有走遠就先叫他回家。
-
-可是我好懷念很久以前的陳信宏。
-
-那個心安理得地站在柏林的風裡，篤定自己會被牽住的人。`,2],
-['5525／給自己','2026年9月25日 02:11',`剪輯筆記：老影像先不要太快淡出。留幾秒給觀眾看看那個人笑起來的樣子。不要加太滿的音樂，讓畫面自己停一會兒。
-
-有時候覺得拍電影真的是一件很浪漫的事情。它不會讓時間倒流，可是只要願意，某一年的一束光，就可以和很多年後的一束光，落在同一塊銀幕上。
-
-我想讓孩子在銀幕上看見那位沒來得及相遇的長輩。這不是對誰的補償。至少我希望自己有一天可以真的這麼想。
-
-今天看完那段影像，坐在黑暗裡不敢動。旁邊的人把空的紙杯拿走，又放了一杯還溫的水過來。
-
-他一直都這樣。
-
-我想問他後不後悔。
-
-手碰到手機，打出四個字，又一個一個刪掉了。
-
-如果這一次，我只是跟他說我想你呢。`],
-['11月28日','2026年11月28日 11:52',`他今天許了兩個願望。
-
-第一個希望大家都平平安安。
-第二個希望明年吉他彈得越來越好。
-
-生日蛋糕上有一顆歪掉的草莓。我以為他會挑走它，結果他拿刀小心地切下來給我，說這顆比較大。
-
-我問他怎麼不多許一個。
-
-他說都已經很貪心了啊。
-
-我忽然有一點懂了。以前我一直想找一個辦法，讓他的人生比遇見我以前更好，像是在解一道怎麼算都算不出答案的題目。
-
-可是他今天的願望沒有一個要我回到過去。
-
-他想平安地活著，想明年繼續彈吉他。
-
-好。
-
-那我明年也要好好的。
-
-我要坐在他旁邊聽。`],
-['客廳 03','2026年12月20日 03:19',`其實今天沒幹嘛。
-
-他彈琴，我在沙發上等他。看見他手上那道舊舊的痕，還是忍不住想起以前的事情。
-
-可是這一次我沒有問他疼不疼，也沒有把自己的手縮回來。
-
-我把他的手抓過來，摸了一下。
-
-他說幹嘛啦。
-
-我說沒有，想牽。
-
-然後他把琴放下了。
-
-我問他等一下吃什麼。好久沒有這麼理所當然地問，彷彿知道他一定會陪我吃這一頓飯。
-
-也許有一天，我就不需要先確認自己夠不夠好，才敢跟他說我想你了。`]
-]];
-const lineMain=[
-['','2025年12月18日 · 上海'],[0,'醒了沒','19:12'],[1,'有啦','19:18'],[1,'你們先吃 不用等我','19:18'],[0,'我在樓下','19:19'],[1,'真的沒什麼事啦','19:20'],[0,'你先把門開了再說','19:20'],[1,'好','19:23'],
-['','2025年12月19日'],[0,'水杯在左邊','08:41'],[0,'有什麼東西拿不到就叫我','08:41'],[1,'你今天回去睡啦','08:45'],[0,'我在這裡也可以睡','08:46'],[1,'已收回訊息','08:48'],[1,'謝謝你','08:49'],
-['','2025年12月31日 · 台中'],[0,'帽子拿了嗎','17:12'],[1,'拿了！','17:14'],[0,'吃一點再上去','17:15'],[1,'好啦 媽媽','17:16'],[0,'靠','17:16'],
-['','2026年1月1日'],[1,'新年快樂阿翊','00:27'],[0,'新年快樂','00:28'],[0,'等一下要不要一起走','00:28'],[1,'你早點回家 今年的第一天要睡飽','00:31'],[0,'你咧','00:31'],[1,'我也會睡飽','00:36'],[0,'……','00:36'],
-['','2026年3月29日 · 香港'],[0,'到房間說一聲','23:26'],[1,'到了','23:29'],[0,'有熱水嗎','23:29'],[1,'有','23:30'],[1,'阿翊','23:36'],[0,'嗯','23:37'],[1,'沒事 晚安','23:42'],[0,'晚安','23:43'],
-['','2026年3月31日'],[1,'昨天是不是又問了很蠢的問題','10:08'],[0,'不會','10:10'],[1,'哈哈 好','10:12'],[0,'真的不會','10:13'],[0,'你下來吃個早餐好不好','10:13'],[1,'十分鐘','10:16'],
-['','2026年4月20日'],[1,'今天要平平安安的 真的很替你們高興！','20:11'],[0,'謝啦 :)','20:26'],[0,'你自己也要好好的欸','20:27'],[1,'好','20:44'],
-['','2026年6月12日'],[0,'#2','02:18'],[0,'翻到這張','02:18'],[1,'戴帽子的是誰啊哈哈哈哈哈哈','09:03'],[0,'你男朋友拍的','09:04'],[1,'他拍照技術好差欸','09:07'],[0,'哦 那我刪掉','09:07'],[1,'不行！！','09:08'],
-['','2026年9月25日'],[1,'那一段可以不要剪那麼快嗎','16:20'],[0,'哪一段','16:24'],[1,'很久以前 那一段','16:28'],[0,'好啊','16:29'],[0,'照你想的弄吧','16:29'],[1,'……','16:34'],[1,'阿翊','16:34'],[0,'怎樣','16:36'],[1,'我想你','16:42'],[0,'我在外面','16:43'],[0,'出來啊','16:43'],
-['','2026年11月28日'],[1,'生日快樂！！','00:00'],[1,'今年不可以嫌蛋糕太甜','00:00'],[0,'到底為什麼要每年買這麼大一個','00:01'],[1,'才可以吃到明年','00:02'],[0,'白痴','00:02'],[0,'明年你還要買一個新的','00:03'],[1,'好啊','00:06'],
-['','2026年12月6日'],[0,'生日快樂','00:00'],[1,'謝謝我男朋友','00:00'],[0,'要許願嗎','00:01'],[1,'今年有一個很大的願望','00:02'],[1,'想陪你把第二個願望實現','00:03'],[0,'那你可不可以自己也許一個','00:03'],[1,'好 那我想跟你一起吃早餐','00:05'],[0,'這哪要許願','00:05'],
-['','2026年12月20日'],[0,'@','02:53'],[1,'後面不要剪喔','02:54'],[0,'最後九秒又沒東西','02:54'],[1,'才有','02:54'],[1,'借我九秒','02:55'],[0,'給你啦','02:55'],
-['','2026年12月24日'],[0,'收了','23:41'],[0,'想吃什麼','23:41'],[1,'麵 加蛋','23:43'],[0,'好','23:44'],[1,'阿翊','23:55'],[0,'嗯？','23:55'],[1,'我在樓下等你','23:56'],[0,'外面冷 進去等','23:56'],[1,'那你快一點','23:56'],[0,'好','23:56']
-];
-const band=[
-['','2025年12月18日'],[2,'大家到住的地方傳一下訊息喔','22:11'],[3,'到了','22:15'],[4,'到了','22:15'],[0,'我們也到了','22:17'],[1,'大家早點休息～～','22:22'],
-['','2026年1月1日'],[2,'新年快樂！','01:17'],[3,'新年快樂 我先睡倒','01:18'],[4,'新年快樂','01:18'],[1,'大家都要好好的喔','01:22'],[0,'好','01:24'],
-['','2026年9月25日'],[4,'硬碟又找到一段舊的了','14:02'],[3,'那個年代的髮型真的可以不要留嗎','14:05'],[1,'不可以 我要留','14:06'],[0,'我也想留','14:09'],[2,'那就都留吧','14:10'],
-['','2026年12月24日'],[2,'明天改兩點半喔','15:20'],[3,'看到','15:21'],[0,'好','15:22'],[4,'OK','15:27'],[2,'阿信呢','16:03'],[0,'他說好','16:04'],[1,'手機在充電啦','16:19']
-];
-const priv=[
-[['','2026年1月1日'],[0,'你覺得他今天還好嗎','03:18'],[3,'你又在想什麼','03:21'],[0,'沒啦 他最近一直叫我先走','03:22'],[3,'你有問他嗎','03:22'],[0,'問了說沒事','03:24'],[3,'那有空就一起吃個東西，不一定每次都要把問題問到有答案啊','03:25'],
-['','2026年11月29日'],[3,'你們兩個昨天吃了多少蛋糕','15:08'],[0,'還有一半','15:08'],[3,'放到明年是不是','15:09'],[0,'他今天說再切一塊給你','15:10'],[3,'不用了謝謝','15:10']],
-[['','2026年3月31日'],[1,'欸 如果一件事已經過了很久很久','14:02'],[1,'但是還是會想 怎麼辦','14:03'],[3,'想就想啊 幹嘛規定自己不能想','14:10'],[3,'不過你也可以找本人講','14:12'],[1,'喔','14:15'],
-['','2026年12月24日'],[1,'欸你知道怪獸頭圍嗎','22:44'],[3,'我為什麼會知道','22:44'],[1,'我把他柏林那頂帽子洗小了啦','22:47'],[3,'你自己頭不是差不多','22:49'],[1,'我拿高麗菜撐著了','23:52'],[3,'……','23:53']]
-];
-const studio=[
-[['','2025年12月19日'],[5,'怪獸哥，行李我先幫你們送過去','07:21'],[0,'好 謝謝你','07:24'],[0,'再幫我留一份早餐 不要辣','07:25'],[5,'收到～','07:26'],
-['','2026年9月26日'],[5,'前面那段素材有找到清楚一點的版本','11:31'],[0,'好 把原始檔先留著','11:34'],[5,'要剪掉最後面嗎','11:36'],[0,'先不要 我想給阿信看','11:37'],
-['','2026年12月24日'],[5,'錄音室我收就好，怪獸哥先回去','22:31'],[0,'好 辛苦了','22:34']],
-[['','2025年12月19日'],[6,'今天的安排先不要急著確認，你好好休息','08:03'],[1,'不好意思 麻煩妳了','08:06'],[6,'不用不好意思啦','08:07'],
-['','2026年3月29日'],[6,'晚餐要不要先送上來？','18:16'],[1,'不用了 謝謝艾姐','18:18'],[6,'好，想吃的時候跟我說','18:20'],
-['','2026年9月25日'],[6,'舊影像那幾段還有留，別擔心','17:03'],[1,'好 想再看一次','17:06'],[6,'我讓他們把版本整理好','17:08'],[1,'謝謝妳','17:09']]
-];
 const daily=[
 [['','2026年1月2日'],[6,'你也記得休息喔','10:13'],[0,'好啦','10:17'],[6,'你們兩個每次都說好啦','10:18'],[0,'哈哈','10:19'],
 ['','2026年12月23日'],[6,'圍巾在工作室桌上','19:13'],[0,'好 明天拿','19:17']],
@@ -562,281 +249,13 @@ const calendarData={
 '2026-12-25':[['14:30','練團','chat1']]
 };
 
-
-// 版本 5：所有行程、訊息、情感與生活細節皆是虛構故事道具。
-const revised=[
-[
-['待辦','2026年12月24日 21:22',`☐ 洗衣精（無香）
-☐ 雞蛋
-☐ 去工作室拿外套
-☐ 記得買他上次說好吃的那種麵
-☐ 陳信宏
-
-最後一個到底誰加的？
-
-要買陳信宏去哪裡買，線上有免運嗎。`],
-['上海 22–23','2025年12月23日 02:46',`讓阿邦幫我看一下最早一班機票。
-不要先跟陳信宏說。
-
-→ 晚餐取消了。
-→ 水放床頭左邊。衣服不要讓他自己換。
-→ 手機的充電線很短，去買一條長一點的。
-
-睡著了才看到他原本還把受傷的那隻手藏在被子裡。怕我罵他嗎？
-
-靠北。
-
-我哪裡捨得。`],
-['跨年','2026年1月1日 05:18',`剛剛在車上他嫌我剝的橘子有白白的絲。說吃到嘴裡很不舒服。幫他弄乾淨他又說不餓。
-
-我自己把那顆橘子吃掉了。他大概沒看到，還閉著眼睛靠在我肩膀上。
-
-想問他今天很累嗎。才講完第一個字，他就說你回去好好睡喔。
-
-也不是生氣。
-
-只是我不想每次問他一句話，都要先想他是不是又會叫我回家。
-
-我的外套在他那邊。明天去拿。不要叫人送。`],
-['香港','2026年3月31日 03:12',`他又問我同一個問題。
-
-早上叫了酒店的早餐，蛋煎得有點硬，他用叉子戳了半天，轉過來問我要不要吃掉他盤子裡的培根。本來以為這個早上還不錯，沒想到下午排完練，他坐到我旁邊突然問我：「阿翊，你那時候真的沒有想過不要組團嗎？」
-
-我回答沒有。
-
-他說喔，然後笑了一下。
-
-明明該說的也已經說了，為什麼我看到他那麼乖地點頭，反而很想把他拉過來？
-
-我很愛我走過的這些年。有很多時候當然也很辛苦，也會想家，也有好多來不及的事。但是今天早上他把叉子伸進我盤子裡的時候，我是真的很開心啊。
-
-我不知道怎麼說才會讓他相信。
-
-晚點去買他喜歡的麵包。明天早餐不要再點同一間了。`],
-['4/20','2026年4月20日 23:48',`家裡今天很熱鬧。好多訊息要回。
-
-阿信傳了很長一段祝福，還傳了兩顆紅色愛心。回完他，他又很快地叫我不要忙著回。
-
-想問他吃過飯了沒，打到一半又被叫去拿東西。
-
-晚上回來訊息還停在那句「好好的哦」。
-
-傳：
-「你也是。」
-
-希望他看得懂是什麼意思。`],
-['柏林','2026年6月12日 02:14',`帽子那天本來是我的。他在牆邊一直弄頭髮，髮尾被風吹進嘴巴裡面，索性把帽沿拉到眼睛下面。
-
-我拍完往前走三步，他還站在原地。問他是不是要我背，他居然真的把手搭到我肩上。
-
-兩個人笑到蹲在地上。那天路邊的咖啡很苦，回去以後他還說睡不著，隔著兩張枕頭一直踢我。
-
-日期是後來他幫我補的。2015.09.26。
-
-他說這麼重要的事情怎麼可以忘記。
-
-白痴，我哪有忘記。`,2],
-['剪輯批註','2026年9月26日 01:36',`VCR 那一段：
-阿信媽媽的背影，不要切得太快。
-詠詠喊阿嬤的聲音留著。
-再長九秒。
-
-之前知道是阿信的媽媽來演，本來以為自己應該可以很平靜地看完。結果聽到那聲阿嬤，眼睛就糊掉了。
-
-沒有想過有一天可以這樣聽到。
-
-轉過頭，陳信宏也在哭，還一直捧著我拿給他的水不喝。
-
-靠北，眼睛紅成這樣還跟我說冷氣太乾。
-
-我也沒好到哪裡去。把他的手握得很緊，到走出影廳的時候才發現自己忘了放開。
-
-很想跟你講謝謝。
-
-但你要記得，你不是欠我一聲阿嬤才做這些事的。`],
-['11/28','2026年11月28日 23:58',`第一個願望，大家都平平安安。
-第二個願望，明年吉他彈得越來越好。
-
-草莓很大顆。切蛋糕的時候給他了。
-
-他問怎麼沒許第三個。還說不可以把願望浪費在吉他上，要許有點難度的。
-
-我覺得明年要再把吉他彈得更好就是很有難度的事，陳信宏你根本不懂。`],
-['客廳 03','2026年12月20日 03:12',`錄音最後九秒不要剪。
-
-那人打了個呵欠，把腳伸到我旁邊。我以為他要睡了，結果問我等一下吃什麼。
-
-要吃早餐還是晚餐都分不清楚。
-
-好久沒有看到他這麼放鬆的樣子。
-
-音檔存起來吧。不要傳群組，他一定又要說自己的聲音好難聽。`]
-],
-[
-['採買','2026年12月24日 23:32',`黑色羊毛線
-洗衣精（不要香味）
-高麗菜
-雞蛋
-尺
-給阿翊的麵要加蔥。
-
-帽子洗小了……
-不可以丟掉。
-（去找一顆跟阿翊頭一樣大的高麗菜。）`],
-['未寄出','2025年12月23日 04:08',`昨天很怕他看到我的手。
-
-其實沒有想過他會出現在那個地方。一抬頭看到溫尚翊，剛才辛辛苦苦維持住的笑容好像一下子就沒有了。
-
-回酒店以後他去拿東西，我想自己把外套脫掉。袖口卡住了，好半天也弄不下來，只好站在那裡等他回來。
-
-好丟臉哦。
-
-他幫我把袖子往外拉的時候也沒有罵我，動作好慢，讓我突然想起二十幾歲那時候出去工作，溫尚翊也會幫我整理歪掉的領口。那時候大家都很年輕，什麼都不用害怕。
-
-等他忙完，我拉住他的衣擺。
-
-其實想說好想你。
-
-可是大概一開口就要哭了。
-
-所以我就這樣拉著他，不想放手。`],
-['1月1日','2026年1月1日 06:12',`台中。
-
-新的一年第一餐是溫尚翊剝的橘子，吃了一瓣。叫他把白絲剝掉，他叫我自己去買橘子機。
-
-跨年的時候好冷，好像燈亮到最後一秒，也沒有辦法把人曬暖。阿翊趁沒人注意摸了一下我的手背。我知道他在找我的手。
-
-沒有牽好。
-
-不是不想牽。
-
-有時候我會覺得自己好貪心，想把舞臺留住，想把時間留住，又想他明明已經好累了還能陪在我旁邊。
-
-外套在門邊。不要傳訊息叫阿邦拿回去。
-
-想自己還給他。`],
-['寄不出去的信','2026年4月1日 01:02',`阿翊：
-
-早餐培根不好吃，下次不點了。
-
-有時候我真的好想問你，如果那一年沒有答應我，你會過著什麼樣的生活。你一定還是很喜歡彈吉他。也許還是會在某個我不知道的地方，抱著琴把自己弄到忘記時間，等肚子餓了才想起要吃東西。
-
-可是那樣的你，在過去的很多個晚上，是不是可以早一點回家呢。
-
-我知道你一定又要跟我說你沒有後悔，也知道你最討厭我反覆問你這些事情。可我真的不知道要怎麼把那麼多來不及的事放下。
-
-我真的好愛你哦，溫尚翊。
-
-好愛你，也好怕有一天你想到自己走過的這麼多年，會覺得好辛苦。
-
-如果你今天很累，不用急著回我這封信。
-
-……
-
-不寄了。阿翊很討厭我這種寫了一大堆字，又跟他說不用回的行為。`],
-['祝福（草稿）','2026年4月20日 21:49',`今天想到那麼久以前的事。
-
-如果可以的話，好希望家裡那些來不及見面的人也能有一次見面的機會。即使只是在電影裡面。
-
-想到一個畫面。改天先問問自己的媽媽願不願意，再問阿翊。
-
-阿翊，恭喜你。要平平安安喔。
-
-我也會好好的。（已送出祝福）`],
-['2015.09.26','2026年6月12日 03:02',`如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。
-
-那頂帽子裡面還有他的溫度。我故意把帽沿拉到眼睛前面，想看看這個人到底要走幾步才發現我不見了。
-
-三步。就三步。
-
-還很得意地說「啊你不是很會走。」
-
-靠北，我沒有眼睛要怎麼走啦！
-
-他笑起來的樣子好好看。可惜拍照的是他，我沒有拍到。
-
-過了這麼久，我還是會把手伸出去，等他自己走過來握住。`,2],
-['5525／備註','2026年9月25日 02:11',`我媽媽答應了。
-
-今天把詠詠朝那個背影喊阿嬤的段落又看了一遍。明明知道那是媽媽，是自己請她演的，卻還是在聽到那聲阿嬤的時候鼻子發酸。
-
-好想看看如果阿翊的媽媽還在，聽到詠詠這樣叫她的時候會不會笑得很開心哦。
-
-我不知道我做的這些事情對阿翊來說算不算有意義。又怕他知道我有多想彌補那麼久以前的遺憾，會生氣地說我到底在想什麼。
-
-看完影片的時候想去找他，手指已經打了幾個字。
-
-「你後不後悔……」
-
-刪掉。
-
-「阿翊，我好想你哦。」`],
-['11/28','2026年11月28日 11:52',`壽星今天許願：
-第一，大家都平平安安。
-第二，明年吉他彈得越來越好。
-
-他給我最大顆的草莓，還嫌我買的蛋糕太大。
-
-很想跟他說以後不要再許這麼笨的願望了。
-
-可是這樣的溫尚翊真的好可愛。
-
-所以我也偷偷許了一個願望。
-
-明年還要一起吃蛋糕。`],
-['客廳 03','2026年12月20日 03:19',`今天想牽他的手就牽了。想跟他說我好餓哦，就真的說出來了。
-
-拿著吉他的溫尚翊轉頭看我，說都幾點了還餓。
-
-我說那你不煮麵給我吃嗎？
-
-他把吉他放下來。去廚房路上還捏了我的臉一下。
-
-真的是好奇怪哦。
-
-明明這麼多年都在看那一雙眼睛，還是會因為他偏偏轉頭看向我而覺得好幸福。
-
-我好愛你哦，阿翊。`]
-]];
-notes.splice(0,2,...revised);
-const firstShanghai=lineMain.findIndex(r=>r[0]===''&&r[1].startsWith('2025年12月31日'));
-lineMain.splice(0,firstShanghai,
-['','2025年12月22日 · 上海'],
-[0,'阿澤說你在醫院？','21:31'],[0,'陳信宏','21:34'],[1,'沒事啦 剛剛手機放在他那邊','21:41'],[1,'你不要擔心哦','21:42'],[0,'晚一點再打給你','21:44'],
-['','2025年12月23日'],
-[1,'阿翊','00:03'],[1,'真的有一點點痛','00:04'],[1,'已收回訊息','00:04'],[0,'我知道','00:06'],[1,'你什麼時候可以來抱抱我','00:08'],[0,'開門','00:09'],
-[0,'水杯左邊 手機我放在枕頭旁邊','08:41'],[1,'你怎麼買了這麼多早餐','08:45'],[0,'不知道你能吃什麼','08:46'],[1,'阿翊買的都可以吃','08:47'],[0,'那先吃一點 不要只喝咖啡','08:48'],[1,'知道了啦溫師傅','08:50']);
-const newYear=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年1月1日');
-lineMain.splice(newYear+8,0,[1,'你外套在我這','09:12'],[0,'我晚上拿','09:16'],[1,'要不要我叫阿邦送去','09:16'],[0,'不要 我自己去','09:17'],[1,'好哦 嗯……晚餐要吃嗎','09:18'],[0,'吃啊 幹嘛問這種問題','09:18'],[1,'好耶','09:20']);
-const hk=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年3月31日');
-lineMain.splice(hk+7,0,[1,'阿翊這個蛋真的不好吃','10:31'],[0,'我剛剛也是這樣說','10:31'],[1,'你吃得比我快耶','10:32'],[0,'因為你一直講話','10:32'],[1,'不跟你講話了','10:33'],[0,'培根給你','10:33'],[1,'好耶','10:34']);
-const april=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年4月20日');
-lineMain.splice(april,0,['','2026年4月1日'],
-[1,'昨天問了很煩的問題對不起','08:13'],[0,'你怎麼還在想','08:15'],[1,'沒有啦','08:16'],[1,'阿翊我真的好愛你哦','08:17'],[0,'我也愛你啊 白痴','08:17'],[0,'你下來 早餐換一家','08:18'],[1,'好！','08:18']);
-const filmDate=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年9月25日');
-lineMain.splice(filmDate,0,['','2026年7月16日 · 休息日'],[1,'我要去買豆花','14:05'],[0,'我在等你換衣服欸','14:06'],[1,'你先幫我點！','14:07'],[0,'……你人在哪','14:08'],[1,'鏡子前面','14:09'],[0,'好 過來 我們一起去','14:09']);
-const xmas=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年12月24日');
-lineMain.splice(xmas,0,['','2026年12月23日'],[1,'阿翊阿翊','18:12'],[0,'怎樣','18:12'],[1,'你頭多大','18:13'],[0,'蛤？','18:13'],[1,'沒事','18:15'],[0,'你又幹嘛了','18:15'],[1,'什麼都沒有！','18:16']);
-band.splice(0,1,['','2025年12月22日']);
-studio[0][0][1]='2025年12月22日';
-studio[1][0][1]='2025年12月23日';
 histories[0][1][0]='2025/12/22';histories[1].at(-1)[0]='2025/12/22';
 recordings[0][0][1]='2025年12月23日 02:23';
 calendarData['2025-12-22']=[['21:31','上海 · 行程調整','file0'],['晚上','晚餐（已取消）','file1']];
 calendarData['2025-12-23']=[['上午','休息','note1']];delete calendarData['2025-12-18'];delete calendarData['2025-12-19'];
 calendarData['2026-04-01']=[['08:30','換一家早餐','chat0']];
 // Re-enactment sequence from the creator's corrected brief, not archival footage.
-for(const row of lineMain){
- if(row[1]==='那一段可以不要剪那麼快嗎')row[1]='阿嬤那一幕可以不要剪那麼快嗎';
- if(row[1]==='很久以前 那一段')row[1]='我媽媽的背影 詠詠喊阿嬤那裡';
-}
-for(const row of studio[0]){
- if(row[1]==='前面那段素材有找到清楚一點的版本')row[1]='VCR 背影那段已整理好，原聲也留了';
- if(row[1]==='要剪掉最後面嗎')row[1]='詠詠喊阿嬤之後要直接切走嗎';
-}
-for(const row of studio[1]){
- if(row[1]==='舊影像那幾段還有留，別擔心')row[1]='妳媽媽出演那幾段和詠詠的原聲都還有留，別擔心'.replace('妳媽媽','你媽媽');
-}
+
 calendarData['2026-09-26']=[['全天','那一年在柏林','photo2'],['01:30','VCR 段落確認','note6']];
 histories[0][5]=['2026/09/26','影片 剪輯 如何保留原聲','不要消掉那聲阿嬤。'];
 const phoneFiles=[
@@ -911,149 +330,6 @@ const phoneFiles=[
 ]
 ];
 
-/* V6: 4/20 是公開報喜日，不推定實際出生日期；以下聊天、備忘錄均為架空同人故事。 */
-const band6=[
-['','2025年12月22日 · 上海'],
-[2,'大家到住的地方報一下平安喔','22:08'],[3,'到了','22:10'],[4,'我也到了','22:11'],[1,'大家不要擔心我喔！早點休息','22:13'],[0,'你先不要一直回訊息','22:13'],[3,'對啦主唱大人今天打字額度用完了','22:15'],[2,'有需要就說，我們在。','22:16'],[4,'明天先別排太滿','22:17'],[1,'嗚嗚我愛大家','22:18'],[3,'好 現在去休息','22:18'],
-['','2025年12月24日'],
-[4,'有人把工作室那袋糖果帶走了嗎','15:23'],[1,'不是我','15:24'],[3,'我們還沒說誰嫌疑最大欸','15:24'],[0,'他拿了兩顆','15:25'],[1,'溫尚翊！！！','15:25'],[2,'哈哈哈 聖誕快樂喔各位','15:29'],[4,'聖誕快樂 記得多吃一點','15:30'],
-['','2025年12月31日 · 台中'],
-[2,'到後台記得吃東西，等一下忙起來就沒時間了','16:02'],[4,'我帶了熱茶','16:06'],[3,'怪獸你那袋零食放哪裡','16:07'],[0,'你腳旁邊','16:07'],[3,'喔 謝謝 我以為那袋是阿信的','16:08'],[1,'被發現了嗎','16:09'],[0,'你還是不要吃太多','16:10'],[1,'跨年欸～','16:11'],[3,'跨年也不是讓你一口氣吃五包的意思','16:11'],
-['','2026年1月1日'],
-[2,'新年快樂！！辛苦大家了','01:17'],[4,'新年快樂 身體健康','01:18'],[3,'新年快樂 我現在要去躺平','01:18'],[0,'好好睡喔大家','01:19'],[1,'大家都要平安！明年還要在這裡一起講這句話','01:22'],[3,'今年才過一個小時你已經在預約明年了','01:23'],[0,'哈哈哈哈哈','01:24'],
-['','2026年3月24日 · 香港'],
-[2,'今天大家注意一下彩排流程，先別趕','13:32'],[4,'收到','13:33'],[3,'我有種今天台下比台上更想看彩排的預感','13:34'],[1,'那我今天可以唱錯嗎','13:35'],[0,'不可以故意','13:35'],[1,'我哪有故意','13:35'],[3,'要不然你先在群組練節奏','13:36'],[2,'不要再考他了哈哈','13:36'],[4,'等一下見','13:37'],
-['','2026年3月29日 · 成軍日'],
-[1,'五月天生日快樂！！','00:00'],[0,'生日快樂🎂','00:00'],[2,'大家生日快樂，真的很謝謝這些年一起走過','00:02'],[4,'生日快樂 好好照顧自己','00:02'],[3,'生日快樂 這群人待太久了吧','00:03'],[0,'那你還要繼續待嗎','00:03'],[3,'不然我現在去哪裡啦','00:04'],[1,'那我們就約下一次生日哦','00:05'],[4,'好','00:05'],[2,'好','00:05'],
-['','2026年4月20日 · 報喜'],
-[4,'恭喜啦團長！大家都平安就好','16:26'],[2,'太好了！！辛苦了恭喜你們～','16:27'],[3,'恭喜 二寶爸！','16:28'],[0,'謝謝大家😊','16:30'],[1,'恭喜怪獸！小朋友要健健康康快快樂樂哦！','16:31'],[3,'你這個人不要又準備買一堆有的沒的','16:32'],[1,'哪有 我還沒買耶','16:33'],[4,'那就是正在看','16:33'],[0,'哈哈哈哈哈','16:34'],[2,'團長最近能休息就多休息，有什麼需要幫忙跟我們說','16:36'],[3,'對 場務的事晚點再聊','16:36'],[0,'謝謝啦各位','16:38'],[1,'我會負責讓他以後知道怎麼玩遊戲！','16:40'],[3,'這麼早就開始安排了喔','16:40'],[4,'先等他長大啦','16:41'],
-['','2026年4月21日'],
-[1,'早安大家 昨天真的很開心','09:12'],[2,'主唱你有睡嗎','09:13'],[1,'有一點點','09:14'],[4,'記得吃飯，再忙也要顧自己','09:15'],[0,'他昨天一直說要買小朋友玩具','09:16'],[3,'建議只准買一份 不然會變成他自己的玩具','09:16'],[1,'蔡昇晏 我看你很了解我嘛','09:17'],[3,'廢話 快三十年了好不好','09:18'],[2,'哈哈哈','09:18'],[0,'改天大家吃飯','09:19'],[4,'好啊，不用趕','09:19'],
-['','2026年4月29日 · 鳥巢前夕'],
-[2,'明天的流程再確認一次，大家早點回去睡','21:08'],[0,'好 先試完這把','21:09'],[4,'我這邊沒問題','21:10'],[3,'主唱要不要把明天的水放在你看得到的地方','21:11'],[1,'你不要用那種我會忘記喝水的語氣','21:12'],[3,'你會喔','21:12'],[0,'哈哈哈','21:12'],[1,'你們兩個！！','21:13'],[4,'晚安各位 明天見','21:15'],
-['','2026年5月18日'],
-[4,'辛苦啦 大家收工','23:36'],[2,'辛苦大家了！回去好好休息','23:37'],[3,'我到底在這裡吃了多少頓宵夜','23:38'],[0,'自己算','23:38'],[1,'可是明天不用上台好奇怪哦','23:39'],[3,'拜託你先睡覺再奇怪','23:40'],[1,'遵命','23:41'],
-['','2026年7月16日'],
-[3,'你們有沒有看到我放工作室的轉接頭','14:31'],[2,'是不是在鼓那邊的小盒子？','14:32'],[4,'我上次看到一個貼藍色膠帶的','14:33'],[0,'那個我的','14:34'],[1,'那我的咧','14:35'],[3,'你也有喔？？','14:36'],[1,'我想起來我借怪獸了','14:36'],[0,'你借的不是同一個啦','14:37'],[4,'先不要拆工作室找東西😂','14:39'],
-['','2026年9月25日 · 影像確認'],
-[2,'今天看片有需要調整的先記下來','13:02'],[4,'好，原始的版本都留著吧','13:03'],[3,'看起來以前的髮型沒有辦法銷毀了','13:05'],[1,'一定要留！','13:06'],[0,'我也覺得要留','13:07'],[3,'兩位可以不要這麼有默契嗎','13:07'],[2,'哈哈哈 沒事 都留下來','13:08'],
-['','2026年11月28日'],
-[2,'團長生日快樂 健康平安！🎂','00:01'],[3,'溫尚翊生日快樂！今年蛋糕不要又吃到隔天','00:02'],[4,'生日快樂 期待你新年繼續彈琴','00:02'],[1,'祝我們怪獸先生生日快樂！！！','00:03'],[0,'謝謝大家❤️','00:04'],[3,'樓上請冷靜','00:05'],[1,'不能多一個驚嘆號嗎','00:05'],[0,'可以啦','00:06'],
-['','2026年12月6日'],
-[0,'生日快樂阿信','00:00'],[2,'阿信生日快樂喔！','00:01'],[4,'生日快樂 照顧自己','00:01'],[3,'陳信宏生日快樂 今年不要許願要工作','00:02'],[1,'那我許願大家請我吃飯','00:03'],[3,'你本來就會來蹭飯','00:03'],[0,'好啦生日快樂','00:04'],[1,'愛你們～','00:05'],
-['','2026年12月24日'],
-[2,'明天改兩點半喔','15:20'],[3,'看到','15:21'],[0,'好','15:22'],[4,'OK','15:27'],[2,'阿信呢','16:03'],[0,'他說好','16:04'],[1,'手機在充電啦','16:19'],[3,'手機沒電但是怪獸電量是滿的','16:20'],[1,'蔡昇晏聖誕快樂！！','16:21'],[4,'哈哈哈 聖誕快樂','16:22'],[2,'平安夜快樂，大家平安','16:22']
-];
-band.splice(0,band.length,...band6);
-const masha6=[
-[
-['','2025年12月22日'],
-[0,'阿信晚點如果傳群組說沒事你不要真的信他','22:16'],[3,'知道啦 我剛剛也有問','22:18'],[3,'你人也不要慌 有事情說','22:19'],[0,'嗯 我去看看','22:20'],[3,'到了說一聲','22:21'],
-['','2026年1月2日'],
-[3,'外套找到了沒','16:03'],[0,'拿了','16:04'],[3,'我還以為你外套有三件要輪流忘在那裡','16:04'],[0,'靠北','16:05'],[3,'吃到飯就好啦','16:06'],
-['','2026年3月31日'],
-[0,'他又問我那件事','14:12'],[3,'組團？','14:13'],[0,'嗯','14:13'],[0,'我每次都回答沒有，可是講完他就不說了','14:14'],[3,'你有沒有跟他講過你不後悔的是什麼','14:16'],[0,'什麼意思','14:16'],[3,'不是回答考卷啦 你喜歡的日子、很爛的日子都可以說啊','14:18'],[3,'他那個人有時候聽一句好聽的話反而覺得你在騙他','14:19'],[0,'幹有道理','14:20'],[3,'好 我諮詢費記在你帳上','14:21'],
-['','2026年4月20日'],
-[3,'再次恭喜二寶爸！剛剛群組太吵了','16:49'],[0,'謝啦','16:50'],[3,'上班的事晚幾天再弄也沒差','16:51'],[0,'大家真的很幫忙','16:52'],[3,'廢話 都一起忙這麼久','16:54'],[0,'阿信剛剛又問我該買什麼','17:06'],[3,'我猜他連自己想買什麼都不知道','17:07'],[0,'哈哈哈','17:07'],[3,'他就是真的很高興啦','17:08'],[0,'我知道','17:09'],
-['','2026年4月21日'],
-[0,'有看到阿信早上那篇嗎','10:24'],[3,'有','10:24'],[0,'他真的很愛寫','10:25'],[3,'習慣就好 他又不是第一天當主唱','10:25'],[0,'不是啦','10:27'],[0,'他把謝謝都寫到快沒有自己的位置了','10:27'],[3,'那你記得跟他說謝謝','10:29'],[3,'不是謝他發文 是謝他也是這個團的一個人','10:29'],[0,'嗯','10:31'],[3,'這麼認真的對話要不要截圖給我自己表揚一下','10:31'],[0,'你真的很煩哈哈','10:32'],
-['','2026年7月16日'],
-[3,'轉接頭找到了 是我包包裡','14:59'],[0,'……','14:59'],[3,'不要這麼冷淡 這不是有進展嗎','15:00'],[0,'恭喜你喔蔡先生','15:00'],
-['','2026年11月29日'],
-[3,'昨天蛋糕剩多少','15:08'],[0,'還有一點','15:08'],[3,'我以為你們要吃到明年','15:09'],[0,'他有分給大家啦','15:10'],[3,'終於有進步了','15:11']
-],
-[
-['','2025年12月22日'],
-[3,'你晚點不要又跑去處理工作的事','22:22'],[1,'我只有回一下訊息嗎','22:23'],[3,'是叫你先不要回','22:24'],[1,'好啦','22:25'],[3,'怪獸有去找你了嗎','22:26'],[1,'嗯嗯','22:26'],[3,'那我比較放心了','22:27'],[1,'蔡昇晏也去睡覺！','22:28'],
-['','2026年1月1日'],
-[3,'是不是有人今年一直喊要一起吃飯然後自己不吃','10:03'],[1,'誰啊','10:09'],[3,'陳姓主唱','10:10'],[1,'那是還沒睡醒！','10:11'],[3,'好好好 你醒了再跟我辯論','10:11'],
-['','2026年3月31日'],
-[1,'欸 如果一件事情過了很久還是會想 怎麼辦','14:02'],[3,'想就想啊','14:04'],[1,'我好怕我每次講了就讓阿翊又要安慰我','14:05'],[3,'那你這次不要先問他後不後悔','14:06'],[3,'先讓自己吃一頓飽的再煩惱啊','14:07'],[1,'我們早餐真的超難吃','14:08'],[3,'靠我又沒問你早餐店評論','14:08'],[1,'哈哈哈哈哈哈','14:09'],[3,'你看 你現在有笑了','14:10'],[1,'嗯 謝謝你','14:11'],
-['','2026年4月20日'],
-[1,'你有沒有想過送小朋友什麼比較好','17:12'],[3,'先不要','17:12'],[1,'為什麼！！！！','17:13'],[3,'因為你這個人每次都會買超過預算還買到自己也想玩','17:14'],[1,'我才沒有','17:14'],[1,'小朋友真的好可愛哦','17:16'],[3,'是啊 平安就很好了','17:17'],[1,'我看怪獸那篇文看了好幾次','17:19'],[3,'嗯','17:20'],[1,'好開心他說以後可以一起打球，還有可以借吉他','17:21'],[3,'他很開心 你也開心就好啦','17:23'],[1,'是哦','17:24'],[3,'你也可以跟他講你很開心 不用憋在我這邊','17:26'],[1,'蔡昇晏你好煩','17:26'],[3,'不客氣','17:27'],
-['','2026年4月21日'],
-[1,'我發文了','09:30'],[3,'看到了','09:31'],[3,'你有吃早餐嗎','09:31'],[1,'沒有 我寫完才發現天亮了','09:32'],[3,'去吃！！！拜託不要什麼都放在自己後面','09:33'],[1,'其實我真的好想好想跟大家繼續唱歌','09:35'],[3,'那就繼續啊','09:36'],[3,'我們又沒有要把你丟掉','09:36'],[1,'你可以不要這麼會講話嗎我會哭欸','09:37'],[3,'請把蔥抓餅買下去不要哭','09:38'],[1,'我要加蛋','09:39'],[3,'對啦！','09:39'],
-['','2026年9月25日'],
-[1,'你看影片的時候是不是偷偷擦眼睛','16:51'],[3,'風很大啦','16:52'],[1,'影廳哪來的風','16:53'],[3,'閉嘴','16:53'],[3,'倒是你記得喝水 眼睛紅成那樣','16:54'],[1,'哈哈哈哈哈好','16:56'],
-['','2026年12月24日'],
-[1,'欸你知道怪獸頭圍嗎','22:44'],[3,'我為什麼會知道','22:44'],[1,'我把他柏林那頂帽子洗小了啦','22:47'],[3,'你自己頭不是差不多','22:49'],[1,'我拿高麗菜撐著了','23:52'],[3,'……','23:53'],[3,'請你不要拍照給我看','23:54'],[1,'好吧那我傳給怪獸','23:54'],[3,'他看到應該真的會笑死','23:55']
-]
-];
-priv.splice(0,2,...masha6);
-const a20=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年4月20日');
-const jun=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年6月12日');
-lineMain.splice(a20,jun-a20,
-['','2026年4月20日 · 報喜'],
-[1,'阿翊！恭喜！！！','16:32'],[1,'小朋友平平安安的 真的好開心哦','16:32'],[0,'謝謝啦😊','16:39'],[1,'你那篇寫得好可愛','16:40'],[1,'還有 我可以教他玩遊戲嗎','16:41'],[0,'蛤 他現在連手指都還小小的欸','16:43'],[1,'那等他長大嘛！','16:43'],[0,'好啦好啦','16:44'],[1,'詠詠一定很開心吧','16:45'],[0,'嗯啊','16:48'],[1,'你今天快去好好陪家人哦','16:50'],[0,'你自己也好好的欸','16:52'],
-[1,'我在看小朋友的繪本','20:11'],[0,'你等一下又買太多','20:26'],[1,'可是好可愛哦','20:27'],[0,'那你先吃個飯再慢慢看','20:28'],[1,'好啦阿翊','20:31'],
-[1,'阿翊','23:16'],[0,'怎樣','23:19'],[1,'今天看你的文字 想到好多以前的事情','23:20'],[0,'我也有想起一些事','23:22'],[1,'嗯……','23:24'],[1,'我沒有不開心哦','23:25'],[0,'我知道啊','23:26'],[1,'我是真的很希望你們都幸福','23:27'],[0,'謝謝你','23:29'],[0,'你也要啊','23:29'],[1,'好','23:31'],[0,'晚安阿信','23:33'],[1,'晚安阿翊 真的好愛你哦','23:34'],
-['','2026年4月21日'],
-[0,'早安','09:18'],[0,'看到了你寫的那篇','09:18'],[1,'早安～我改了好久哦','09:20'],[0,'幹嘛把自己放到最後面','09:21'],[1,'哪有 大家都很辛苦呀','09:23'],[0,'可是你也是五月天啊','09:24'],[1,'……','09:25'],[1,'阿翊你今天很會講話欸','09:26'],[0,'哪有啦','09:27'],[0,'下一站也要一起好好唱','09:28'],[1,'好','09:28'],[1,'要記得幫我跟小朋友說我也很期待見到他哦','09:29'],[0,'好啦 你先去吃早餐','09:31'],[1,'我現在就去買蔥抓餅','09:32'],[0,'加蛋？','09:33'],[1,'當然！','09:33'],
-['','2026年4月29日'],
-[0,'明天彩排你有收到時間嗎','21:31'],[1,'收到啦 我會早點回去睡','21:32'],[1,'團長大人也要','21:32'],[0,'好','21:33']);
-notes[0][4]=['4/20','2026年4月20日 23:48',`今天手機一直在震動。大家傳了好多祝福，群組也很吵，陳信宏已經迫不及待地想教小朋友玩遊戲了。
-
-其實今天很想跟媽媽講一聲。不是要她知道我這幾年多了不起，只是覺得，如果她能看到現在的我，能聽到家裡小朋友的笑聲，就好了。
-
-阿信半夜還傳訊息過來，說他真的很希望我們都幸福。
-
-我知道。
-我也希望他幸福。
-
-那種幸福不是一定要在舞臺上唱得很好，不是今天又把多少人的期待做好了，不是每一次我們在臺上擁抱都一定要有人看見。
-
-有沒有好好吃飯、睡覺，想買的東西有沒有買。
-
-我很高興這個世界上又多了一個我們可以好好愛的人。也很想提醒陳信宏不要因此忘了自己也是值得被好好愛的人。
-
-明天記得問他吃早餐了沒。`];
-notes[1][4]=['4/20 · 沒有寄出的祝福','2026年4月20日 23:51',`從下午看到阿翊的文章之後看了好幾次。
-
-每看一次就想再跟他說一次恭喜。覺得那個以前放學後會把吉他放到腿上彈給我聽的溫尚翊，現在可以一起陪著兩個小小的人長大，真好。
-
-也想到阿翊的媽媽。
-要是她還在，會不會像以前一樣笑著看他耍寶，然後抱一抱家裡的小朋友。
-
-想了好久，突然覺得好想做一件事。就算再久以前的時間真的回不去了，也許我們還是可以讓那些沒機會見面的人，在某個畫面裡短暫地相遇。
-
-先不要跟阿翊講。還要問問自己的媽媽願不願意。
-
-阿翊，恭喜你。
-我想你一直覺得幸福，也想你家裡每個人都平平安安。
-
-我也會正大光明地為你高興的。
-
-（祝福已送出，其他的等有空再說。）`];
-notes[0].push(['隔天','2026年4月21日 10:36',`他早上發了很長一篇文。謝謝這個人，謝謝那個人，謝謝大家一起走過這些年。看到最後有一點想哭。
-
-訊息傳過去的時候本來想說你不用這麼辛苦。
-
-後來才覺得我講這些對他也沒有用。陳信宏自己下定決心想做的事情，誰有辦法不讓他做啊。
-
-所以只是說：
-
-「可是你也是五月天啊。」
-
-他隔了一分鐘才回，說我今天很會講話。明明就是很普通的一句話欸。
-
-希望我們都可以記得，最小的成員在慢慢長大，我們也在慢慢變老。在一起的時間不需要每一秒都成為紀念日。一頓晚飯、一個沒唱好的和弦，都是日子。
-
-回頭再看他那份蔥抓餅有沒有吃完。`]);
-notes[1].push(['4/21 · 寫完','2026年4月21日 09:46',`今天很認真地寫了一段字。
-
-這一路不是只有我。有人抱著鼓棒坐了那麼多年，有人拿著貝斯幫大家把節奏抓回來，有人好不容易回到我們身邊，也有團長大人和家裡的人，讓我們可以走完這麼長的路。很想讓每一個人都知道，我有把這些放在心裡。
-
-可是發出去之後阿翊突然傳了一句「可是你也是五月天啊」。
-
-本來在床上坐得好好的，突然又有點想哭。蔡昇晏還在另一個聊天框裡面叫我去買蔥抓餅。
-
-覺得能認識這些人真的好幸福哦。
-
-溫尚翊的訊息一直停在上面，忍不住又點開一次。
-
-那就答應他吧。
-先好好吃飯。
-下一站也一起認真地唱。`]);
 phoneFiles[0].push(['收藏：4/21 公開貼文','2026年4月21日 上午','公開資料摘要（非原文）','list',`阿信於社群發文，提起 5525 巡演與五位成員一路的支持，並祝福怪獸家中的新生命。
 
 「最小的五月天加入了」
@@ -1070,265 +346,6 @@ calendarData['2026-04-29']=[['21:00','巡演流程確認','chat1']];
 histories[0].unshift(['2026/04/21','阿信 5525 公開貼文','公開報導摘要，來源連結見「關於」。']);
 histories[1].unshift(['2026/04/20','嬰兒繪本 推薦','（故事中的搜尋紀錄）想挑一本漂亮的繪本送給小朋友。']);
 
-// 架空同人劇情：3/28 的爭執、動機以及 4/20 私訊時間皆為想像，不是對現實人物的事實判斷。
-const march29=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年3月29日 · 香港');
-lineMain.splice(march29,0,
-['','2026年3月28日 · 香港（架空章節）'],
-[1,'今天talking 的時候可以跟大家講那件開心的事嗎','13:14'],
-[0,'先不要啦','13:19'],
-[1,'我沒有要說細節 就說你要有一個新的開始了','13:20'],
-[0,'可是我還沒想要說','13:21'],
-[0,'這不是我一個人的消息欸','13:22'],
-[1,'嗯嗯知道了','13:24'],
-[0,'等我們都準備好了再講','13:25'],
-[1,'好','13:26'],
-[1,'阿翊今天那一段不要笑我','18:03'],
-[0,'你把詞記熟就好啦','18:05'],
-[1,'知道了！','18:06'],
-[0,'剛剛下台那個','22:49'],
-[0,'我以為我們下午講好了','22:49'],
-[1,'我沒有說是什麼事情呀','22:51'],
-[0,'陳信宏','22:52'],
-[0,'沒有明講 不代表大家不會猜','22:53'],
-[1,'可是我是真的很替你高興','22:54'],
-[0,'我知道你高興','22:56'],
-[0,'但你不能替我決定什麼時候說','22:57'],
-[1,'……','23:03'],
-[1,'對不起','23:05'],
-[0,'我現在真的有點生氣','23:07'],
-[1,'嗯','23:10'],
-[1,'那你先回去休息吧','23:11'],
-[0,'好，有事情明天再講','23:15'],
-[1,'晚安','23:19']
-);
-const prevA=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年4月20日 · 報喜');
-const nextA=lineMain.findIndex(r=>r[0]===''&&r[1]==='2026年4月21日');
-lineMain.splice(prevA,nextA-prevA,
-['','2026年4月20日 · 報喜（架空私訊）'],
-[0,'我今天發了哦','16:28'],
-[0,'你有看到嗎','16:29'],
-[0,'剛才那篇','17:06'],
-[0,'阿信？','18:22'],
-// 這段等待與每一個私人訊息時間都是虛構。
-[0,'不用急著回我啦','19:41'],
-[0,'只是想跟你說一聲','19:42'],
-[1,'阿翊','22:42'],
-[1,'恭喜你啊。真的很高興 小朋友平平安安的','22:43'],
-[1,'我今天有看到你的文章','22:43'],
-[0,'嗯 謝謝','22:45'],
-[1,'我下午就看到了','22:49'],
-[1,'對不起 不是故意不回你','22:50'],
-[0,'你在忙嗎','22:52'],
-[1,'沒有','22:54'],
-[1,'已收回訊息','22:54'],
-[1,'我打了好多次 不知道你會不會又生我的氣','22:57'],
-[0,'3/28那件事？','22:59'],
-[1,'嗯','23:00'],
-[1,'我就只是 好希望大家也會替你開心','23:01'],
-[1,'可是後來我知道了啦 不該在你還不想說的時候講','23:03'],
-[0,'那天我有生氣啊','23:05'],
-[0,'可是今天我傳訊息給你 是想跟你分享好消息','23:06'],
-[0,'不是要你再跟我說一次對不起','23:06'],
-[1,'阿翊……','23:09'],
-[0,'你今天有吃飯嗎','23:11'],
-[1,'沒有很餓','23:13'],
-[0,'陳信宏','23:13'],
-[1,'好啦我等一下去吃','23:14'],
-[1,'我想幫小朋友買繪本 會不會太早了','23:16'],
-[0,'早是有一點哈哈哈','23:17'],
-[1,'那先買起來嘛','23:18'],
-[0,'好啦','23:19'],
-[1,'以後我還可以教他玩遊戲嗎','23:21'],
-[0,'他現在還小欸','23:22'],
-[1,'我又沒有說現在！！','23:23'],
-[0,'哈哈哈哈 白痴','23:24'],
-[1,'阿翊','23:28'],
-[1,'我真的很愛你哦','23:29'],
-[0,'我知道','23:31'],
-[0,'我也愛你','23:31']
-);
-const bandM=band.findIndex(r=>r[0]===''&&r[1]==='2026年3月29日 · 成軍日');
-band.splice(bandM,0,['','2026年3月28日 · 香港（架空章節）'],
-[2,'今晚下台再對一下明天的流程','15:21'],
-[4,'收到','15:22'],
-[3,'先幫忙留我的那份便當 我等一下去拿','15:24'],
-[0,'好','15:25'],
-[1,'大家今天一起加油！','17:39'],
-[2,'一起加油','17:40'],
-[4,'辛苦啦，明天再一起把最後一場唱好','23:37'],
-[3,'明天也是生日 先不要在群組討論工作了啦','23:38'],
-[0,'好','23:39'],
-[1,'大家晚安','23:40'],
-[2,'晚安！','23:42']);
-const b20=band.findIndex(r=>r[0]===''&&r[1]==='2026年4月20日 · 報喜');
-const b21=band.findIndex(r=>r[0]===''&&r[1]==='2026年4月21日');
-band.splice(b20,b21-b20,
-['','2026年4月20日 · 報喜（架空群聊）'],
-[4,'恭喜啦團長！大家平安就好','16:26'],
-[2,'太好了！！辛苦了，恭喜你們～','16:27'],
-[3,'恭喜 二寶爸！','16:28'],
-[0,'謝謝大家😊','16:30'],
-[2,'最近能休息就多休息，有事情跟我們說','16:36'],
-[3,'對 工作晚點再聊','16:36'],
-[0,'謝啦各位','16:38'],
-[4,'改天聚一聚啊','17:08'],
-[3,'好啊 到時候你們不要又叫我挑餐廳','17:12'],
-[2,'哈哈哈','17:13'],
-[1,'恭喜怪獸！！小朋友要快快樂樂平平安安哦❤️','22:47'],
-[0,'謝謝啦阿信','22:48'],
-[2,'大家平安真的最重要','22:49'],
-[1,'我是說真的等長大可以一起玩遊戲嗎！！','23:36'],
-[3,'主唱大人今天晚上終於出現要搶小朋友玩具了','23:37'],
-[4,'等他長大啦😂','23:38'],
-[0,'哈哈哈哈哈','23:38']
-);
-const p0=priv[0].findIndex(r=>r[0]===''&&r[1]==='2026年3月31日');
-priv[0].splice(p0,0,['','2026年3月28日 · 香港（架空章節）'],
-[0,'你剛剛有聽他talking嗎','23:27'],
-[3,'有啊 怎樣','23:28'],
-[0,'我下午有跟他講那件事先不要提','23:29'],
-[0,'我知道他替我高興，可是我跟家人都還沒決定什麼時候要公開','23:30'],
-[3,'那你明天再跟他講清楚啊','23:32'],
-[0,'我有講了 我是真的有點生氣','23:33'],
-[3,'那就先各自睡覺','23:34'],
-[3,'你可以生氣 也可以晚點再好好講 不代表你們的關係就沒了','23:34'],
-[0,'嗯','23:36']);
-const p1=priv[1].findIndex(r=>r[0]===''&&r[1]==='2026年3月31日');
-priv[1].splice(p1,0,['','2026年3月28日 · 香港（架空章節）'],
-[1,'欸 我好像真的把阿翊惹生氣了','23:28'],
-[3,'你們剛剛怎麼了','23:29'],
-[1,'我下午有問他能不能跟大家分享他要有新的開始','23:30'],
-[1,'他說不要 我剛剛沒有講是什麼事情 但他還是不高興','23:31'],
-[3,'他既然跟你說了先不要 那就不要讓大家猜啦','23:33'],
-[1,'我知道了 我真的沒有想要讓他為難','23:35'],
-[3,'我知道啊 可是這個時間點不是你決定的','23:36'],
-[1,'嗯','23:38'],
-[1,'我只是好想要大家也跟我一樣替他開心','23:39'],
-[3,'等他說的時候你再開心一次嘛 你又沒有少掉那份開心','23:41'],
-[1,'好啦','23:43'],
-[3,'下次再直接跟他講 先睡','23:44']);
-const wA=priv[0].findIndex(r=>r[0]===''&&r[1]==='2026年4月20日');
-const wB=priv[0].findIndex(r=>r[0]===''&&r[1]==='2026年4月21日');
-priv[0].splice(wA,wB-wA,
-['','2026年4月20日'],
-[3,'再次恭喜二寶爸 群組太吵了','16:49'],[0,'謝啦','16:50'],
-[3,'工作晚幾天再弄也沒差','16:51'],[0,'大家真的很幫忙','16:52'],
-[0,'阿信今天有跟你講什麼嗎','19:48'],[3,'剛剛問他有沒有看到 他還沒回我','19:49'],
-[0,'我怕他想到三月那一天','19:50'],[3,'那你自己有想清楚要跟他講什麼了嗎','19:52'],
-[0,'我也不是不想讓他高興啊','19:53'],[3,'那就跟他這樣說嘛','19:54'],
-[0,'嗯','19:56'],
-[0,'剛剛他回我了','23:39'],[3,'有好好講就好','23:40'],[3,'恭喜你們今天可以早點去睡覺','23:41'],[0,'哈哈哈','23:42']);
-const cA=priv[1].findIndex(r=>r[0]===''&&r[1]==='2026年4月20日');
-const cB=priv[1].findIndex(r=>r[0]===''&&r[1]==='2026年4月21日');
-priv[1].splice(cA,cB-cA,
-['','2026年4月20日'],
-[3,'看到怪獸的文了嗎','17:12'],
-[3,'欸？','19:19'],
-[1,'有啦','21:42'],
-[3,'你終於出現了','21:43'],
-[1,'我看了好多次哦','21:43'],
-[3,'怎麼還沒回他','21:44'],
-[1,'我不知道怎麼開口欸','21:46'],
-[3,'你不是說真的很開心嗎','21:47'],
-[1,'是啊 可是3/28那天……','21:48'],
-[3,'不要每一次想起自己做得不好的事 就不敢做好現在想做的事','21:50'],
-[3,'今天他公開了 你現在祝福他 完全沒問題啦','21:51'],
-[1,'嗯','21:52'],
-[1,'你有沒有想過送小朋友什麼','22:02'],
-[3,'先不要買太多 你一定會連自己想玩的也買','22:03'],
-[1,'哈哈哈哈','22:04'],
-[3,'去傳訊息啦','22:05'],
-[1,'好好好','22:05'],
-[1,'我回他了','23:35'],
-[3,'恭喜你勇敢地傳了一封訊息','23:36'],
-[1,'蔡昇晏！！','23:36']);
-notes[0][4]=['4/20','2026年4月20日 23:48',`下午發文以後手機就一直在震。大家都好開心。看了一下群組，石頭跟冠佑回得很快，瑪莎又在亂講話了。
-
-只是一直沒有看到陳信宏。
-
-等到晚上快要吃飯，還是沒有收到他的訊息。本來想直接打電話找他，後來想起來香港那一晚他低著頭跟我說對不起的樣子，就先把電話放回桌上。
-
-我在意的是那件事情的決定權，不是不讓他參與我的快樂啊。
-
-到十點多終於收到他的恭喜。字打得很端正，沒有很多驚嘆號，連愛心都沒有。和他以前傳給我的那些訊息好不一樣。
-
-後來他說，原來一整個下午都在想要怎麼回我。
-
-我想跟他說，這次不用先想我想不想聽。只要是你真的想講的祝福，我都很想聽到。
-
-結果說完兩句話就又問他有沒有吃東西了。
-
-靠北，陳信宏這個人真的很讓人操心。
-
-今天這麼值得高興的日子，希望身邊的人都可以一起笑。新的一份牽掛也沒有把舊的一份牽掛拿走。希望他知道。`];
-notes[1][4]=['4/20 · 草稿','2026年4月20日 23:45',`下午四點多看到阿翊的那篇文章。
-
-第一個反應是好高興。那麼小小的一個人來到這個世界，好想看阿翊以後教他打球，再把自己最喜歡的吉他借給他。
-
-打了好多次字。
-
-「阿翊恭喜！！！」
-覺得好像太吵，刪掉。
-
-「你之前說不想講，原來今天可以了。」
-這一句光是看著就覺得自己好笨。刪掉。
-
-「真的好替你們開心哦。」
-這句是真的。可是打完又想到 3/28 那天他很認真地跟我說，那不是只有他一個人的消息。
-
-我好怕我說了什麼不夠好的話，又要讓他在這麼開心的一天特地來安慰我。
-
-一直放著手機，放到螢幕暗掉。拿起來又看到他傳的訊息。
-
-原來他有想要跟我說。原來他沒有因為那天的事情就不想和我分享喜悅了。
-
-蔡昇晏說不要每次想到自己做錯什麼，就連現在可以做好的事情都不敢做。
-
-好。
-
-阿翊，恭喜你呀。
-我是真的好高興。
-
-（22:42 傳送。）`];
-notes[0].push(['3/28 · 香港','2026年3月29日 00:06',`今天有一點生氣。
-
-下午他很興奮地來問我，能不能把家裡即將迎來新成員的事情跟大家分享。我知道他只是覺得那是很值得高興的事情，也知道這些年他很喜歡看大家一起迎接新的開始。
-
-可是這是家裡的事，公開不公開不是我一個人說了算，更不是我們可以在後台臨時決定的事。
-
-我說先不要講。他乖乖點頭。後來在台上聽到他講起新的起點，雖然沒有講是什麼，心還是緊了一下。
-
-下台我跟他講了。他原本還笑笑地說沒有明講啊, 等我說這次是真的生氣了，眼睛就慢慢垂下去。
-
-我不是不喜歡他今天說的那些祝福。只是希望他也聽到我的那句先不要。
-
-回房間的時候想了一下，是不是話講太重。但也不想為了怕他難過，就把自己在意的事情收回去。
-
-明天五月天生日。
-我希望我們都能好好唱完。
-
-再找個時間跟他講。`]);
-notes[1].push(['3/28 · 想跟他說的話','2026年3月29日 01:12',`好久沒看到溫尚翊那麼嚴肅的樣子了。
-
-下午本來興沖沖地跟他講我好想在演唱會上跟大家分享這個開心的消息。他說這件事先不要講，還沒有跟家人決定好。我明明答應了，後來在台上還是忍不住想說一點跟他有關的話。
-
-沒有真的說出口的事情，也是可能被大家猜出來的。
-
-下台以後他說他以為我們下午講好了。我才發現自己是真的讓阿翊不舒服了。想說我只是好高興，可是連自己也知道這不能當成理由。
-
-他說他現在真的有點生氣。
-
-我說對不起了。他說明天再講。
-
-有點想去敲他的門，想把頭埋在他胸口撒撒嬌，讓他像以前一樣揉揉我的頭髮。可是這次好像不應該這樣。我想讓他知道，我是真的有聽到他的意思。
-
-所以把已經打好的「抱抱我好不好」刪掉了。
-
-等他們自己準備好了，再一起開心就好。
-
-明天是五月天的生日。
-
-阿翊，晚安。`]);
 phoneFiles[1].push(['阿翊｜草稿未送出','2026年4月20日 18:37','LINE 草稿 · 架空故事','draft',`阿翊，恭喜你！
 （刪除）
 
@@ -1397,19 +414,7 @@ const extraConvs=[
 [['VanNess',1,vanChat,9],['電影製作',5,filmChat,10],['設計組',8,designChat,12]]
 ];
 // 資料按日期排列，不更動原本群組及主線的索引。
-studio[1].splice(0,studio[1].length,...[
-['','2025年12月19日'],[6,'今天的安排先不要急著確認，你好好休息','08:03'],[1,'不好意思 麻煩妳了','08:06'],[6,'不用不好意思啦','08:07'],
-['','2026年3月24日'],[6,'彩排的時間都確認了，進場前先吃點東西','12:18'],[1,'好，我跟大家一起過去','12:21'],[6,'場館那邊如果有調整再通知你','12:22'],
-['','2026年3月29日'],[6,'晚餐要不要先送上來？','18:16'],[1,'不用了 謝謝艾姐','18:18'],[6,'好，想吃的時候跟我說','18:20'],
-['','2026年4月30日'],[6,'北京今天第一場，衣服跟流程確認好了','12:23'],[1,'收到，石頭他們也都到了嗎','12:31'],[6,'都在準備了 你慢慢來','12:32'],
-['','2026年7月3日'],[6,'今晚要留時間跟來賓確認一下動線','13:30'],[1,'好 我彩排結束就去找她','13:33'],[6,'先把午餐吃了再去','13:34'],[1,'哈哈哈收到','13:35'],
-['','2026年9月25日'],[6,'舊影像那幾段還有留，別擔心','17:03'],[1,'好 想再看一次','17:06'],[6,'我讓他們把版本整理好','17:08'],[1,'謝謝妳','17:09'],
-['','2026年12月6日'],[6,'今天的行程比較滿，注意休息，生日快樂！','09:02'],[1,'謝謝艾姐！辛苦了','09:23'],[6,'台上就好好唱，其他交給我們','09:25'],
-['','2026年12月15日'],[6,'首輪盛典流程有最後一版，四位團員都收到','13:08'],[1,'好，石頭的那部分畫面有確認嗎','13:14'],[6,'有的，保留原版','13:15'],
-['','2026年12月20日'],[6,'上海比較冷，外套先不要脫，暖手包準備好了','14:58'],[1,'怪獸他們都有嗎？','15:03'],[6,'都有，別擔心','15:04'],
-['','2026年12月21日'],[6,'今天18點開演，大家的時間照昨天版本','12:20'],[1,'收到～今天讓吉他組先確認一下','12:27'],[6,'好，我會跟他們確認','12:28'],
-['','2026年12月26日'],[6,'跨年的節目播出資訊已經整理到檔案了','09:20'],[1,'好 謝謝艾姐 新年快樂先說','09:27'],[6,'新年快樂！記得休息喔','09:29']
-]);
+
 function extraReply(n,msg){
  const p=extraConvs[id][n-5],speaker=p[3];
  let x;
@@ -1422,83 +427,7 @@ function extraReply(n,msg){
  }else{x=/紅|红|球|顏色|颜色|圖|图/.test(msg)?['好啊，我調一下再給你看～']:['收到！晚點給你新版。'];}
  return x.map(v=>[speaker,safe(v),currentTime()]);
 }
-notes[0].push(
- ['上海 · 手冷','2026年12月21日 02:14',`今天熱水壺是不是壞了。
 
-水煮了三次還是溫的。不知道是壺壞了還是我手太冰。剛進房間的時候陳信宏抓著我的手摸了一下，又把他的兩隻手疊上來。
-
-「你幹嘛？」
-
-「測一下還有沒有知覺啊。」
-
-靠北。那你不要笑得這麼開心好嗎。
-
-明天多拿幾個暖暖包。給大家。尤其是那個只顧著問別人冷不冷的白痴。`],
- ['桌上的一張畫','2026年12月23日 21:03',`詠詠畫了四個人。很大的一張紙，爸爸的頭髮佔掉快四分之一張。她說那是吉他，不是頭髮。
-
-……好吧。
-
-翻箱倒櫃找了一個夠大的資料夾，還是折了一點點。明天再去買一個。那些畫不用放到什麼很厲害的相框裡，她想畫就畫，想撕掉也可以。
-
-只是今天這張，我還是偷偷拍下來了。`],
- ['七月十二日','2026年7月13日 01:52',`收工的時候已經不太記得今天是第幾場。把耳機摘下來的瞬間，才聽到後台工作人員聊天的聲音。很普通，卻讓人覺得今天真的結束了。
-
-陳信宏問我回家之後還會不會彈吉他。
-
-廢話。不然這麼多把琴是買來幹嘛的。
-
-他說，喔，那我下次寫了一段東西，你幫我聽一下。
-
-好啊。
-
-二十幾年了，這句話他還是會問。`]
-);
-notes[1].push(
- ['上海的暖暖包','2026年12月21日 03:02',`本來想將手裡最後一個暖暖包塞進溫尚翊的外套口袋。誰知道伸進去才發現裡面有兩個。
-
-已經用過一半的，倒也還是暖的。
-
-他沒有發現我在摸他的口袋，還在一邊低頭找手機。好在手機沒有被我順手拿走。這次沒有。
-
-「欸，怪獸。」
-
-「蛤？」
-
-「明天還有一場欸。」
-
-「知道啦，回去睡覺啦。」
-
-明明還有一場。怎麼就已經有點捨不得了。`],
- ['關於那兩個版本','2026年9月26日 02:12',`今天把影片看了兩次。
-
-第一次記得按暫停，第二次忘了。電影播完很久之後我還坐在那裡，手指停在滑鼠上。大抵是怕一動，那個背影就會不見了。
-
-後來去樓下買了杯咖啡。忘記問溫尚翊要喝什麼，索性買了兩杯美式。打開門的時候他正在找插座，把杯子接過去說，啊你買冰的喔。
-
-「不然咧？」
-
-他喝了一口，還是笑了。
-
-沒有跟他說我剛剛看了什麼。把那段留著，下一次和他一起看吧。`],
- ['待處理的工作','2026年12月26日 09:12',`□ 回艾姐訊息
-□ 影片字幕最後一版
-□ 確認跨年公開播出資訊
-□ 把相簿的照片傳給怪獸（他說不要每張都拍得那麼近）
-□ 去買咖啡豆
-
-最後那個人昨天說家裡的咖啡豆明明還有。
-
-可是那個豆子不好喝嘛。`],
- ['還有多久','2026年7月12日 23:48',`好累喔。坐在後台休息室突然發現自己連鞋帶也沒有力氣解開。溫尚翊蹲下來替我拉了一下，解開了一邊。我抬起另一隻腳，他叫我自己來。
-
-靠北喔。
-
-他笑得要死。手還是伸過來了。
-
-今天好像有很多話想說。等一下，等回到車上再說好了。
-
-後來在車上睡著了。`]
-);
 recordings[0].push(
  ['練團後 07','2026年7月12日 23:51',27,['〔門關上。紙袋的摩擦聲。〕','「還有一個，吃不吃？」','「什麼口味？」','「你喜歡的那個啊。」','〔有人笑了一下。〕','「你先吃啦。」']],
  ['上海 21','2026年12月21日 02:14',26,['〔熱水壺的聲音。〕','「你手這樣還能彈喔？」','「可以啦，怎麼不行。」','〔很短的笑聲。〕','「那你不要動。」','「蛤？」','「暖一下啊。」']],
@@ -1586,14 +515,14 @@ function returnMessage(n,msg){
  if(n===3&&p[id]>0&&p[id]<3&&casual&&!isStart&&!isClue){
   const stamp=currentTime(),arr=state.extra[id][n]??=[];
   const words={hello:'你好，謝謝你幫忙喔！',here:'在的，你慢慢找就好。',thanks:'是我們要謝謝你啦！',bye:'好喔，路上小心！',morning:'早安，謝謝你幫忙。',night:'晚安喔，先休息吧。',food:'有吃了，謝謝你！'};
-  arr.push([finderSpeaker,safe(msg),stamp],[c.speaker,safe(words[casual]),stamp]);delete returnScroll['chat'+n];paint();return true;
+  addChatDate(arr);arr.push([finderSpeaker,safe(msg),stamp],[c.speaker,safe(words[casual]),stamp]);delete returnScroll['chat'+n];paint();return true;
  }
  const isMissionReply=p[id]>0&&/接待[桌台]|暗號|暗号|線索|线索|找不到|不知道|在哪|物品交接|找到了|找到了嗎|找到了吗|[還还]手機|[還还]手机|[歸归還还]|失主/.test(msg);
  if(!isStart&&!isClue&&!isMissionReply)return false;
  // 另一位工作人員可發現任務，但統一至各部手機的主要聯絡人。
  if(n!==3){go('chat3');return returnMessage(3,msg)}
  const arr=state.extra[id][n]??=[],stamp=currentTime();
- arr.push([finderSpeaker,safe(msg),stamp]);
+ addChatDate(arr);arr.push([finderSpeaker,safe(msg),stamp]);
  let reply=[];
  if(p[id]===3)reply=[chapterState().handoff[id]==='staff'?'工作人員已收到手機，會交給本人，謝謝你！':'這部手機已經交到本人手上了，謝謝你！'];
  else if(p[id]===2)reply=['確認過了！接待桌那邊有人在等，直接過來就好。'];
@@ -1617,7 +546,7 @@ function returnAction(n){
  return '';
 }
 function returnDesk(){
- const p=returnProgress(),c=returnStaff();
+ const p=returnProgress();
  if(p[id]<2)return returnInfo();
  if(p[id]===3)return returnAfter();
  const prose=id
@@ -1630,12 +559,12 @@ function givePhone(){
  const p=returnProgress();if(p[id]<2)return go('returnInfo');
  if(p[id]!==3){
   p[id]=3;chapterState().handoff[id]='person';const c=returnStaff();
-  (state.extra[id][3]??=[]).push([c.speaker,'已經交回本人了，謝謝你幫忙。',currentTime()]);
+  const arr=state.extra[id][3]??=[];addChatDate(arr);arr.push([c.speaker,'已經交回本人了，謝謝你幫忙。',currentTime()]);
  }
  save();go(returnComplete()?'returnEnding':'returnAfter');
 }
 function returnAfter(){
- const p=returnProgress(),c=returnStaff();
+ 
  if(returnComplete())return returnEnding();
  if(chapterState().handoff[id]==='staff')return staffAfter();
  const prose=id
@@ -1672,14 +601,11 @@ function returnEnding(){
 
 /* V11：所有聊天、私人文字、相簿註記與錄音轉錄為同人故事，不是本人紀錄。
    2024–2025 跨年已公開播出阿嬤 VCR；2026 年的故事僅重看舊素材及談起緣由。 */
-notes[0][6][2]=notes[0][6][2].replace('VCR 那一段：','重看 2024–2025 跨年那段 VCR，電影版批註：').replace('之前知道是阿信的媽媽來演','那年知道是阿信的媽媽來演');
-notes[1][6][2]=notes[1][6][2].replace('我媽媽答應了。','那一年我媽媽答應來幫忙。2024–2025 跨年已經播過的畫面，今天又拿出來看。');
+
 phoneFiles[0][3][4]=phoneFiles[0][3][4].replace('畫面 A','舊版跨年 VCR（2024–2025），電影版保留素材。\n\n畫面 A');
 phoneFiles[1][3][0]='想留下的舊畫面';
 phoneFiles[1][3][4]='2024–2025 跨年時留下的那個背影。\n\n詠詠叫阿嬤那一聲已經有了，不用重新拍。\n\n電影版如果要再用，要跟阿翊和家人確認。\n可以留原本的聲音，別急著切走。';
-for(const a of [lineMain,...studio])for(const r of a){
- if(typeof r[1]==='string'&&r[1].includes('我媽媽的背影 詠詠喊阿嬤那裡'))r[1]='以前跨年拍的那段，我媽媽的背影，詠詠喊阿嬤那裡';
-}
+
 function addStoryDay(arr,label,list){
  const num=s=>{const m=s.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);return m?Number(m[1])*10000+Number(m[2])*100+Number(m[3]):0};
  const target=num(label),existing=arr.findIndex(r=>r[0]===''&&num(r[1])===target);
@@ -1687,51 +613,7 @@ function addStoryDay(arr,label,list){
  let pos=arr.findIndex(r=>r[0]===''&&num(r[1])>target);if(pos<0)pos=arr.length;
  arr.splice(pos,0,['',label],...list);
 }
-const mainMore=[
-['2025年12月27日 · 台中',[[0,'手還會痛嗎','11:36'],[1,'不會欸 我今天要去笑瑪莎','11:42'],[0,'你不要亂比手勢啦','11:43'],[1,'你不給我比心喔','11:45'],[0,'靠北 你吃了沒','11:45'],[1,'吃了兩口','11:46'],[0,'兩口也算吃喔','11:46']]],
-['2026年2月16日',[[0,'新年快樂','23:35'],[1,'阿翊新年快樂～','23:36'],[1,'詠詠睡了嗎','23:36'],[0,'剛睡著 剛剛跟我說等一下要起來看煙火','23:37'],[1,'哈哈哈 又睡著了哦','23:38'],[0,'她說夢裡也可以看','23:39'],[1,'好可愛','23:40']]],
-['2026年3月25日 · 香港',[[0,'終於見到你欸','11:48'],[1,'不是有一直見面嗎 視訊啦','11:49'],[0,'視訊你一半時間都是鼻孔','11:50'],[1,'靠北喔','11:50'],[0,'菠蘿包我先拿了一個','12:06'],[1,'留一口給我','12:07'],[0,'剩半個','12:07']]],
-['2026年4月22日',[[1,'剛看到你傳的照片','13:11'],[1,'手指好小喔','13:12'],[0,'對啊 哈哈','13:16'],[1,'那我下次來帶東西','13:18'],[0,'不要再買一大堆喔','13:18'],[1,'我還沒說要買什麼欸','13:19'],[0,'我還不知道你喔','13:20']]],
-['2026年5月10日 · 北京',[[1,'今天那段你還好嗎','00:18'],[0,'嗯','00:22'],[0,'你媽媽最近好嗎','00:23'],[1,'很好欸 昨天還唸我不要一直熬夜','00:24'],[0,'哈哈哈 她說得對','00:25'],[1,'下次回去一起吃飯吧','00:28'],[0,'好','00:28']]],
-['2026年5月11日',[[0,'影片我也發了','21:41'],[1,'有看到喔','21:44'],[1,'今天想吃什麼','21:44'],[0,'不要又是雞腿啦','21:45'],[1,'你不吃喔','21:45'],[0,'吃','21:46']]],
-['2026年7月3日 · 台北',[[0,'三天才回訊息喔 陳信宏','23:18'],[1,'不是在說你啦','23:18'],[0,'好啦 那你今天回幾天','23:19'],[1,'三秒','23:19'],[0,'靠北哈哈哈哈','23:20'],[1,'你現在在哪','23:20'],[0,'你後面','23:21']]],
-['2026年7月5日',[[1,'今天那個跆拳道姊姊','23:34'],[0,'我真的沒想到她會這樣講','23:35'],[1,'你剛剛都不講話了','23:36'],[0,'你自己也一樣','23:36'],[1,'想說如果是詠詠 你一定很驕傲','23:39'],[0,'她不用保護任何人啊 她快樂就好','23:42'],[1,'嗯','23:43'],[0,'我也想保護她','23:45'],[1,'我知道啊','23:46']]],
-['2026年7月8日',[[0,'今天要去哪裡哭？','23:08'],[1,'哈哈哈哈哈','23:08'],[1,'大安森林公園啦','23:09'],[0,'現在很熱喔 你自己去','23:09'],[1,'你不陪我喔','23:10'],[0,'買冰給你啦 白痴','23:11']]],
-['2026年7月12日',[[0,'我現在連這首歌是第幾次彈都不知道','16:09'],[1,'我幫你算','16:10'],[0,'免了 你先去躺一下','16:10'],[1,'好啊 你也來','16:11'],[0,'我現在去拿便當','16:12'],[1,'我一樣那個～～','16:12']]],
-['2026年7月13日 · 收官',[[1,'今天回家先睡覺 好不好','23:58'],[0,'好啊','23:58'],[1,'明天會不會覺得很奇怪','23:59'],[0,'明天就明天再說啊','23:59']]],
-['2026年7月14日',[[1,'醒了','13:27'],[0,'你今天真的不用去場館啦','13:30'],[1,'我知道啦 可是手還是習慣去拿耳機','13:31'],[0,'找我吃飯啊','13:32'],[1,'好主意','13:33']]],
-['2026年7月28日',[[0,'吉他錄好了 檔名不要又改掉','20:42'],[1,'好哦 傳我','20:43'],[0,'你那邊錄了沒','20:43'],[1,'剛錄完～','21:08'],[0,'有一個地方我留空給你','21:12'],[1,'聽到了！','21:25'],[1,'隔這麼遠還是知道你想彈什麼','21:26'],[0,'靠北又在講什麼啦','21:26']]],
-['2026年8月9日',[[1,'冰箱裡那個優格是你的嗎','15:39'],[0,'是啊','15:40'],[1,'我吃掉了','15:40'],[0,'那你問屁喔','15:41'],[1,'跟你報備嘛','15:42']]],
-['2026年9月26日 · 柏林照片',[[1,'欸 9/26','01:03'],[0,'知道啦','01:05'],[1,'十一年欸','01:06'],[0,'那頂帽子還在喔','01:08'],[1,'我今天在杭州 晚點再打給你','01:09'],[0,'好啊 你先睡','01:10'],[1,'你也是','01:10']]],
-['2026年11月28日 · 生日',[[1,'阿翊生日快樂！','00:00'],[0,'謝啦','00:01'],[1,'晚上我要去大巨蛋 先跟你說哦','00:02'],[0,'我知道啦 唱好一點','00:03'],[1,'蛋糕留給我','00:03'],[0,'想太多','00:04'],[1,'拜託啦','00:04'],[0,'好啦 留你的草莓','00:05']]],
-['2026年12月6日 · 不見不散',[[0,'生日快樂啊 陳信宏','00:00'],[1,'謝謝阿翊～～','00:01'],[1,'你今天會來嗎','00:01'],[0,'你不要管我 先唱好','00:03'],[1,'好哦','00:03'],[1,'花我看到了 一場夠嗎是怎樣','17:31'],[0,'字面意思啊哈哈','17:32'],[1,'你來了我就不緊張了','17:34'],[0,'少來啦','17:35']]],
-['2026年12月15日 · 台北大巨蛋',[[0,'耳機放錯盒了','12:08'],[1,'怎麼又是你','12:09'],[0,'很久沒拿了啊','12:09'],[1,'你看你 不是我一個人在退步','12:10'],[0,'靠北 我在練喔','12:11'],[1,'等一下一起走','12:12']]],
-['2026年12月21日 · 上海',[[1,'昨天你的手怎麼樣','11:47'],[0,'早就恢復了啦','11:48'],[1,'暖暖包要多拿兩個','11:49'],[0,'你自己穿多一點','11:50'],[1,'哦 我有','11:50'],[0,'你每次都說有','11:51']]],
-['2026年12月24日 · 舊影像',[[1,'今天又看到以前的VCR','17:46'],[0,'嗯嗯 2024跨年那段喔','17:50'],[1,'對 那時候真的很想讓詠詠叫一聲阿嬤','17:53'],[0,'我知道','17:55'],[1,'如果可以再聽一次就好了','17:56'],[0,'檔案還在啊 等你回來一起看','17:58']]]
-];
-for(const [d,v] of mainMore)addStoryDay(lineMain,d,v);
-const groupMore=[
-['2026年3月25日',[[3,'誰拿走最後一個菠蘿包','12:04'],[0,'我只有吃半個','12:05'],[1,'另一半我吃了','12:05'],[3,'你們兩個是怎樣','12:06'],[4,'還有一盒在我這','12:09'],[2,'謝謝救命','12:10']]],
-['2026年5月10日',[[2,'母親節快樂，大家記得打電話回家喔','10:01'],[3,'有打啦','10:04'],[1,'晚點唱完再打一次','10:07'],[0,'嗯','10:08'],[4,'今天大家加油','10:09']]],
-['2026年7月8日',[[3,'請問大安森林公園今年有哭泣場嗎','23:42'],[0,'你問主唱','23:43'],[1,'我有說要買票嗎','23:44'],[2,'我負責帶面紙','23:46'],[4,'哈哈哈哈','23:47']]],
-['2026年7月12日',[[3,'我剛才是不是在這裡開過演唱會','15:58'],[0,'你剛剛是夢到的啦','15:59'],[4,'再過三個小時又要飛機了','15:59'],[2,'先吃吧','16:00'],[1,'誰拿錯我的水瓶','16:01'],[3,'你先看一下你手上那瓶','16:02']]],
-['2026年7月14日',[[4,'今天可以睡到自然醒嗎','10:33'],[3,'你不要問 已經醒了','10:35'],[2,'謝謝大家喔','11:07'],[0,'辛苦了各位','11:08'],[1,'大家平安就好 先休息喔','11:12']]],
-['2026年7月28日',[[1,'吉他的檔案已經收到了','21:26'],[3,'請問我們團有新歌了嗎','21:27'],[0,'沒有啦 是翻唱','21:27'],[3,'好 我又可以睡了','21:28'],[2,'哈哈哈哈','21:29']]],
-['2026年11月28日',[[2,'團長生日快樂！','00:07'],[4,'生日快樂 平安健康','00:08'],[3,'生日快樂 今年不要把蛋糕放到明年','00:09'],[0,'哈哈哈謝謝','00:12'],[1,'生日快樂阿翊！！','00:13'],[3,'你剛剛不是私訊過了嗎','00:14'],[1,'可以再一次啊','00:15']]],
-['2026年12月6日',[[3,'祝壽星一切順利','10:06'],[2,'加油！生日快樂','10:07'],[4,'今天好好唱喔','10:08'],[0,'一場夠嗎？','10:09'],[1,'你們煩死了哈哈哈哈謝謝','10:11']]],
-['2026年12月15日',[[3,'我沒有忘記key是忘記帶腦','22:35'],[0,'很誠實喔','22:36'],[1,'所以我們明天還要不要彩排','22:37'],[2,'先吃晚餐好嗎','22:38'],[4,'大家辛苦了','22:41']]],
-['2026年12月21日',[[2,'手都還好嗎？','10:35'],[0,'好啦可以彈','10:36'],[1,'暖暖包再多準備一些','10:36'],[3,'我的頭髮才是命脈','10:38'],[0,'好了知道了哈哈哈','10:39']]]
-];
-for(const [d,v] of groupMore)addStoryDay(band,d,v);
-for(const d of [
- ['2026年5月10日',[[0,'今天他媽媽有打電話來嗎','11:02'],[3,'你問他比較快吧','11:03'],[0,'沒事啦 想說晚點去吃飯','11:04'],[3,'吃啊 你也要吃喔','11:04']]],
- ['2026年7月5日',[[0,'剛剛那個姊姊真的很厲害','23:55'],[3,'小朋友比我們勇敢很多','23:57'],[0,'嗯啊','23:58'],[3,'你不要回家就讓她學跆拳道喔哈哈','23:59'],[0,'靠北不會啦','23:59']]]
-])addStoryDay(priv[0],...d);
-for(const d of [
- ['2026年7月3日',[[1,'我明明不是每次都三天才回','23:29'],[3,'你居然還記得要回喔','23:31'],[1,'你閉嘴','23:32'],[3,'欸哈哈哈','23:32']]],
- ['2026年11月28日',[[1,'你等一下有要跟怪獸吃飯嗎','14:02'],[3,'他有家裡的安排 你要不要下班再問他','14:07'],[1,'噢好 我先去場館','14:08'],[3,'有空就吃 不用硬要今天','14:09']]],
- ['2026年12月6日',[[1,'他真的來了欸','19:01'],[3,'我就問你現在是在驚訝什麼','19:02'],[1,'哈哈哈哈','19:03'],[3,'好好唱啦 壽星','19:04']]]
-])addStoryDay(priv[1],...d);
+
 for(const d of [
  ['2026年2月16日',[[0,'詠詠睡了嗎','22:15'],[8,'還在堅持要等年到了再睡','22:16'],[0,'我晚點打回去 她如果睡了不要叫她','22:17'],[8,'好啦 你也不要太晚','22:18']]],
  ['2026年3月27日',[[0,'今天給她的那張圖有收到嗎','12:04'],[8,'有，她說恐龍的尾巴很長','12:05'],[0,'哈哈哈 她畫的是什麼','12:05'],[8,'妳自己問她啦','12:06'],[0,'好 等彩排完打電話','12:07']]],
@@ -1742,163 +624,13 @@ for(const d of [
  ['2026年12月20日',[[0,'台北還冷嗎 詠詠有穿外套嗎','16:03'],[8,'有，她還叫你不要冷','16:05'],[0,'哈哈哈 幫我親一下她','16:06'],[8,'她說你回來自己親','16:07'],[0,'好啦哈哈','16:08']]],
  ['2026年12月24日',[[0,'她那張畫不要丟喔','21:07'],[8,'沒丟啦 你已經講第三次了','21:08'],[0,'那就好哈哈','21:09']]]
 ])addStoryDay(spouseChat,...d);
-for(const d of [
- ['2026年9月26日',[[6,'杭州今天是第一場，走位彩排再確認一下','11:01'],[1,'收到，幫我把行程裡柏林那張備份留著喔','11:04'],[6,'好，我另外存一份','11:05']]],
- ['2026年11月28日',[[6,'今晚大巨蛋19點，流程已確認','11:32'],[1,'知道了！今天麻煩妳了','11:38'],[6,'先吃午餐喔','11:39'],[1,'好','11:39']]]
-])addStoryDay(studio[1],...d);
+
 for(const d of [
  ['2026年9月26日',[[9,'Ready for tonight, bro?','17:42'],[1,'準備好了 你呢','17:43'],[9,'Let’s do it! See you backstage.','17:44']]],
  ['2026年11月28日',[[9,'Soundcheck all good?','15:18'],[1,'好了 一起加油～','15:21'],[9,'See you on stage!','15:22']]]
 ])addStoryDay(vanChat,...d);
-// 備忘錄都是架空的日常，不把公開事件解讀為私人事實。
-notes[0].push(
- ['詠詠的畫','2026年8月21日 23:14',`她今天畫了一隻恐龍。說爸爸在恐龍旁邊，我找了半天找不到，那個黑色小點原來是我。
+const deletedNotes=[[["去年那通電話","2025年12月22日 23:48","2026年12月24日","陳信宏的電話是突然打過來的。\n\n那天我在看手機，一直在看對岸傳來的訊息，聽到聲音的時候還以為自己按錯了。他在電話裡說喂，接著說沒事啦。\n\n電話掛掉，螢幕上寫九秒。\n\n我盯著那兩個數字看了很久。沒有問出他在哪裡，沒有問出來還痛不痛，甚至沒有來得及跟他說我很害怕，很害怕他真的出事了。\n\n不要再讓我擔心了好嗎陳信宏。"],["等一下再說","2026年3月28日 23:47","2026年12月24日","今天我是真的生氣。可是一回房間還是在想，不知道他有沒有吃東西。\n\n打了幾個字，又一個一個刪掉。明天再說吧。我不希望他不知道自己為什麼要道歉。"]],[["九秒","2025年12月22日 23:51","2026年12月24日","電話裡面阿翊問我怎麼了。我說沒事。\n\n明明想跟他說的不是沒事。那個時候我最想要他在旁邊，偏偏又很怕他會因為我放下手上的事情。\n\n九秒。通話時間只有九秒。\n\n聽見他的聲音就已經有一點想哭了，趕緊掛掉，怕他聽出來。\n\n後來我問過他好多次後不後悔和我組團。他每一次都認認真真地回答，倒是我一直沒有問他，今天晚上想吃什麼。\n\n如果再借我九秒，不用解釋，不用說對不起。只想和他一起好好吃一頓飯。"],["沒有送出的祝福","2026年4月20日 18:37","2026年12月24日","阿翊，恭喜你。\n\n這短短幾個字，刪了又打，打了又刪。今天其實好想直接去找你。可是我還想再多等一下，等自己可以很平靜地說恭喜，而不是把心裡其他的事情也一股腦塞給你。\n\n想看小朋友的照片。想看詠詠當姐姐的樣子。想知道你今天有沒有吃飽。\n\n恭喜你。真的。"],["3/28 草稿","2026年3月28日 23:58","2026年12月23日","對不起。不是因為你不高興我才覺得自己講錯話。而是那本來就該由你和家人決定。\n\n打完這些又不知道怎麼傳出去。\n\n明明已經認識二十幾年了，好像還是需要重新學怎麼好好說話。"]]];
 
-問她為什麼爸爸這麼小，她說因為恐龍太大了啊。
-
-很合理。哈哈哈。
-
-找一個放畫的資料夾，跟吉他譜分開。以前我媽會把我的東西收得很好，我小時候還嫌她佔地方。現在想一想，靠北，我也一樣。`],
- ['詠詠的吉他','2026年7月6日 20:49',`她坐在沙發上要我把琴給她。手太小，按不到弦，學我把頭低下來看琴頸的樣子倒是學得很像。
-
-「爸爸，你聽。」
-
-叮。
-
-「很好聽欸。」
-
-又叮了一聲。她笑得很開心，我也笑了。她想不想彈琴都好，不用很厲害。是她自己喜歡就好。
-
-那個小指甲好像太長，下次記得問她要不要剪。`],
- ['母親節','2026年5月11日 01:23',`今天唱到那一首歌的時候，有一點想媽。
-
-想起以前回家的時候，還沒推開門就知道有人在裡面。廚房有聲音，桌上的碗不需要自己去找。
-
-現在回家換我先去找碗。詠詠有時候不肯吃飯，碗裡的青菜挑得比我小時候還乾淨。
-
-我會叫她多少吃一口，她會皺眉頭。媽以前是不是也是這樣看著我。`],
- ['休息第一天','2026年7月14日 14:03',`睡到下午。醒來的時候摸到手機，本來要看今天的場館流程，沒有。
-
-群組裡有人說要繼續睡，有人問要不要吃飯。陳信宏傳訊息給我，說手還是習慣去拿耳機。
-
-晚點去找他吃東西吧。有人跟你一起工作了這麼久，突然不用每天起床就知道幾點會看到他，還真有點不習慣。`],
- ['今天留一口','2026年11月28日 23:49',`女兒幫我把蠟燭插得歪歪斜斜。
-
-第一個願望，大家平平安安。
-第二個願望，明年吉他彈得越來越好。
-
-第三個不用許，明天醒來她還會在家裡叫爸爸，就夠了。
-
-冰箱裡有一塊草莓蛋糕，留給陳信宏。叫他別拿去當早餐就好。`],
- ['備份','2026年12月23日 22:46',`要整理手機了。重複的照片好多。
-
-相簿和備忘錄那個鎖先不要改。不是生日，四個數字就好。
-
-柏林那天的日期。反正我不會忘記。
-
-整理到最後，明明同一張照片有兩三份，還是每一張都先放大看了一次。`]
-);
-notes[1].push(
- ['三月的未完成','2026年12月24日 00:26',`3/28 記：想跟他說的話很多，講出來的卻不是自己想說的。
-
-4/20 補：有時候為一個人開心，不需要急著得到他的回應。也不用急著把每一件事情都解釋清楚。
-
-7/5 補：台上那個姊姊說要保護弟弟，阿翊突然安靜下來。那一瞬間我才想起，我曾經那麼喜歡看他笑。
-
-12/24 補：今天有話就好好講吧。不要再寫了。`],
- ['7/3 · 鬼才回訊','2026年7月4日 00:13',`怪獸回後台第一件事就是問我三天才回訊息是怎樣。跟他說三秒好了，他還笑。
-
-有時候遠處的人只看見我打了一行字，離我最近的那個人知道我打完字之後會把手機扣在桌上。
-
-這個人也很煩。有時候根本不用傳訊息，回頭就看見他在後面。`],
- ['跆拳道姊姊','2026年7月5日 23:57',`今天那個女孩說想保護弟弟，我一時不知道怎麼接話。身旁那個人也不太會講話了。
-
-回程路上一直想到詠詠。阿翊說她不用保護任何人，她開心就好。
-
-好像突然懂了一件事。那樣簡單的願望，其實不是每個大人都會記得。`],
- ['兩個不同的檔案','2026年7月29日 00:39',`阿翊的檔案收到的時候，我立刻把耳機戴上。
-
-分開錄音的好處是不需要等他。壞處是我想講垃圾話的時候，只有自己的回音。
-
-中間留的空白剛剛好。都已經這麼多年了，我還是覺得他的吉他好好聽。`],
- ['台北的雨','2026年7月13日 23:52',`原本是10號的那場，結果改來改去，今天才真的結束。聽到冠佑說不捨，才發現自己根本也沒有準備好。
-
-下次我們再見面會是什麼時候呢。大概是很普通的一天吧。去工作室寫歌，也可能只是約吃飯。
-
-如果是那樣就好了。`],
- ['9/26','2026年9月26日 23:43',`杭州收工。回飯店才發現手機螢幕還亮著，是十一年前那天的照片。
-
-他那頂帽子到現在都還在，據說已經不讓我洗了。
-
-我傳給他一個笑臉。他也傳回來一個。沒什麼話，再過十一年也還可以這樣就好了。`,2],
- ['生日當天','2026年12月6日 17:48',`花籃上四個字，「一場夠嗎？」
-
-靠北，這個人真的沒有要放過我。
-
-坐在休息室的椅子上，手機看了一次又一次，忽然發現今天最想聽到的不是什麼很厲害的祝福。
-
-他有來。好像就沒有剛剛那麼緊張了。`],
- ['又看了一次舊片','2026年12月24日 18:04',`2024–2025 跨年拍好的片段。不是今年才想起來的事。
-
-那時候請媽媽幫忙，是因為想讓詠詠有一次叫阿嬤的機會。今天再想起來，才發現有好多事情不是努力就能讓它重新來過的。
-
-只是還可以留下來一些東西。
-
-阿翊說檔案還在。等回去跟他一起看。`],
- ['手機整理','2026年12月24日 21:07',`把最近刪除鎖起來了。這個密碼不要用別人生日。
-
-四個數字。去年上海受傷那天的日期。
-
-十二月二十二日。那通只有九秒的電話，我一直沒有忘。`]
-);
-// 刪除的備忘錄建檔時間與刪除時間分開；不宣稱真實私人記錄。
-const deletedNotes=[
- [
- ['去年那通電話','2025年12月22日 23:48','2026年12月24日',`陳信宏的電話是突然打過來的。
-
-那天我在看手機，一直更新訊息，聽到聲音的時候還以為自己按錯了。他在電話裡說喂，接著說沒事啦。
-
-電話掛掉，螢幕上寫九秒。
-
-我盯著那兩個數字看了很久。沒有問出他在哪裡，沒有問出來還痛不痛，甚至沒有來得及跟他說我很害怕。
-
-後來他回來了，真的回來了。
-
-今年上海換他問我手冷不冷。我還跟他說可以啦。想想我也沒比他老實到哪裡去。
-
-如果再有九秒，我希望只是拿來問他早餐要吃什麼。`],
- ['等一下再說','2026年3月28日 23:47','2026年12月24日',`今天我是真的生氣。可是一回房間還是在想，不知道他有沒有吃東西。
-
-倒了一杯水，放在桌上，沒有喝。
-
-打了幾個字，又一個一個刪掉。明天再說吧。我不希望他不知道自己為什麼要道歉。`]
- ],
- [
- ['九秒','2025年12月22日 23:51','2026年12月24日',`電話裡面阿翊問我怎麼了。我說沒事。
-
-明明想跟他說的不是沒事。那個時候我最想要他在旁邊，偏偏又很怕他會因為我放下手上的事情。
-
-九秒。通話時間只有九秒。
-
-聽見他的聲音就已經有一點想哭了，趕緊掛掉，怕他聽出來。
-
-後來我問過他好多次後不後悔和我組團。他每一次都認認真真地回答，倒是我一直沒有問他，今天晚上想吃什麼。
-
-如果再借我九秒，不用解釋，不用說對不起。只想和他一起好好吃一頓飯。`],
- ['沒有送出的祝福','2026年4月20日 18:37','2026年12月24日',`阿翊，恭喜你。
-
-這短短幾個字，刪了又打，打了又刪。今天其實好想直接去找你。可是我還想再多等一下，等自己可以很平靜地說恭喜，而不是把心裡其他的事情也一股腦塞給你。
-
-想看小朋友的照片。想看詠詠當姐姐的樣子。想知道你今天有沒有吃飽。
-
-恭喜你。真的。`],
- ['3/28 草稿','2026年3月28日 23:58','2026年12月23日',`對不起。不是因為你不高興我才覺得自己講錯話。而是那本來就該由你和家人決定。
-
-打完這些又不知道怎麼傳出去。
-
-明明已經認識二十幾年了，好像還是需要重新學怎麼好好說話。`]
- ]
-];
 // 相片是原有公開影像/創作者提供照片的故事副本，不捏造真實偷拍照。
 const deletedPhotos=[
  [{asset:25,date:'2026年12月20日',removed:'2026年12月24日',title:'上海 · 舞台照片的副本',caption:'本來想放大看他。光太亮了，還是留下了另一張。'},{asset:2,date:'2015年9月26日',removed:'2026年12月24日',title:'柏林 · 重複備份',caption:'原圖還在收藏裡，這張也看了很久。'}],
@@ -1915,8 +647,7 @@ for(let i=0;i<2;i++){
 recordings[0].push(['吉他 01','2026年7月6日 20:42',16,['〔一聲很短的弦響，接著椅子輕輕移動。〕','「爸爸，你聽！」','〔又一聲弦響。〕','「很好聽欸，再一次！」','〔笑聲。〕']],['畫畫','2026年8月21日 16:30',18,['〔紙張翻動。〕','「爸爸在哪裡？」','「這裡！」','「蛤，這麼小喔？」','〔父女笑聲。〕']]);
 recordings[1].push(['七月 · 收音確認','2026年7月28日 21:30',18,['〔耳機線碰到桌面。〕','「阿翊，檔案收到了喔。」','〔停頓。〕','「那個空白留得剛剛好。」','〔一聲笑。〕']]);
 // 補充真正存在於故事檔案中的甜蜜關鍵詞；不產生即時「本人」回覆。
-addStoryDay(lineMain,'2026年7月16日',[[0,'早上好','10:06'],[1,'早上好阿翊～～','10:07'],[1,'抱抱','10:08'],[0,'等一下見面再抱啦','10:09'],[1,'親親','10:10'],[0,'靠北 你先去吃早餐','10:11']]);
-addStoryDay(lineMain,'2026年12月23日',[[1,'阿翊','22:02'],[0,'蛤','22:03'],[1,'我愛你','22:03'],[0,'我也愛你','22:04'],[1,'哈哈哈你都不問我幹嘛突然這樣','22:04'],[0,'想講就講啊','22:05'],[1,'那我明天還要講','22:06'],[0,'可以啦','22:06']]);
+
 callLog[0].push(['阿信','2025/12/22 23:45','來電　9 秒','他只說沒事。我還沒來得及問。',7,0]);
 callLog[1].push(['阿翊','2025/12/22 23:45','撥出　9 秒','想聽一下他的聲音。',6,0]);
 // 公開活動：颱風後更正大巨蛋日期；補上已公開的恆星之城工作行程。
@@ -1994,18 +725,17 @@ function restoreVault(kind,k){
 }
 function sendPair(msg){
  const ch=chapterState(),other=1-id,stamp=currentTime(),row=[id,safe(msg),stamp];
- (state.extra[id][0]??=[]).push(row);
- (state.extra[other][0]??=[]).push([...row]);
+ const a=state.extra[id][0]??=[],b=state.extra[other][0]??=[];addChatDate(a);addChatDate(b);a.push(row);b.push([...row]);
  ch.directUnread[other]=safe(msg);state.read[other]=false;archiveQuery=msg;delete returnScroll.chat0;paint();
 }
 function normSearch(v){
- return String(v).toLowerCase().replace(/[愛爱]/g,'愛').replace(/[還还]/g,'還').replace(/[後后]/g,'後').replace(/[悔]/g,'悔').replace(/[親亲]/g,'親').replace(/[組组]/g,'組').replace(/[團团]/g,'團').replace(/[樂乐]/g,'樂').replace(/[想]/g,'想').replace(/[嗎吗]/g,'嗎').replace(/[詠咏]/g,'詠').replace(/[媽妈]/g,'媽').replace(/[獸兽]/g,'獸').replace(/[翊]/g,'翊').replace(/[陳陈]/g,'陳').replace(/[信]/g,'信').replace(/[錄录]/g,'錄').replace(/[電話电话]/g,c=>({'電':'電','电':'電','話':'話','话':'話'}[c])).replace(/[\s。！!？?，,、～~·]/g,'');
+ return String(v).toLowerCase().replace(/[愛爱]/g,'愛').replace(/[還还]/g,'還').replace(/[後后]/g,'後').replace(/[親亲]/g,'親').replace(/[組组]/g,'組').replace(/[團团]/g,'團').replace(/[樂乐]/g,'樂').replace(/[嗎吗]/g,'嗎').replace(/[詠咏]/g,'詠').replace(/[媽妈]/g,'媽').replace(/[獸兽]/g,'獸').replace(/[陳陈]/g,'陳').replace(/[錄录]/g,'錄').replace(/[電話电话]/g,c=>({'電':'電','电':'電','話':'話','话':'話'}[c])).replace(/[\s。！!？?，,、～~·]/g,'');
 }
 function chatArchiveSearch(){
  const q=normSearch(archiveQuery),aliases=/愛你|我愛你/.test(q)?['愛你','喜歡你','我也愛你']: /早上好|早安|早啊/.test(q)?['早安','早上好','早餐']: /晚安|晚安啦/.test(q)?['晚安','睡覺','睡啦']: /想你/.test(q)?['想你','想見','想你了']: /後悔/.test(q)?['後悔','組團']: /九秒|9秒/.test(q)?['九秒','9秒','00:09']:q?[q]:[];
  const matches=t=>aliases.some(a=>normSearch(t).includes(normSearch(a))), hits=[];
  let date='',marker=0;
- lineMain.forEach(([a,v,time],k)=>{if(a===''){date=v;marker=k}else if(q&&matches(v))hits.push({who:names[a],v,date,time,marker})});
+ conversations()[0][2].forEach(([a,v,time],k)=>{if(a===''){date=v;marker=k}else if(q&&matches(v))hits.push({who:names[a],v,date,time,marker:k})});
  const noteHits=q?notes[id].map((r,n)=>({r,n})).filter(({r,n})=>visibleNote(n)&&matches(r[0]+' '+r[2])):[];
  const fileHits=q?phoneFiles[id].map((r,n)=>({r,n})).filter(({r})=>matches(r[0]+' '+r[4])):[];
  const old=chapterState().legacyPair;
@@ -2027,7 +757,7 @@ function endingKind(){
 function giveViaStaff(){
  const p=returnProgress();if(p[id]<1)return go('chat3');if(p[id]===3)return go(returnComplete()?'returnEnding':'returnAfter');
  p[id]=3;chapterState().handoff[id]='staff';
- (state.extra[id][3]??=[]).push([returnStaff().speaker,'手機已經收到，我會交給本人，謝謝你。',currentTime()]);
+ const arr=state.extra[id][3]??=[];addChatDate(arr);arr.push([returnStaff().speaker,'手機已經收到，我會交給本人，謝謝你。',currentTime()]);
  save();go(returnComplete()?'returnEnding':'returnAfter');
 }
 function staffAfter(){
@@ -2081,21 +811,12 @@ function replayReturn(){
  state.returnPhone=[0,0];chapterState().handoff=[null,null];save();change(0);
 }
 
-// 創作者親自修訂的備忘錄全文，保留全部原始編號、附件及解謎索引。
-const authorNotesV14={"W01":["待辦","2026年12月24日 21:22","☐ 洗衣精（無香）\n☐ 雞蛋\n☐ 去工作室拿外套\n☐ 記得買他上次說好吃的那種麵\n☐ 陳信宏\n\n最後一個到底誰加的？\n\n要買陳信宏去哪裡買，線上有免運嗎。"],"W20":["備份","2026年12月23日 22:46","要整理手機了。重複的照片好多。\n\n相簿和備忘錄還是設置一個密碼吧。不過林北年紀大了，能記住的東西變少了。\n\n但是柏林那天的日期，我不會忘記。\n\n整理到最後，明明一張照片看過無數次了，還是有些捨不得每張都放大看了一次。"],"W13":["桌上的畫","2026年12月23日 21:03","詠詠畫了四個人。很大的一張紙，爸爸的頭髮佔掉快四分之一張。詠說，爸爸的頭髮越來越長了。\n\n……好吧。\n\n翻箱倒櫃找了一個夠大的資料夾，把詠畫的畫全都收藏了起來。她和阿信一樣很喜歡很喜歡畫畫呢，噢對了她的阿信爸爸給她買了一大盒水彩顏料。"],"W12":["上海 · 手冷","2026年12月21日 02:14","今天暖氣是不是壞了，後台哪怕三個暖氣機還是好冷。衣服在台北還沒送到，今天上台的時候前五首歌還不錯，後面逐漸感覺不到自己在彈什麼了。\n\n剛進房間的時候陳信宏抓著我的手摸了一下，又把他的兩隻手疊上來。\n\n「你幹嘛？」\n\n「測一下還有沒有知覺啊。」\n\n靠北。那你不要笑得這麼開心好嗎，明明你的話筒也是一個大冰棍。\n\n明天多拿幾個暖暖包給大家。尤其是那個只顧著問別人冷不冷的白痴。"],"W09":["客廳 03","2026年12月20日 03:12","錄音最後九秒不要剪。\n\n那人打了個呵欠，把腳伸到我的腿中間。我以為他要睡了，結果問我等一下吃什麼。\n\n要吃早餐還是晚餐都分不清楚，也不知道這個傢伙到底需不需要睡眠。\n\n好久沒有看到他這麼放鬆的樣子。\n\n音檔存起來吧。不要被別人聽到了，不然他一定又要說自己的聲音好難聽。"],"W08":["11/28","2026年11月28日 23:58","第一個願望，大家都平平安安。\n第二個願望，明年吉他彈得越來越好。\n\n他問怎麼沒許第三個。還說不可以把願望浪費在吉他上，要許有點難度的。\n\n我覺得明年要再把吉他彈得更好就是很有難度的事，陳信宏你根本不懂。"],"W19":["今天留一口","2026年11月28日 23:49","詠幫我把蠟燭插得歪歪斜斜。\n\n今年過生日家裡變得熱鬧了起來。一家四口在家一起佈置聖誕樹，詠長大了不少，最近不喜歡別人給她拍照。不過詠詠在我心裡一直是最最最重要的小公主。\n\n冰箱裡有一塊草莓蛋糕，留給陳信宏。"],"W07":["剪輯批註","2026年9月26日 01:36","重看 2024–2025 跨年那段 VCR，電影版批註：\n阿信媽媽的背影，然後鏡頭推進。\n門打開，詠詠跑過去喊阿嬤。\n畫面停留九秒。\n\n那年知道是阿信的媽媽來演，本來以為自己應該可以很平靜地看完。結果聽到那聲阿嬤，眼睛就糊掉了。\n\n沒有想過有一天可以這樣聽到詠詠喊阿嬤，還以為這輩子沒有機會了。\n\n轉過頭，陳信宏也在哭，還一直捧著我拿給他的水不喝，睜著眼睛怕被別人發現。\n\n靠北，眼睛紅成這樣還跟我說是因為冷氣吹的眼睛敏感。\n\n我也沒好到哪裡去。把他的手握得很緊，到走出影廳的時候才發現自己忘了放開。\n\n很想跟你講謝謝。\n\n但你要記得，你不是欠我一聲阿嬤才做這些事的。"],"W15":["詠詠的畫","2026年8月21日 23:14","她今天畫了一隻恐龍。說爸爸在恐龍旁邊，我找了半天找不到，那個黑色小點原來是我。\n\n問她為什麼爸爸這麼小，她說因為恐龍太大了啊。\n\n很合理。哈哈哈。\n\n找一個放畫的資料夾。以前我媽會把我的東西收得很好，我小時候還嫌她佔地方。現在想一想，靠北，原來我也一樣。"],"W18":["休息第一天","2026年7月14日 14:03","睡到下午。醒來的時候摸到手機，本來要看今天的場館流程，沒有，原來真的可以休息了。\n\n群組裡有人說要繼續睡，有人問要不要吃飯。陳信宏傳訊息給我，說手還是習慣去拿耳機。\n\n晚點去找他吃東西吧。有人跟你一起工作了這麼久，突然不用每天很早起床，突然不知道幾點會看到他，還真有點不習慣。"],"W14":["七月十二日","2026年7月13日 01:52","收工的時候已經不太記得今天是第幾場。把耳機摘下來的瞬間，才聽到後台工作人員聊天的聲音。很普通的一天，卻讓人覺得今天真的結束了。\n\n陳信宏問我回家之後還會不會彈吉他。\n\n廢話。不然這麼多把琴是買來幹嘛的。\n\n他說，喔，那我寫了一段東西，你幫我聽一下。\n\n好啊。\n\n二十幾年了，這句話他還是會問。"],"W16":["詠詠的吉他","2026年7月6日 20:49","她坐在沙發上要我把琴給她。詠的手太小，按不到弦，學我把頭低下來看琴頸的樣子倒是學得很像。\n\n「爸爸，你聽。」\n\n叮。\n\n「很好聽欸。」\n\n又叮了一聲。她笑得很開心，我也笑了。她想不想彈琴都好，不用很厲害。是她自己喜歡的就好。"],"W06":["柏林","2026年6月12日 02:14","那頂帽子本來是我的。他在牆邊一直弄頭髮，髮尾被風吹進嘴巴裡面，索性把帽子給他好了，帽子被他拉到眼睛下面。\n\n我拍完怕被旁邊的粉絲發現，就往前走，他還站在原地。問他是不是要我背他，他居然真的把手搭到我肩上。\n\n兩個人笑到蹲在地上。那天路邊的咖啡很苦，回去以後他還說睡不著，隔著兩張輩子一直踢我。\n\n日期是後來他幫我補的。2015.09.26。\n\n他說這麼重要的事情怎麼可以忘記。\n\n白痴，我哪有忘記。"],"W17":["母親節","2026年5月11日 01:23","今天唱到那一首歌的時候，有一點想我媽。\n\n想起以前從附中回家的時候，還沒推開門就知道有人在裡面。媽媽會從廚房探出頭來問我有沒有餓，馬上就能開飯了。\n\n詠詠有時候不肯吃飯和蔬菜，她的阿信爸爸就會打電話來說，乖小孩都是吃很多蔬菜的，詠很聽阿信爸爸的話。\n\n我有時候會叫她多少吃一口，她會皺眉頭。媽以前是不是也是這樣看著挑食的我的。"],"W10":["20260421","2026年4月21日 10:36","他早上發了很長一篇文。謝謝這個人，謝謝那個人，謝謝大家一起走過這些年。看到最後有一點想哭。\n\n訊息傳過去的時候本來想說你不用這麼辛苦。\n\n後來才覺得我講這些對他也沒有用。陳信宏自己下定決心想做的事情，誰有辦法不讓他做啊。\n\n所以只是說：\n\n「可是你也是五月天啊。」\n\n他隔了一分鐘才回，說我今天很會講話。明明就是很普通的一句話欸。\n\n希望我們都可以記得，最小的成員在慢慢長大，我們也在慢慢變老。在一起的時間不需要每一秒都成為紀念日。一頓晚飯、一個沒唱好的高音，也是我們曾經存在於這個世界的證據。\n\n回頭再問問他，他那份蔥抓餅有沒有吃完。"],"W05":["4/20","2026年4月20日 23:48","下午發文以後手機就一直在震，大家都好開心。看了一下群組，石頭跟冠佑回得很快，瑪莎又在亂講話了。\n\n只是一直沒有看到陳信宏。\n\n等到晚上快要吃飯，還是沒有收到他的訊息。本來想直接打電話找他，後來想起來香港那一晚他低著頭跟我說對不起的樣子，就先把電話放回桌上了。\n\n我在意的是那件事情的決定權，不是不讓他參與我的快樂啊。\n\n到十點多終於收到他的恭喜。字打得很官方，沒有很多驚嘆號，連愛心都沒有，和他以前傳給我的那些訊息好不一樣。\n\n後來他說，原來一整個下午都在想要怎麼回我。\n\n我想跟他說，只要是你真的想講的祝福，我都很想聽到。\n\n結果說完兩句話就又問他有沒有吃東西了。\n\n靠北，陳信宏這個人真的很讓人操心。\n\n今天這麼值得高興的日子，希望身邊的人都可以一起笑，希望他知道。"],"W04":["香港","2026年3月31日 03:12","他又問我同一個問題。\n\n早上叫了酒店的早餐，蛋煎得有點硬，他用叉子戳了半天，轉過來問我要不要吃掉他盤子裡的培根。本來以為這個早上還不錯，沒想到下午排完練，他坐到我旁邊突然問我：「阿翊，你那時候真的沒有想過不要和我組團嗎？」\n\n我回答沒有。\n\n他說喔，然後笑了一下。\n\n明明該說的也已經說了，為什麼我看到他那麼乖地點頭，反而很想把他拉過來？\n\n我很愛我走過的這些年，有很多時候當然也很辛苦，也會想家，也有好多來不及的事沒有做到。\n\n我當然也會想，如果那天我能在一點見到媽媽，事情會不會不一樣。\n\n但是今天早上他把叉子伸進我盤子裡的時候，我是真的很開心啊。\n\n我不知道怎麼說才會讓他相信。\n\n晚點去買他喜歡的麵包，我們都要向前看，繼續一起走下去。"],"W11":["3/28 · 香港","2026年3月29日 00:06","今天有一點生氣。\n\n下午他很興奮地來問我，能不能把家裡即將迎來新成員的事情跟大家分享。我知道他只是覺得那是很值得高興的事情，也知道這些年他很喜歡看大家一起迎接新的開始。\n\n可是這是家裡的事，公開不公開不是我一個人說了算，更不是我們可以在後台臨時決定的事。\n\n我說先不要講。他乖乖點頭。後來在台上聽到他講起新的起點，雖然沒有講是什麼，心還是緊了一下。\n\n下台我跟他講了。他原本還笑笑地說沒有明講啊, 等我說這次是真的生氣了，眼睛就慢慢垂下去。\n\n我不是不喜歡他今天說的那些祝福。只是希望他也聽到我的那句先不要。\n\n回房間的時候想了一下，我是不是話講太重，但也不想為了怕他難過，就把自己在意的事情收回去。\n\n明天五月天生日。\n我希望我們都能好好唱完。\n\n再找個時間跟他講。"],"W03":["跨年","2026年1月1日 05:18","剛剛在車上他嫌我剝的橘子有白白的絲。說吃到嘴裡很不舒服。幫他弄乾淨他又說不餓。\n\n我自己把那顆橘子吃掉了。他大概沒看到，還閉著眼睛靠在我肩膀上。\n\n想問他今天很累嗎。才講完第一個字，他就說你回去好好睡喔。\n\n也不是生氣，只是我不想每次一和他講話，他就要問我要不要先回家。好疏離，這不是之前的我們。\n\n我的外套落他那邊。明天去拿。"],"W02":["上海 22–23","2025年12月23日 02:46","陳信宏睡著了，從醫院回酒店已經兩點了，看他卸妝後洗漱完回到床上，哪怕睏得不行了還要和我說今天遇到什麼好笑的事情。\n\n其實你很痛吧陳信宏，你這樣是不想讓我擔心嗎？可是這樣我反而會更加擔心你。\n\n睡著了才看到他原本還把受傷的那隻手藏在被子裡。是在怕我罵他嗎？\n\n靠北。\n\n我哪裡捨得。"],"WD01":["去年那通電話","2025年12月22日 23:48","2026年12月24日","陳信宏的電話是突然打過來的。\n\n那天我在看手機，一直在看對岸傳來的訊息，聽到聲音的時候還以為自己按錯了。他在電話裡說喂，接著說沒事啦。\n\n電話掛掉，螢幕上寫九秒。\n\n我盯著那兩個數字看了很久。沒有問出他在哪裡，沒有問出來還痛不痛，甚至沒有來得及跟他說我很害怕，很害怕他真的出事了。\n\n不要再讓我擔心了好嗎陳信宏。"],"WD02":["等一下再說","2026年3月28日 23:47","2026年12月24日","今天我是真的生氣。可是一回房間還是在想，不知道他有沒有吃東西。\n\n打了幾個字，又一個一個刪掉。明天再說吧。我不希望他不知道自己為什麼要道歉。"],"C14":["待處理的工作","2026年12月26日 09:12","□ 回艾姐訊息\n□ 影片字幕最後一版\n□ 確認跨年公開播出資訊\n□ 把相簿的照片傳給怪獸（他說不要每張都拍得那麼近）\n□ 去買咖啡豆\n\n最後那個人昨天說家裡的咖啡豆明明還有。\n\n可是那個豆子不好喝嘛。"],"C01":["採買","2026年12月24日 23:32","黑色搖粒絨外套\n洗衣精（不要香味）\n高麗菜\n雞蛋\n尺\n\n\n帽子洗小了……\n不可以丟掉。\n（去找一顆跟阿翊頭一樣大的高麗菜。）"],"C24":["手機整理","2026年12月24日 21:07","把最近刪除鎖起來了。這個密碼不要用生日了，不然要是有人撿到我的手機一下子就打開了。\n\n用那個日子吧，那通只有九秒的電話，我一直沒有忘。還好你還在我身旁，溫尚翊。"],"C23":["又看了一次之前的影片","2026年12月24日 18:04","2024–2025 跨年拍好的片段。\n\n那時候請媽媽幫忙，是因為想讓詠詠有一次叫阿嬤的機會。今天再想起來，才發現有好多事情不是努力就能讓它重新來過的。我總覺得虧欠阿翊，如果我不叫他一起組樂隊，獸媽會不會現在還好好的？\n\n我只是在努力做一些，還可以留下來的東西，讓大家不要遺憾。\n\n阿翊說他有很多和媽媽的合照，等回去跟他一起看。"],"C16":["撤回的那些話","2026年12月24日 00:26","3/28 記：想跟他說的話很多，講出來的卻不是自己想說的。\n\n4/20 補：有時候為一個人開心，不需要急著得到他的回應。也不用急著把每一件事情都解釋清楚。\n\n7/5 補：台上那個姊姊說要保護弟弟，阿翊突然安靜下來。那一瞬間我才想起，阿翊真的是一個心思很細膩的男人，他是想到了詠詠和弟弟了嗎？\n\n12/24 補：今天有話就好好講吧。不要再寫了。"],"C12":["暖暖包","2026年12月21日 03:02","本來想將手裡最後一個暖暖包塞進溫尚翊的外套口袋。誰知道伸進去才發現裡面有兩個。\n\n已經用過很久的，倒也還是暖的。\n\n他沒有發現我在摸他的口袋，還在一邊低頭找手機。甚至他還懷疑手機被我順手拿走。刻板印象，這次沒有。\n\n「欸，怪獸。」\n\n「蛤？」\n\n「明天還有一場欸。」\n\n「知道啦，回去睡覺啦。」\n\n明明還有一場，怎麼就已經有點捨不得了。"],"C09":["客廳 03","2026年12月20日 03:19","今天回家的時候想牽他的手就牽了。想跟他說我好餓哦，就真的說出來了。\n\n書房裡抱著吉他的溫尚翊轉頭看我，說都幾點了還餓。\n\n我說那你不煮麵給我吃嗎？\n\n他把吉他放下來。去廚房路上還捏了我的臉一下。\n\n真的是好奇怪哦。\n\n明明這麼多年都在看那一雙眼睛，還是會因為他偏偏轉頭看向我而覺得好幸福。\n\n我好愛你哦，阿翊。"],"C22":["生日當天","2026年12月6日 17:48","花籃上四個字，「一場夠嗎？」\n\n靠北，這個人真的沒有要放過我。\n\n坐在休息室的椅子上，手機看了一次又一次，忽然發現今天最想聽到的不是什麼很厲害的祝福。\n\n知道他有來，好像就沒有剛剛那麼緊張了。"],"C08":["11/28","2026年11月28日 11:52","壽星今天許願：\n第一，大家都平平安安。\n第二，明年吉他彈得越來越好。\n\n\n很想跟他說以後不要再許這麼笨的願望了。\n\n可是這樣的溫尚翊真的好可愛，他的生命裡好像真的只有吉他和樂隊。\n\n所以我也偷偷許了一個願望。\n\n明年還要一起繼續唱歌。"],"C21":["9/26","2026年9月26日 23:43","杭州收工。回飯店才發現手機螢幕還亮著，是十一年前那天的照片。\n\n他那頂帽子到現在都還在家裡，據說已經不讓我洗了。\n\n我傳給他一個笑臉。他也傳回來一個。沒什麼話，再過十一年也還可以這樣就好了。好想回台北，馬上就到他的身邊。"],"C13":["關於那兩個版本","2026年9月26日 02:12","今天把影片看了兩次。\n\n電影播完很久之後我還坐在那裡，手指停在滑鼠上。大抵是怕一動，那個背影就會不見了。\n\n後來去樓下買了杯咖啡。忘記問溫尚翊要喝什麼，索性買了兩杯美式。打開門的時候他正在找插座，把杯子接過去說，啊你買冰的喔。\n\n「不然咧？」\n\n他喝了一口，還是笑了。\n\n沒有跟他說我剛剛看了什麼，下一次和他一起看吧。"],"C07":["5525／備註","2026年9月25日 02:11","那一年我媽媽答應來幫忙拍攝演唱會的串場vcr。後來出了點事，2024–2025 跨年的時候才播出來。\n\n今天把詠詠朝那個背影喊阿嬤的段落又看了一遍。明明知道那是我的媽媽，是自己請她演的，卻還是在聽到那聲阿嬤的時候鼻子發酸。\n\n好想看看如果阿翊的媽媽還在，聽到詠詠這樣叫她的時候會不會笑得很開心哦。\n\n我不知道我做的這些事情對阿翊來說算不算有意義。又怕他知道我有多想彌補那麼久以前的遺憾，阿翊一定會生氣地說我到底在想什麼。\n\n看完影片的時候想去找他，手指已經打了幾個字。\n\n「你後不後悔……」\n\n刪掉。\n\n「阿翊，我好想你哦。」"],"C19":["兩個不同的檔案","2026年7月29日 00:39","阿翊給我傳來了他那部分的錄音，周董的新歌很好聽，我立刻把耳機戴上。\n\n分開錄音的好處是不需要等他。壞處是我想講垃圾話的時候，只有自己一個人。\n\n都已經這麼多年了，我還是覺得他的吉他好好聽。"],"C20":["台北的雨","2026年7月13日 23:52","原本是10號的那場，結果改來改去，今天才真的結束。聽到冠佑說不捨，才發現自己根本也沒有準備好。\n\n下次我們再見面會是什麼時候呢。大概是很普通的一天吧。去工作室寫歌，也可能只是約吃飯。\n\n如果是那樣就好了，明明我們已經沒有那麼多理由見面了。"],"C15":["還有多久","2026年7月12日 23:48","好累喔。坐在後台休息室突然發現自己連鞋帶也沒有力氣解開。溫尚翊蹲下來替我拉了一下，解開了一邊。我抬起另一隻腳，他叫我自己來。\n\n靠北喔。\n\n他笑得要死。手還是伸過來了。\n\n今天好像有很多話想說。等一下，等回到車上再說好了。\n\n後來在車上睡著了。"],"C18":["跆拳道姊姊","2026年7月5日 23:57","今天那個女孩說想保護弟弟，我一時不知道怎麼接話，身旁那個人也不太會講話了。\n\n回程路上一直想到詠詠。阿翊說她不用保護任何人，她開心就好。\n\n好像突然懂了一件事。那樣簡單的願望，其實不是每個大人都會記得。"],"C17":["7/3 · 鬼才回訊","2026年7月4日 00:13","怪獸回後台第一件事就是問我三天才回訊息是怎樣。跟他說三秒好了，他還笑。\n\n這個人也很煩。有時候根本不用傳訊息，回頭就看見他在後面。"],"C06":["2015.09.26","2026年6月12日 03:02","如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。\n\n那頂帽子裡面還有他的溫度。我故意把帽沿拉到眼睛前面，想看看這個人到底要走幾步才發現我不見了。\n\n三步。就三步他就回頭了。\n\n還很得意地說「啊你不是很會走。」\n\n靠北，我沒有眼睛要怎麼走啦！\n\n他笑起來的樣子好好看。可惜拍照的是他，我沒有拍到他的影片。本來想讓他和我一起復刻那個姿勢的。\n\n過了這麼久，我還是會把手伸出去，等他走過來握住我。"],"C10":["4/21 · 寫完","2026年4月21日 09:46","今天很認真地寫了一段字。\n\n這一路不是只有我。有人在鼓前坐了宛如定海神針，有人拿著貝斯彈著那些很難聽見的節奏，有人好不容易回到我們身邊，也有團長大人和家裡的人，讓我們可以走完這麼長的路。很想讓每一個人都知道，我有把這些放在心裡。\n\n可是發出去之後阿翊突然傳了一句「可是你也是五月天啊」。\n\n本來在床上坐得好好的，突然又有點想哭。蔡昇晏還在另一個聊天框裡面叫我去買蔥抓餅。\n\n覺得能認識這些人真的好幸福哦。\n\n溫尚翊的訊息一直停在上面，忍不住又點開一次。\n\n那就答應他吧。\n先好好吃飯。\n下一站也一起認真地唱。"],"C05":["4/20 · 草稿","2026年4月20日 23:45","下午四點多看到阿翊的那篇文章。\n\n第一個反應是好高興。那麼小小的一個人來到這個世界，好想看阿翊以後教他打球，再把自己最喜歡的吉他借給他。\n\n打了好多字。\n\n「阿翊恭喜！！！」\n覺得好像太吵，刪掉。\n\n「你之前說不想講，原來今天可以了。」\n這一句光是看著就覺得自己好笨。刪掉。\n\n「真的好替你們開心哦。」\n這句是真的。可是打完又想到 3/28 那天他很認真地跟我說，那不是只有他一個人的消息。\n\n我好怕我說了什麼不夠好的話，又要讓他在這麼開心的一天特地來安慰我。\n\n直到螢幕暗掉，我都不知道該給他傳什麼訊息。拿起來又看到他po的那篇文，真的很幸福吧團長大人。\n\n\n蔡昇晏說不要每次想到自己以前做錯什麼，就連現在可以做好的事情都不敢去做。\n\n好。\n\n阿翊，恭喜你呀。\n我是真的好高興。\n\n（22:42 傳送。）"],"C04":["寄不出去的信","2026年4月1日 01:02","阿翊：\n\n早餐培根不好吃，下次不點了。\n\n有時候我真的好想問你，如果那一年沒有答應我，你會過著什麼樣的生活。你一定還是很喜歡彈吉他。也許還是會在某個我不知道的地方，抱著琴把自己忙到忘記時間，等肚子餓了才想起要吃東西。\n\n可是那樣的你，在過去的很多個晚上，是不是可以早一點回家呢。\n\n我知道你一定又要跟我說你沒有後悔，也知道你最討厭我反覆問你這些事情。可我真的不知道要怎麼把那麼多來不及的事放下。\n\n我真的好愛你哦，溫尚翊。\n\n好愛你，也好怕有一天你想到自己走過的這麼多年，會覺得好辛苦好後悔。\n\n如果你今天很累，不用急著回我這封信。\n\n……\n\n算了。阿翊很討厭我這種寫這種文字。"],"C11":["3/28 · 想跟他說的話","2026年3月29日 01:12","好久沒看到溫尚翊那麼嚴肅的樣子了。\n\n下午本來興沖沖地跟他講我好想在演唱會上跟大家分享這個開心的消息。他說這件事先不要講，還沒有跟家人決定好。我明明答應了，後來在台上還是忍不住想說一點跟他有關的話。\n\n沒有真的說出口的事情，也是可能被粉絲猜出來的。\n\n下台以後他說他以為我們下午講好了。我才發現自己是真的讓阿翊不舒服了。想說我只是好高興，可是連自己也知道這不能當成理由。\n\n他說他現在真的有點生氣。\n\n我說對不起了。他說明天再講。\n\n有點想去敲他的門，想把頭埋在他胸口撒撒嬌，讓他像以前一樣揉揉我的頭髮。可是這次好像不應該這樣。我想讓他知道，我是真的有聽到他的意思。\n\n所以把已經打好的「抱抱我好不好」刪掉了。\n\n等他們自己準備好了，再一起開心就好。\n\n明天是五月天的生日，還有最後一場演唱會。\n\n阿翊，晚安。"],"C03":["1月1日","2026年1月1日 06:12","台中。\n\n新的一年第一餐是溫尚翊剝的橘子，吃了一瓣。叫他把白絲剝掉，他叫我自己去買橘子機。\n\n跨年的時候好冷，好像燈亮到最後一秒，也沒有辦法把人曬暖。阿翊趁沒人注意摸了一下我的手背。我知道他在找我的手。\n\n沒有牽好。\n\n不是不想牽。\n\n有時候我會覺得自己好貪心，想把舞臺留住，想把時間留住，又想他明明已經好累了還能陪在我旁邊。"],"C02":["未寄出","2025年12月23日 04:08","昨天很怕他看到我的手。\n\n其實沒有想過他會出現在那個地方。一抬頭看到溫尚翊，剛才辛辛苦苦維持住的笑容好像一下子就沒有了。\n\n回酒店以後他去拿東西，我想自己把外套脫掉。袖口卡住了，好半天也弄不下來，只好站在那裡等他回來。\n\n好丟臉哦。\n\n他幫我把袖子往外拉的時候也沒有罵我，動作好慢，讓我突然想起二十幾歲那時候出去工作，溫尚翊也會幫我整理歪掉的領口。那時候大家都很年輕，什麼都不用害怕。\n\n等他忙完，我拉住他的衣擺。\n\n其實想說好想你。\n\n可是大概一開口就要哭了。\n\n所以我就這樣拉著他，不想放手。"],"CD01":["九秒","2025年12月22日 23:51","2026年12月24日","電話裡面阿翊問我怎麼了。我說沒事。\n\n明明想跟他說的不是沒事。那個時候我最想要他在旁邊，偏偏又很怕他會因為我放下手上的事情。\n\n九秒。通話時間只有九秒。\n\n聽見他的聲音就已經有一點想哭了，趕緊掛掉，怕他聽出來。\n\n後來我問過他好多次後不後悔和我組團。他每一次都認認真真地回答，倒是我一直沒有問他，今天晚上想吃什麼。\n\n如果再借我九秒，不用解釋，不用說對不起。只想和他一起好好吃一頓飯。"],"CD02":["沒有送出的祝福","2026年4月20日 18:37","2026年12月24日","阿翊，恭喜你。\n\n這短短幾個字，刪了又打，打了又刪。今天其實好想直接去找你。可是我還想再多等一下，等自己可以很平靜地說恭喜，而不是把心裡其他的事情也一股腦塞給你。\n\n想看小朋友的照片。想看詠詠當姐姐的樣子。想知道你今天有沒有吃飽。\n\n恭喜你。真的。"],"CD03":["3/28 草稿","2026年3月28日 23:58","2026年12月23日","對不起。不是因為你不高興我才覺得自己講錯話。而是那本來就該由你和家人決定。\n\n打完這些又不知道怎麼傳出去。\n\n明明已經認識二十幾年了，好像還是需要重新學怎麼好好說話。"]};
-for(const [key,r] of Object.entries(authorNotesV14)){
- const i=key[0]==='W'?0:1,n=Number(key.slice(-2))-1;
- if(key[1]==='D'){
-  deletedNotes[i][n]=r.slice();
-  notes[i][deletedNoteBase[i]+n]=[r[0],r[1],r[3],...notes[i][deletedNoteBase[i]+n].slice(3)];
- }else notes[i][n]=[...r,...notes[i][n].slice(3)];
-}
 const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],returnPhone:[0,0],version:5});
 const key='nine-seconds-a-year-v5';
 let state=fresh();
 try{const v=JSON.parse(localStorage.getItem(key));if(v?.version===5&&[0,1].includes(v.id)&&Array.isArray(v.hearts)&&Array.isArray(v.extra))state=v}catch(e){}
 chapterState();
-let id=state.id,screen='lock',light=false,tipTimer=0,routeAfterPhoto='photos',busy=false,historyOpen=-1,returnScroll={},year=2026,month=12,day=24,showInfo=false,zoomed=false,recIndex=2,recBack='player',recT=0,playing=false,timer=null,jumpDate='';
+let id=state.id,screen='lock',light=false,tipTimer=0,routeAfterPhoto='photos',historyOpen=-1,returnScroll={},year=2026,month=12,day=24,showInfo=false,zoomed=false,recIndex=2,recBack='player',recT=0,playing=false,timer=null;
 
 const save=()=>{state.id=id;try{localStorage.setItem(key,JSON.stringify(state))}catch(e){}};
 function toast(t){let el=$('#toast');clearTimeout(tipTimer);el.textContent=t;el.className='show';tipTimer=setTimeout(()=>el.className='',2000)}
@@ -2113,7 +834,7 @@ function tickClock(){
  if(cd)cd.textContent=weekDay(now);if(cn)cn.textContent=now.getDate();
 }
 function status(){
- const white=['lock','pin','home','scene'].includes(screen)||/^photo\d/.test(screen);
+ const white=['lock','home','scene'].includes(screen)||/^photo\d/.test(screen);
  $('#bar').className=white?'white':'';
  $('#bottom').className=white?'white':'';
  $('#bar').innerHTML=(screen==='lock'?'<span class="service">中華電信</span>':'<span class="statusTime">'+currentTime()+'</span>')+'<div class="island"></div>'+signal;
@@ -2122,22 +843,24 @@ function status(){
 function lock(){
  let unread=!state.read[id],contact=nick[id],message=chapterState().directUnread[id]||(id?'好，我快到了。':'那你快一點');
  let notify=unread?btn('chat0',`<span class="notifAvatar">${pic(avatars[1-id])}${logo('line')}</span><span class="notifcopy"><span class="spread"><b>${contact}</b><small>現在</small></span>${message}</span>`,'notify'):'';
+ if(lifeState().unread[id])notify+=btn('chat3',`<span class="notifAvatar">${pic(avatars[id?6:5])}${logo('line')}</span><span class="notifcopy"><span class="spread"><b>${id?'艾姐':'阿邦'}</b><small>現在</small></span>${safe(queuedText[id])}</span>`,'notify npcNotice '+(unread?'':'only'));
  return `<div class="full sky lock ${light?'lit':''}" data-act="home"><div class="locktop">${ic('key')}<div class="date">${localDate()}</div><div class="clock">${currentTime()}</div></div>${notify}<div class="lockbase">${btn('light',ic('flash'),'circle '+(light?'on':''),'手電筒')}${btn('home','<span>'+owners[id]+'的 iPhone</span>','hintbtn','解鎖手機')}${btn('photos',ic('camera'),'circle','照片')}</div></div>`
 }
 
 function home(){
- const app=(type,label,unread=false)=>btn(type,logo(type)+label+(unread?'<span class="badge">1</span>':''),'app');
+ const app=(type,label,unread=false)=>btn(type,(lifeTitles[type]?lifeGlyph(type):logo(type))+label+(unread?'<span class="badge">1</span>':''),'app');
  return `<div class="full sky home">
  <div class="twin">${btn('photo'+(id?12:13),pic(id?12:13,'','照片'),'picturew','照片小工具') }
  ${btn('cal','<span class="wday">'+weekDay(new Date())+'</span><b>'+new Date().getDate()+'</b><span class="wEvent">行事曆</span><small>查看近期行程</small>','plan')}</div>
  <div class="row">${app('calls','電話')}${app('cal','行事曆')}${app('safari','Safari')}${app('find','尋找')}</div>
- <div class="row extraApps">${app('files','檔案')}</div>
+ <div class="row extraApps">${app('mail','郵件')}${app('orders','購物')}${app('places','收藏地點')}${app('weather','天氣')}</div>
+ <div class="row">${app('files','檔案')}</div>
  <div class="grow"></div>
  ${btn('switch',ic('swap')+owners[1-id]+'的 iPhone','shortcut')}
- <div class="dock row">${app('line','LINE',!state.read[id])}${app('photos','照片')}${app('notes','備忘錄')}${app('player','語音備忘錄')}</div></div>`
+ <div class="dock row">${app('line','LINE',!state.read[id]||lifeState().unread[id])}${app('photos','照片')}${app('notes','備忘錄')}${app('player','語音備忘錄')}</div></div>`
 }
 function find(){
- return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','歸還尾聲','已歸還兩部手機','',ic('check')):''))))
+ return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('progressView','閱讀進度','','',ic('info'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','歸還尾聲','已歸還兩部手機','',ic('check')):''))))
 }
 function about(){
  return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；最近刪除與密碼是虛構遊戲機關，並非本人資訊；2024–2025 跨年已公開阿嬤 VCR，2026 年僅重看舊影像。日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).filter(([k])=>!deletedPhotoIds.flat().includes(+k)).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。相簿未標明實際日期的影像使用架空故事中的收藏日期（並非實際拍攝日期），已知的原有日期保留。<br>LINE 頭像：阿沚、怪獸、阿邦由創作者提供；<a href="https://www.facebook.com/ashin555" target="_blank" rel="noopener noreferrer">阿信</a>、<a href="https://www.facebook.com/MaydayMing728" target="_blank" rel="noopener noreferrer">冠佑</a>、<a href="https://www.facebook.com/maydayfenderstone" target="_blank" rel="noopener noreferrer">石頭</a>、<a href="https://www.facebook.com/imayday555" target="_blank" rel="noopener noreferrer">五月天</a>、<a href="https://www.facebook.com/vanness" target="_blank" rel="noopener noreferrer">VanNess</a> 使用公開 Facebook 頭像；<a href="https://www.sina.cn/media/2661627953" target="_blank" rel="noopener noreferrer">瑪莎</a> 使用公開微博頭像。其他未確認的工作聯絡人使用文字圖示。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
@@ -2146,49 +869,6 @@ function linkPic(k,name,href){return `<a class="cell" target="_blank" rel="noope
 function reset(){return page(top('','find','返回')+scroll(`<h1>重新開始？</h1><p class="copy">清除這一次的閱讀記錄、故事內新增訊息及喜好項目。</p><br>${btn('wipe','重新開始','primary') }${btn('find','取消','secondary')}`))}
 
 const safe=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-
-// 雙向的固定反應均為虛構角色台詞。以玩家文字選擇，並非真實的訊息或真人模型。
-function pairReply(person,msg){
- const m=msg.trim().toLowerCase().replace(/[\s，。！？、,.!?~～…♡❤❤️]/g,'');
- const chen=person===0, simp=/爱|亲|吗|你们|觉|饭|想你了|早上好|晚安|对不起|谢谢|饿|说|没|见|后悔/.test(msg);
- const love=simp?'我也爱你':'我也愛你';
- const kiss=simp?'亲亲':'親親';
- const thanks=simp?'谢谢':'謝謝';
- let r;
- if(/不[愛爱]你|不[愛爱]我|分手/.test(m))r=chen?['蛤？','你不要亂講啦 阿翊']:['怎麼了？','過來慢慢講'];
- else if(/早上好/.test(m))r=['早上好',chen?'阿翊睡飽了嗎？':'醒了喔，先去吃早餐'];
- else if(/早安|^早$|^早哦$|morning/.test(m))r=['早安',chen?'阿翊～':'起床了喔'];
- else if(/午安|中午好|中午安/.test(m))r=['午安',chen?'肚子餓了沒':'吃飯了沒有？'];
- else if(/晚上好|晚好/.test(m))r=['晚上好',chen?'今天還好嗎？':'晚上想吃什麼'];
- else if(/晚安|睡[覺觉]|去睡|要睡|goodnight/.test(m))r=['晚安',chen?'阿翊，明天見哦':'睡吧，明天見'];
- else if(/我[愛爱]你|[愛爱]你|loveu|loveyou|[愛爱]死你|最[愛爱]你/.test(m))r=[love,chen?'阿翊！要抱抱':'過來，抱一下'];
- else if(/[愛爱]我|喜[歡欢]我/.test(m))r=[chen?(simp?'当然爱你':'當然愛你'):(simp?'爱啊，怎么会不爱':'愛啊，怎麼會不愛'),chen?'怎麼又問這個啦':'笨蛋'];
- else if(/想你|好想|missyou/.test(m))r=[simp?'我也想你':'我也想你',chen?'你什麼時候回來':'等一下就回來'];
- else if(/抱抱|抱我|抱一下|抱你|想抱|hug/.test(m))r=chen?['抱抱！','這次不可以太快放手']:['過來抱啊','在這裡'];
- else if(/親親|亲亲|親我|亲我|親一下|亲一下|kiss/.test(m))r=chen?[kiss+'！','再一下']:[kiss,'夠了嗎，主唱大人'];
- else if(/生日快[樂乐]|happybirthday/.test(m))r=[thanks,chen?'阿翊的蛋糕呢？':'今天也要開開心心'];
- else if(/後悔|后悔|組團|组团|樂團|乐团|虧欠|亏欠/.test(m))r=chen?['阿翊……我知道你是真的在回答我','只是好想抱抱你']:['沒有啊','問一萬次也是一樣的答案'];
- else if(/阿[嬤嬷]|[詠咏][詠咏]|媽媽|妈妈|電影|电影|5525|vcr|背影/.test(m))r=chen?['那一聲阿嬤，我想留下來','謝謝阿翊願意跟我一起看']:['謝謝你記得','不用想說這些是你欠我的'];
- else if(/香港|跨年|上海|醫院|医院|受[傷伤]|受傷|痛|疼/.test(m))r=chen?['阿翊……現在有好很多了','你可以來抱我嗎']:['哪裡不舒服？','不要自己忍著，跟我說'];
- else if(/對不起|对不起|抱歉/.test(m))r=chen?['不要跟我說對不起了啦','我又沒有生氣']:['笨蛋','不用對不起，慢慢講'];
- else if(/難過|难过|哭|累|不開心|不开心|委屈/.test(m))r=chen?['好想抱著你哦','阿翊不要自己撐著啦']:['累了就休息','我陪你，其他的等一下再說'];
- else if(/[餓饿]|肚子|吃|[飯饭]|食[慾欲]|粥|[麵面]|早餐|晚餐/.test(m))r=chen?['我想吃你煮的麵！','可以加一顆蛋嗎']:['想吃什麼','麵加蛋，還是老樣子？'];
- else if(/咖啡|美式|拿鐵|拿铁/.test(m))r=chen?['想喝一點點啦','不會空腹喝的！']:['吃東西再喝喔','不要又只喝咖啡'];
- else if(/帽|柏林|2015|926|09\/26/.test(m))r=chen?['帽子還在我這裡欸','我又沒有說要還你']:['那頂我的啦','好啦，給你'];
- else if(/吉他|彈琴|弹琴|願望|愿望|1128/.test(m))r=chen?['明年還要彈給我聽哦','我會認真聽'] :['大家都平平安安','吉他也要越彈越好'];
- else if(/九秒|錄音|录音|客廳|客厅/.test(m))r=chen?['最後那九秒不可以刪掉喔','我很喜歡']:['好啦，留給你','沒有要剪掉'];
- else if(/在哪|[哪哪]裏|哪里|到家|回家|回來|回来/.test(m))r=chen?['在家哦','等阿翊回來']:['快到了','不要站在外面等，會冷'];
- else if(/在[嗎吗]|^在$|^欸$|^喂$|^哈[囉啰]+$|^hi$|^hello$/.test(m))r=[simp?'在呀':'在啊',chen?'怎麼啦阿翊':'怎樣'];
- else if(/謝謝|谢谢/.test(m))r=chen?['不客氣啦','要我幫忙還是想我？']:['謝什麼啦','自己人欸'];
- else if(/加油|辛苦|很棒|好棒/.test(m))r=chen?['阿翊也是！','好想你哦']:['嗯 謝啦','你也很棒'];
- else if(/阿翊|怪獸|怪兽|溫尚翊|温尚翊/.test(m))r=chen?['阿翊～','幹嘛自己叫自己啦']:['嗯？','怎麼了'];
- else if(/阿信|陳信宏|陈信宏|貓貓|猫猫/.test(m))r=chen?['有！','怎樣呀阿翊']:['你叫自己幹嘛啦','我在'];
- else if(/冷|下雪|下雨|小樽/.test(m))r=chen?['好冷哦','等一下把手放你口袋裡']:['圍巾戴好','手冷就給我'];
- else if(/哈哈|笑死|白痴|笨蛋|笨笨/.test(m))r=chen?['哈哈哈哈哈','不可以笑我！']:['你又在笑什麼啦','等一下再來'];
- else r=chen?['嗯嗯，我有看到哦','等你回來再跟我講']:['嗯，我在聽','回來慢慢講'];
- return r;
-}
 
 /* V10 · 不同聯絡人的簡短日常招呼。既有劇情觸發不變。 */
 function greetingType(msg){
@@ -2222,7 +902,7 @@ function greetingReply(n,msg){
  if(!type)return null;
  // 原主線的早上好/晚安/用餐關鍵詞，群組及瑪莎的既有觸發優先保留。
  if((n<=2)&&['morning','night','food'].includes(type))return null;
- const speaker=n===0?1-id:n===2?3:n===3?(id?6:5):n===4?(id?7:6):n>=5?extraConvs[id][n-5]?.[3]:3;
+ const speaker=n===2?3:n===3?(id?6:5):n===4?(id?7:6):n>=5?extraConvs[id][n-5]?.[3]:3;
  const previous=state.extra[id][n]||[];
  const count=previous.filter(([a,v])=>a===id&&greetingType(v)===type).length;
  const choose=(p)=>{const pool=greetBank[p][type];return [p,safe(pool[count%pool.length]),currentTime()]};
@@ -2232,9 +912,9 @@ function greetingReply(n,msg){
 
 function sendText(n,raw){
  const msg=raw.trim().slice(0,160);if(!msg)return;if(n===0){sendPair(msg);if(returnStart.test(msg))toast('也可以在尋找中聯絡 '+returnStaff().contact+'。');return;}if(returnMessage(n,msg))return;
- const arr=state.extra[id][n]??=[];const other=n===0?1-id:n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
+ const arr=state.extra[id][n]??=[];const other=n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
  const stamp=currentTime();let answer=greetingReply(n,msg);
- if(answer){ /* 日常問候已匹配 */ }else if(n===0)answer=pairReply(id,msg).map(v=>[other,safe(v),stamp]);
+ if(answer){ /* 日常問候已匹配 */ }
  else if(n===1){
    let replies;
    if(/二寶|二宝|兒子|儿子|小朋友|恭喜|420|4\/20|報喜|报喜/.test(msg))replies=[[2,'平安健康最重要啦！'],[4,'恭喜！大家好好休息'],[3,'小朋友長大以前不要先把玩具買完啊']];
@@ -2258,9 +938,9 @@ function sendText(n,raw){
    else replies=['嗯 我有看到喔','你們自己好好講'];
    answer=replies.map(v=>[3,safe(v),stamp]);
  }else if(n>=5)answer=extraReply(n,msg);else if(n===3&&id){let v=/時間|时间|行程|流程|彩排|工作|通告/.test(msg)?'收到，我確認好時間再跟你說。':/吃|飯|饭|休息/.test(msg)?'好，你先休息一下。':'好，收到。';answer=[[6,v,stamp]];}else answer=[[other,'好，收到。',stamp]];
- const rows=[[id,safe(msg),stamp],...answer];arr.push(...rows);
- if(n===0)(state.extra[other][0]??=[]).push(...rows);
- if(n===1)(state.extra[1-id][1]??=[]).push(...rows);
+ const rows=[[id,safe(msg),stamp],...answer];addChatDate(arr);arr.push(...rows);
+
+ if(n===1){const group=state.extra[1-id][1]??=[];addChatDate(group);group.push(...rows);}
  delete returnScroll['chat'+n];paint();
 }
 
@@ -2272,20 +952,21 @@ function conversations(){
 
 function line(){
  let list=conversations().map(([t,image,chat],n)=>{
- const row=chat.at(-1),unread=!state.read[id]&&n===0;
+ const row=chat.at(-1),unread=(!state.read[id]&&n===0)||(n===3&&lifeState().unread[id]);
  const time=row[2],txt=row[1].startsWith('#')?'[照片]':row[1];
  return btn('chat'+n,pic(avatarFor(t,image),'avatar')+`<div class="grow"><div class="spread"><b>${t}</b><small>${time}</small></div><div class="spread"><p class="ellipsis">${txt}</p>${unread?'<span class="badge">1</span>':''}</div></div>`,'cell')
  });
  return page(top('','home','主畫面')+scroll(`<h1>聊天</h1><div class="group">${([0,2,1,3,4,...extraConvs[id].map((_,i)=>i+5)]).map(i=>list[i]).join('')}</div><div class="center"><small>LINE · ${owners[id]}</small></div>`),'chatlist')
 }
 function chat(n){
- const [t,photo,records]=conversations()[n];
+ const [t,,records]=conversations()[n];
  if(n===0){state.read[id]=true;chapterState().directUnread[id]=null;}
+ if(n===3)lifeState().unread[id]=false;
  let messages=records.map(([a,v,time],k)=>{
  if(a===''||v==='已收回訊息')return '<span class="when" data-date="'+k+'">'+(v==='已收回訊息'?(a===id?'您':names[a])+'已收回訊息':v)+'</span>';
  let me=a===id||a===finderSpeaker,idx=v.slice(1);
  let b=/^#\d+$/.test(v)&&img(idx)&&k<records.length-(state.extra[id][n]||[]).length?btn('photo'+idx,pic(idx,'','查看照片'),'bubble image'):v==='@'&&k<records.length-(state.extra[id][n]||[]).length?btn('rec2',ic('play')+'<div>客廳 03.m4a<small>00:09 · 轉錄</small></div>','bubble attach'):'<div class="bubble">'+(!me&&n===1?'<span class="who">'+names[a]+'</span>':'')+v+'</div>';
- return `<div class="bubbleRow ${me?'me':''}">${me?'':pic(avatars[a],'avatar')}${b}<small>${me&&!n&&!(k===records.length-1&&!state.read[1-id])?'已讀<br>':''}${time}</small></div>`
+ return `<div class="bubbleRow ${me?'me':''}" data-msgi="${k}">${me?'':pic(avatars[a],'avatar')}${b}<small>${me&&!n&&!(k===records.length-1&&!state.read[1-id])?'已讀<br>':''}${time}</small></div>`
  }).join('');
  let pen=`<svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="m2 2 21 10-21 10 2-8 12-2-12-2z" fill="currentColor"/></svg>`;
  let foot='<form class="composer" data-chat="'+n+'"><input aria-label="輸入訊息" placeholder="輸入訊息" maxlength="160" autocomplete="off"><button type="submit" class="sender" aria-label="傳送訊息">'+pen+'</button></form>';
@@ -2444,8 +1125,6 @@ function scene(){
  return page(top('補記','rec2','錄音',ic('home'),'home')+scroll('<article class="fin"><small>2026.12.24　23:59　／　'+owners[id]+'</small><div style="height:1.5em"></div>'+endings[id].split('\n\n').map(v=>'<p>'+safe(v)+'</p>').join('')+'<div class="end">借我九秒　·　完</div></article>',''),'finale').replace('class="full appview finale"','class="full appview finale" style="--bg:url('+img(id?4:5)+')"')
 }
 
-
-
 function files(){
  const cards=datedRows(phoneFiles[id],r=>r[1]).map(({r:[name,date,type,kind],n})=>btn('file'+n,'<span class="fileglyph">'+(kind==='air'?'✈':kind==='receipt'?'▤':kind==='photo'?'▧':kind==='draft'?'✉':'▥')+'</span><div class="grow"><b>'+safe(name)+'</b><small>'+safe(date)+' · '+safe(type)+'</small></div>'+ic('next'),'cell'));
  return page(top('','home','主畫面')+scroll('<h1>檔案</h1>'+sub('我的 iPhone · 最新優先')+group(cards.join(''))+'<div class="center"><small>'+cards.length+' 個項目</small></div>'),'filesview');
@@ -2457,8 +1136,8 @@ function file(n){
 }
 
 function paint(){
- const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files,returnInfo,returnDesk,returnAfter,returnEnding,vaultPin,vaultList,chatArchiveSearch,legacyPair}[screen];
- let html=v?v():/^vaultNote\d+$/.test(screen)?vaultNote(+screen.slice(9)):/^vaultPhoto\d+$/.test(screen)?vaultPhoto(+screen.slice(10)):/^public\d+$/.test(screen)?publicEvent(+screen.slice(6)):screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
+ const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files,returnInfo,returnDesk,returnAfter,returnEnding,vaultPin,vaultList,chatArchiveSearch,legacyPair,progressView}[screen];
+ let html=v?v():lifeTitles[screen]?lifeView(screen):/^(orders|mail|places|weather)\d+$/.test(screen)?lifeView(screen.replace(/\d+$/,''),+screen.match(/\d+$/)[0]):/^vaultNote\d+$/.test(screen)?vaultNote(+screen.slice(9)):/^vaultPhoto\d+$/.test(screen)?vaultPhoto(+screen.slice(10)):/^public\d+$/.test(screen)?publicEvent(+screen.slice(6)):screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
  phone.style.setProperty('--wall',id?'var(--rabbit)':'var(--cat)');phone.classList.toggle('lamp',light);root.innerHTML=html;status();save();
  const sc=$('.scroll');
  if(screen.startsWith('chat')&&sc)sc.scrollTop=returnScroll[screen]??sc.scrollHeight;
@@ -2476,12 +1155,14 @@ function go(to){
  if(/^photo\d/.test(to)&&!/^photo\d/.test(prev))routeAfterPhoto=['lock','home'].includes(prev)?'photos':prev;
  if(to==='safari'&&prev!=='safari')historyOpen=-1;
  if(to!=='lock')light=false;
- clearTimeout(tipTimer);$('#toast').className='';showInfo=false;zoomed=false;screen=to;paint();
+ clearTimeout(tipTimer);$('#toast').className='';showInfo=false;zoomed=false;screen=to;if(to==='lock'||to==='home')deliverLife(id);paint();
 }
 function change(person){stopRecording();id=person;routeAfterPhoto='photos';returnScroll={};setToday();recBack='player';go('lock')}
 function act(a){
  if(!a)return;
  if(a==='base')return go('home');
+ if(a==='backup16')return backup16();
+ if(a==='import16')return $('#progressFile').click();
  if(a==='returnCalendar'){year=2026;month=12;day=25;return go('cal')}
  if(a==='returnGive')return givePhone();
  if(a==='returnStaffGive')return giveViaStaff();
@@ -2493,7 +1174,7 @@ function act(a){
  if(a==='vaultBack'){vaultDigits=vaultDigits.slice(0,-1);vaultError='';paint();return}
  if(/^restoreNote\d+$/.test(a))return restoreVault('notes',+a.slice(11));
  if(/^restorePhoto\d+$/.test(a))return restoreVault('photos',+a.slice(12));
- if(/^archiveJump\d+$/.test(a)){const m=a.slice(11);go('chat0');root.querySelector('[data-date="'+m+'"]')?.scrollIntoView({block:'start'});return}
+ if(/^archiveJump\d+$/.test(a)){const m=a.slice(11);go('chat0');const el=root.querySelector('[data-msgi="'+m+'"]');if(el){el.scrollIntoView({block:'center'});el.classList.add('searchFocus')}return}
  if(a==='light'){light=!light;paint();return}
  if(a==='switch')return change(1-id);
  if(a==='wipe'){state=fresh();return change(0)}
@@ -2543,11 +1224,117 @@ document.addEventListener('keydown',e=>{
  if(welcomeOpen)return;
  if(screen==='vaultPin'&&/^[0-9]$/.test(e.key)){e.preventDefault();vaultInput(e.key);return;}if(screen==='vaultPin'&&e.key==='Backspace'){e.preventDefault();act('vaultBack');return;}
 
-
  if(screen==='lock'&&e.key==='Enter'&&!e.target.closest('button'))return act('base');
  if(!zoomed&&/^photo\d/.test(screen)&&['ArrowLeft','ArrowRight'].includes(e.key))return photoStep(e.key==='ArrowRight'?1:-1);
  if(e.key==='Escape'){if(zoomed)return act('zoom');act($('.top button')?.dataset.act||'base')}
 });
+/* V16 · archived everyday details; no external service requests. */
+const lifeData=[
+ {orders:[
+  {date:'2026/12/24 22:46',title:'巷口麵店',meta:'已完成 · NT$190',items:[['乾麵 × 2','NT$100'],['荷包蛋 × 2','NT$40'],['紫菜湯 × 2','NT$50']],note:'兩份麵分開裝。不要蔥的那份麻煩貼貼紙，謝謝。',status:'已取餐'},
+  {date:'2026/11/27 17:42',title:'蛋糕預訂',meta:'已完成 · NT$680',items:[['小蛋糕（4 吋）','NT$680']],note:'蠟燭兩支就好，不用數字。不要在蛋糕上寫名字。',status:'已取貨'},
+  {date:'2025/12/22 21:34',title:'便利商店',meta:'已完成 · NT$65',items:[['熱豆漿 × 1','NT$30'],['飯糰 × 1','NT$35']],note:'',status:'已完成'}],
+ mail:[
+  {date:'2026/12/24 15:32',title:'Re: 年底器材清單',from:'阿邦',meta:'收件匣',body:'哥，箱子都確認完了。\n\n少一個導線袋，明天我去問吉他組。你放在休息室的那件外套先幫你收起來了。'},
+  {date:'2026/12/19 18:10',title:'彩排資料（更新）',from:'吉他組',meta:'收件匣',body:'最新版已經放在共享資料夾。明天先確認琴和音箱，其他按照原本流程。'},
+  {date:'2025/12/22 22:09',title:'明天',from:'未寄出 · 草稿',meta:'草稿',body:'本來想說明天去找他。\n\n算了，還是明天再問。'}],
+ places:[
+  {date:'2026/12/24',title:'巷口麵店',meta:'台北 · 收藏',body:'打烊前還可以外帶。老闆娘知道不要蔥是哪一份。'},
+  {date:'2026/11/27',title:'取蛋糕',meta:'台北 · 收藏',body:'從工作室走過去比較快。'},
+  {date:'2015/09/26',title:'East Side Gallery',meta:'柏林 · 旅行收藏',body:'下次去走慢一點。',photo:2}],
+ weather:[
+  {date:'2026/12/24 22:18',title:'台北',meta:'收藏快照',weather:'16°',condition:'陰 · 有風',body:'帶外套。'},
+  {date:'2015/09/26',title:'柏林',meta:'旅行快照',weather:'14°',condition:'晴時多雲',body:'下午還會在外面走很久。'}]},
+ {orders:[
+  {date:'2026/12/23 16:28',title:'咖啡店',meta:'已完成 · NT$250',items:[['冰美式 × 1','NT$110'],['熱拿鐵 × 1','NT$140']],note:'紙杯上分別寫 A 和 M。',status:'已取餐'},
+  {date:'2026/12/24 23:48',title:'便利商店',meta:'已完成 · NT$85',items:[['溫豆漿 × 1','NT$30'],['布丁 × 1','NT$55']],note:'',status:'已完成'},
+  {date:'2025/12/22 22:18',title:'外送訂單',meta:'已取消',items:[['熱湯 × 2','—']],note:'',status:'已取消'}],
+ mail:[
+  {date:'2026/12/24 13:08',title:'明天的流程',from:'艾姐',meta:'收件匣',body:'資料都整理好了，接下來的時間不用再改。晚上先回去休息，明天到再確認。'},
+  {date:'2026/12/21 12:40',title:'Re: 這個顏色？',from:'設計組',meta:'收件匣',body:'拿到實體了。紅色跟粉色放在一起試過，沒有想像中那麼難配。晚一點拿給你看。'},
+  {date:'2026/12/20 22:51',title:'Re: Tomorrow',from:'VanNess',meta:'收件匣',body:'Hey man, got the file. 明天再聊！Go get some rest :)'},
+  {date:'2026/12/24 23:42',title:'忘記了',from:'未寄出 · 草稿',meta:'草稿',body:'今天麵裡沒有蔥。\n\n他把蛋夾給我的時候，我才想起來以前吃宵夜，他也總是把蛋留給我。\n\n明天記得請他喝咖啡。'},
+  {date:'2025/12/22 23:46',title:'（無主旨）',from:'未寄出 · 草稿',meta:'草稿',body:'沒有什麼事情。\n\n只是想問你到家了沒。\n\n訊息打好了又刪掉。今天先這樣吧。'}],
+ places:[
+  {date:'2026/12/23',title:'咖啡店',meta:'台北 · 收藏',body:'兩個人的咖啡都記得了。'},
+  {date:'2026/12/24',title:'巷口麵店',meta:'台北 · 收藏',body:'他不在的時候，自己好像也沒有特別想來。'},
+  {date:'2015/09/26',title:'East Side Gallery',meta:'柏林 · 旅行收藏',body:'照片不要刪。',photo:2}],
+ weather:[
+  {date:'2026/12/24 22:13',title:'台北',meta:'收藏快照',weather:'16°',condition:'陰 · 有風',body:'有人晚一點會來，等他到了再出門。'},
+  {date:'2015/09/26',title:'柏林',meta:'旅行快照',weather:'14°',condition:'晴時多雲',body:'有太陽就還好。'}]}
+];
+const lifeTitles={orders:'購物',mail:'郵件',places:'收藏地點',weather:'天氣'};
+const lifeSymbols={orders:'購',mail:'✉',places:'⌖',weather:'☼'};
+const lifeGlyph=t=>'<span class="logo lifeLogo '+t+'" aria-hidden="true">'+lifeSymbols[t]+'</span>';
+const lifeState=()=>state.life16??={seen:[],queued:[false,false],sent:[false,false],unread:[false,false]};
+const lifeKey=(i,t,n)=>i+':'+t+':'+n;
+function visitLife(t,n){
+ const l=lifeState(),k=lifeKey(id,t,n);if(!l.seen.includes(k))l.seen.push(k);
+ const saw=(i,t,n)=>l.seen.includes(lifeKey(i,t,n));
+ if(!l.sent[0]&&saw(0,'orders',0)&&saw(1,'mail',3))l.queued[0]=true;
+ if(!l.sent[1]&&saw(0,'places',2)&&saw(1,'weather',1))l.queued[1]=true;
+}
+const queuedText=['哥，上次麵店老闆娘問怎麼最近都買兩份。我跟她說下次你自己去跟她講啦。','柏林那張照片也在舊的資料夾裡，我先幫你留了一份，別擔心。'];
+function deliverLife(i){
+ const l=lifeState();if(!l.queued[i]||l.sent[i]||returnProgress()[i]===3)return;
+ const arr=state.extra[i][3]??=[];addChatDate(arr);
+ arr.push([i?6:5,safe(queuedText[i]),currentTime()]);
+ l.queued[i]=false;l.sent[i]=true;l.unread[i]=true;
+}
+function addChatDate(arr){
+ const d=new Date(),today=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日';
+ let last='';for(let i=arr.length-1;i>=0;i--){if(arr[i][0]===''){last=arr[i][1];break;}}
+ if(last!==today)arr.push(['',today,'']);
+}
+function lifeView(t,n=null){
+ const list=lifeData[id][t],title=lifeTitles[t];
+ if(n===null||!list[n]){
+  let rows=list.map((r,i)=>({r,i})),body='';
+  const line=({r,i})=>btn(t+i,'<div class="grow"><div class="spread"><b>'+safe(r.title)+'</b>'+(!lifeState().seen.includes(lifeKey(id,t,i))&&t==='mail'&&r.meta!=='草稿'?'<span class="lifeDot"></span>':'')+'</div><small>'+safe(t==='mail'?r.from:r.meta)+' · '+safe(r.date)+'</small>'+(t==='mail'?'<p class="lifePreview">'+safe(r.body.split('\n')[0])+'</p>':'')+'</div>'+(t==='weather'?'<strong class="lifeTemp">'+r.weather+'</strong>':ic('next')),'lifeRow cell');
+  if(t==='mail'){body=sub('收件匣')+group(rows.filter(x=>x.r.meta==='收件匣').map(line).join(''))+sub('草稿')+group(rows.filter(x=>x.r.meta==='草稿').map(line).join(''));}
+  else body=group(rows.map(line).join(''));
+  return page(top('','home','主畫面')+scroll('<h1>'+title+'</h1>'+body+(t==='weather'?'<p class="copy">離線收藏 · 故事中的天氣快照，非即時預報。</p>':'')+(t==='places'?'<p class="copy">已儲存的位置，不使用裝置定位。</p>':'')),'lifeView '+t);
+ }
+ visitLife(t,n);const r=list[n];
+ let body=t==='orders'?'<div class="lifeStatus">'+safe(r.status)+'</div>'+r.items.map(([name,cost])=>'<div class="lifeItem"><span>'+safe(name)+'</span><b>'+safe(cost)+'</b></div>').join('')+(r.note?'<div class="lifeNote"><small>訂單備註</small><p>'+safe(r.note)+'</p></div>':''):
+ t==='weather'?'<div class="weatherCard"><div class="weatherSun">☼</div><strong>'+r.weather+'</strong><p>'+safe(r.condition)+'</p></div><div class="lifeNote"><small>收藏備註</small><p>'+safe(r.body)+'</p></div><p class="copy">故事內保存的天氣快照，非歷史天氣查證或即時預報。</p>':
+ '<div class="lifeBody">'+safe(r.body)+'</div>'+(r.photo!==undefined?btn('photo'+r.photo,pic(r.photo,'lifeThumb','收藏照片')+'<span>相簿收藏</span>'+ic('next'),'lifeAttach'):'');
+ return page(top(title,t,'返回')+scroll('<article class="lifePaper"><small>'+safe(t==='mail'?r.from:r.meta)+'</small><h1>'+safe(r.title)+'</h1><div class="lifeDate">'+safe(r.date)+'</div>'+body+'</article>'),'lifeView '+t);
+}
+function progressView(){
+ return page(top('閱讀進度','find','返回')+scroll('<h1>閱讀進度</h1><p class="copy">兩部手機的閱讀記錄、聊天、喜好項目和歸還進度會保存在這個瀏覽器。換裝置前可以匯出一份備份。</p>'+btn('backup16','匯出進度','primary')+btn('import16','匯入進度','secondary')+'<input hidden id="progressFile" type="file" accept=".json,application/json"><p class="copy">匯入會以備份取代現在的進度，並停留在備份中的手機。備份只在裝置上處理。</p>'));
+}
+function backup16(){
+ save();const url=URL.createObjectURL(new Blob([JSON.stringify({format:'nine-seconds-progress',version:1,data:state})],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='借我九秒-閱讀進度.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
+}
+function readBackup16(obj){
+ const fail=()=>{throw new Error('format')},d=obj?.data;
+ if(obj?.format!=='nine-seconds-progress'||obj.version!==1||d?.version!==5||![0,1].includes(d.id))fail();
+ const pair=(a,fn)=>{if(!Array.isArray(a)||a.length!==2)fail();return a.map((x,i)=>fn(x,i));};
+ const bool=x=>{if(typeof x!=='boolean')fail();return x};
+ const list=(a,fn,max=1000)=>{if(!Array.isArray(a)||a.length>max)fail();return a.map(fn)};
+ const text=(v,max=1600)=>{if(typeof v!=='string'||v.length>max||/[<>]/.test(v))fail();return v};
+ const validNum=(v,a)=>{if(!Number.isInteger(v)||!a.includes(v))fail();return v};
+ const rows16=a=>list(a,r=>{
+  if(!Array.isArray(r)||r.length!==3||!(r[0]===''||Number.isInteger(r[0])&&r[0]>=0&&r[0]<names.length))fail();
+  return [r[0],text(r[1]),text(r[2],80)];
+ },20000);
+ const enums=(x,a)=>{if(!a.includes(x))fail();return x};
+ const c=d.chapter11;if(!c||typeof c!=='object')fail();
+ const l=d.life16??{seen:[],queued:[false,false],sent:[false,false],unread:[false,false]};
+ const keys=lifeData.flatMap((a,i)=>Object.keys(a).flatMap(t=>a[t].map((_,n)=>lifeKey(i,t,n))));
+ return {id:d.id,version:5,read:pair(d.read,bool),hearts:pair(d.hearts,a=>list(a,v=>validNum(v,photos.map((_,n)=>n)))),
+ extra:pair(d.extra,(a,i)=>{if(!a||typeof a!=='object'||Array.isArray(a))fail();const out={};for(const [k,v] of Object.entries(a)){if(!/^(0|[1-9][0-9]*)$/.test(k)||Number(k)>=5+extraConvs[i].length)fail();out[k]=rows16(v)}return out;}),
+ returnPhone:pair(d.returnPhone,v=>validNum(v,[0,1,2,3])),
+ chapter11:{unlocked:pair(c.unlocked,bool),restoredNotes:pair(c.restoredNotes,(a,i)=>list(a,v=>validNum(v,deletedNotes[i].map((_,n)=>deletedNoteBase[i]+n)))),restoredPhotos:pair(c.restoredPhotos,(a,i)=>list(a,v=>validNum(v,deletedPhotoIds[i]))),keyRead:pair(c.keyRead,bool),recordHeard:bool(c.recordHeard),handoff:pair(c.handoff,x=>enums(x,[null,'person','staff'])),directUnread:pair(c.directUnread,x=>x===null?null:text(x)),legacyPair:rows16(c.legacyPair)},
+ life16:{seen:list(l.seen,v=>enums(v,keys)),queued:pair(l.queued,bool),sent:pair(l.sent,bool),unread:pair(l.unread,bool)}};
+}
+phone.addEventListener('change',async e=>{
+ if(e.target.id!=='progressFile'||!e.target.files?.[0])return;
+ try{const f=e.target.files[0];if(f.size>8e6)throw new Error('size');const next=readBackup16(JSON.parse(await f.text()));if(!confirm('匯入這份備份並取代目前的閱讀進度？'))return;state=next;change(next.id);toast('進度已還原');}catch{toast('無法匯入：請選擇有效的閱讀進度備份');}finally{e.target.value='';}
+});
+
 setToday();paint();showWelcome();setInterval(tickClock,1000);
 })();
 </script>
