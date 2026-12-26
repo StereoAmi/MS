@@ -1501,8 +1501,8 @@ for(const [n,s,u] of [[21,'怪獸公開微博','https://www.sina.cn/news/detail/
 
 /* V9 · 歸還手機支線。本段及接待地點、辨識暗號均為虛構，不聯絡真實人物。 */
 const returnClues=[
- {contact:'阿邦',speaker:5,token:'白色紙鶴',match:/白(?:色)?紙鶴|白(?:色)?纸鹤|紙鶴|纸鹤/,description:'接待桌上放了白色紙鶴，旁邊是寫給吉他組的牛皮紙袋。'},
- {contact:'艾姐',speaker:6,token:'藍色信封',match:/[藍蓝](?:色)?信封/,description:'接待桌的另一側有一封藍色信封，用於交接主唱的物品。'}
+ {contact:'阿邦',speaker:5,token:'粉色 Gloomy 熊',match:/gloomy|格魯米熊|格鲁米熊|粉(?:紅|红)?(?:色)?(?:小)?熊|粉(?:紅|红)?色暴力熊|暴力熊/i,description:'接待桌上坐著一隻粉色 Gloomy 熊，旁邊是吉他組的牛皮紙袋。'},
+ {contact:'艾姐',speaker:6,token:'白色純真兔',match:/[純纯]真兔|白(?:色)?(?:小)?兔(?:子)?|小白兔/,description:'接待桌的另一側坐著一隻白色純真兔，耳朵長長的，用於交接主唱的物品。'}
 ];
 const returnStart=/找(?:到|著|着)(?:了)?.{0,8}(?:手機|手机)|[撿捡拾](?:到|獲|获|了)?.{0,10}(?:手機|手机)|(?:[歸归還还]|交還|交还|送[還还回]).{0,6}(?:手機|手机)|(?:手機|手机).{0,8}(?:[撿捡拾]到|[還还]給|[還还]给|失主|[遺遗]失)|不是本人|lost phone/i;
 const returnStaff=()=>returnClues[id];
@@ -1536,6 +1536,12 @@ function returnMessage(n,msg){
   return true;
  }
  const isClue=c.match.test(msg);
+ const casual=greetingType(msg);
+ if(n===3&&p[id]>0&&p[id]<3&&casual&&!isStart&&!isClue){
+  const stamp=currentTime(),arr=state.extra[id][n]??=[];
+  const words={hello:'你好，謝謝你幫忙喔！',here:'在的，你慢慢找就好。',thanks:'是我們要謝謝你啦！',bye:'好喔，路上小心！',morning:'早安，謝謝你幫忙。',night:'晚安喔，先休息吧。',food:'有吃了，謝謝你！'};
+  arr.push([finderSpeaker,safe(msg),stamp],[c.speaker,safe(words[casual]),stamp]);delete returnScroll['chat'+n];paint();return true;
+ }
  const isMissionReply=p[id]>0&&/接待[桌台]|暗號|暗号|線索|线索|找不到|不知道|在哪|物品交接|找到了|找到了嗎|找到了吗|[還还]手機|[還还]手机|[歸归還还]|失主/.test(msg);
  if(!isStart&&!isClue&&!isMissionReply)return false;
  // 另一位工作人員可發現任務，但統一至各部手機的主要聯絡人。
@@ -1569,8 +1575,8 @@ function returnDesk(){
  if(p[id]<2)return returnInfo();
  if(p[id]===3)return returnAfter();
  const prose=id
- ?'走廊裡的人不算多。艾姐坐在接待桌後面，看到我手上的手機，朝旁邊招了招手。\n\n陳信宏推開門走出來，身上的外套還沒拉好。他低頭看了看我手裡的東西，露出一個有些不好意思的笑。\n\n「真的找到了喔？謝謝你欸。」'
- :'接待桌旁有一個紙袋，袋口夾著白色紙鶴。阿邦伸手指了指身後。\n\n溫尚翊正拿著兩杯咖啡從走廊的另一頭走過來。看見我手裡的手機，他停了一下，把其中一杯放在桌上。\n\n「喔！原來在你這裡，謝謝謝謝。」';
+ ?'走廊裡的人不算多。桌上的白色純真兔被一疊資料壓住了一隻耳朵。艾姐坐在接待桌後面，看到我手上的手機，朝旁邊招了招手。\n\n陳信宏推開門走出來，身上的外套還沒拉好。他低頭看了看我手裡的東西，露出一個有些不好意思的笑。\n\n「真的找到了喔？謝謝你欸。」'
+ :'接待桌旁有個牛皮紙袋，一隻粉色 Gloomy 熊歪著頭坐在袋子旁邊。阿邦伸手指了指身後。\n\n溫尚翊正拿著兩杯咖啡從走廊的另一頭走過來。看見我手裡的手機，他停了一下，把其中一杯放在桌上。\n\n「喔！原來在你這裡，謝謝謝謝。」';
  return page(top('接待桌','chat3','LINE')+scroll('<article class="returnStory"><div class="returnEyebrow">北廊 · 架空場景</div><h1>終於找到你了。</h1><p>'+safe(prose)+'</p></article>'+
  btn('returnGive','把手機交給'+owners[id],'primary')+btn('home','晚點再還','secondary')));
 }
@@ -1716,11 +1722,51 @@ function pairReply(person,msg){
  return r;
 }
 
+/* V10 · 不同聯絡人的簡短日常招呼。既有劇情觸發不變。 */
+function greetingType(msg){
+ const x=msg.trim().toLowerCase().replace(/[\s!！?？。,.，、～~…]+/g,'');
+ if(/^(你好(?:呀|啊|喔|哦|啦|嗎|吗)?|您好|妳好|嗨(?:呀|啊|喔)?|哈[囉啰喽]|哈嘍|hi+|he+y+|hello|hihi|yo|哈啰)$/.test(x))return 'hello';
+ if(/^(在[嗎吗]?(?:啦|呀|啊)?|有人嗎|有人吗|你在嗎|你在吗|忙[嗎吗]|有空[嗎吗]|areyouthere)$/.test(x))return 'here';
+ if(/^(謝謝(?:你|啦|喔|哦|啊)?|谢谢(?:你|啦|哦|啊)?|感謝|感谢|thanks|thankyou|thx)$/.test(x))return 'thanks';
+ if(/^(掰掰|拜拜|88|再[見见]|bye(?:bye)?|seeyou)$/.test(x))return 'bye';
+ if(/^(早安|早上好|早啊|早呀|morning|goodmorning)$/.test(x))return 'morning';
+ if(/^(晚安|晚安呀|晚安啦|goodnight|gn)$/.test(x))return 'night';
+ if(/^(吃[飯饭]了[嗎吗]|吃了[嗎吗]|吃飽了[嗎吗]|吃饱了[吗嗎]|吃[飯饭]沒|吃[飯饭]没)$/.test(x))return 'food';
+ return null;
+}
+const greetBank={
+ 0:{hello:['哈囉～怎麼啦','嗨，你找我喔？'],here:['在啊 怎麼了','在啦，講啊'],thanks:['謝啥啦','不用客氣啦'],bye:['掰掰，回去小心','晚點見啦'],morning:['早安喔','早啊 吃早餐了沒'],night:['晚安啦，早點睡','去睡啦 晚安'],food:['還沒欸，要一起吃嗎','剛吃完啦 你咧']},
+ 1:{hello:['哈囉阿翊～','嗨！今天怎麼突然這麼客氣'],here:['在喔，怎麼啦阿翊','在啊 我剛剛在看東西'],thanks:['不用謝呀～','哈哈哈 不客氣'],bye:['掰掰 晚點找你','好啦 晚點見'],morning:['早安～','你起這麼早喔'],night:['晚安呀','好夢喔'],food:['你吃了嗎？','還沒，等一下吃～']},
+ 2:{hello:['嗨～今天好嗎？','哈囉哈囉'],here:['在喔 有什麼事嗎？','有啊 你說'],thanks:['不客氣啦！','小事小事'],bye:['掰掰喔！','大家晚點見'],morning:['早安喔！','早安～'],night:['晚安，大家好好休息！','晚安喔'],food:['吃過了！你們吃了嗎？','等一下吃，你要什麼？']},
+ 3:{hello:['蛤？你好喔，今天這麼客氣？','嗨 你又要幹嘛啦'],here:['在啊 怎樣','有話快說啦XD'],thanks:['不用啦','你不要突然這麼正式好不好'],bye:['好啦 掰','慢走不送XD'],morning:['早啊 你有睡嗎','這麼早喔'],night:['晚安啦 拜託真的去睡','晚安，不要再滑手機'],food:['吃了啊 怎樣要請客喔？','欸 有宵夜就不要忘記我']},
+ 4:{hello:['哈囉～','嗨！好久沒這樣跟大家打招呼了'],here:['在，有看到喔','在的，怎麼了？'],thanks:['不用客氣','辛苦啦'],bye:['回頭見！','掰掰'],morning:['早安','大家早'],night:['晚安，休息一下','晚安喔'],food:['吃過了，記得吃飯','等一下去吃']},
+ 5:{hello:['嗨怪獸哥！怎麼了？','哈囉怪獸哥～'],here:['在的怪獸哥，有什麼事？','有，您說！'],thanks:['不會，怪獸哥辛苦了！','應該的啦～'],bye:['好，晚點見！','路上注意安全喔'],morning:['怪獸哥早安～','早安，先幫您確認一下行程'],night:['晚安怪獸哥，早點休息喔','收到，晚安！'],food:['我吃過了，哥你要幫忙帶一份嗎？','還沒，等一下去吃']},
+ 6:{hello:['哈囉～怎麼了？','你好呀，有事跟我說喔'],here:['在的，怎麼啦？','有看到訊息，你說'],thanks:['不客氣，辛苦了喔','不會啦，早點休息'],bye:['好喔，晚點聯絡','掰掰，注意安全'],morning:['早安～記得吃早餐','早安喔'],night:['晚安，好好睡覺喔','好，晚安'],food:['我吃了，你也要記得吃飯喔','還沒，待會一起確認']},
+ 7:{hello:['您好～需要什麼嗎？','哈囉，有事跟我說'],here:['在喔','有的，您說'],thanks:['不客氣～','不會啦'],bye:['好喔 掰掰','下次見'],morning:['早安！','早喔'],night:['晚安～','好喔'],food:['吃過了，您呢？','等一下就吃']},
+ 8:{hello:['哈囉，怎麼啦？','嗨～今天還好嗎'],here:['在啊，剛看到','在喔，怎麼了？'],thanks:['不客氣啦','小事～'],bye:['好，路上小心','晚點見喔'],morning:['早安～','早呀，吃點東西再出門'],night:['晚安，好好休息','晚安～'],food:['吃過了，你呢？','還沒，你想吃什麼？']},
+ 9:{hello:['Hey bro! What’s up?','Hi! Good to hear from you.'],here:['Yep, I’m here!','What’s up bro?'],thanks:['Anytime bro 🙌','No problem!'],bye:['Talk soon!','See you man!'],morning:['Good morning bro!','早安～ have a good day.'],night:['Good night! Get some rest.','晚安 bro!'],food:['Not yet haha. Did you eat?','Yeah, just had lunch. 你呢？']},
+ 10:{hello:['信哥好～需要確認哪一版嗎？','哈囉！我在～'],here:['在的，信哥您說','有，現在可以確認'],thanks:['不會啦，信哥辛苦了！','謝謝信哥'],bye:['好，晚點再聯絡','掰掰！'],morning:['信哥早安～','早安！'],night:['晚安，信哥也辛苦了','好，明天再確認'],food:['吃過了！信哥你呢？','等一下吃，謝謝！']},
+ 11:{hello:['怪獸哥好！有什麼要確認的嗎？','嗨哥，怎麼了？'],here:['在，哥你說！','在琴旁邊，有事叫我'],thanks:['不客氣！','應該的，哥辛苦了'],bye:['收到，晚點見','好，哥掰掰'],morning:['怪獸哥早～','早安！'],night:['晚安哥，明天見','收到，晚安！'],food:['吃過了，哥也快去吃吧','還沒，待會去']},
+ 12:{hello:['信哥嗨嗨～','你好呀！有什麼想改的嗎？'],here:['在啊！信哥怎麼啦','有看到～你說'],thanks:['不用謝啦哈哈','好耶，辛苦了'],bye:['掰掰～','明天見！'],morning:['信哥早安！','早啊～'],night:['晚安～明天再改哈哈','晚安喔'],food:['吃了哈哈，信哥也記得吃','等一下吃！']}
+};
+function greetingReply(n,msg){
+ const type=greetingType(msg);
+ if(!type)return null;
+ // 原主線的早上好/晚安/用餐關鍵詞，群組及瑪莎的既有觸發優先保留。
+ if((n<=2)&&['morning','night','food'].includes(type))return null;
+ const speaker=n===0?1-id:n===2?3:n===3?(id?6:5):n===4?(id?7:6):n>=5?extraConvs[id][n-5]?.[3]:3;
+ const previous=state.extra[id][n]||[];
+ const count=previous.filter(([a,v])=>a===id&&greetingType(v)===type).length;
+ const choose=(p)=>{const pool=greetBank[p][type];return [p,safe(pool[count%pool.length]),currentTime()]};
+ if(n===1){const order=count%2?[4,3]:[3,2];return order.map(choose)}
+ return greetBank[speaker]?[choose(speaker)]:null;
+}
+
 function sendText(n,raw){
  const msg=raw.trim().slice(0,160);if(!msg)return;if(returnMessage(n,msg))return;
  const arr=state.extra[id][n]??=[];const other=n===0?1-id:n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
- const stamp=currentTime();let answer;
- if(n===0)answer=pairReply(id,msg).map(v=>[other,safe(v),stamp]);
+ const stamp=currentTime();let answer=greetingReply(n,msg);
+ if(answer){ /* 日常問候已匹配 */ }else if(n===0)answer=pairReply(id,msg).map(v=>[other,safe(v),stamp]);
  else if(n===1){
    let replies;
    if(/二寶|二宝|兒子|儿子|小朋友|恭喜|420|4\/20|報喜|报喜/.test(msg))replies=[[2,'平安健康最重要啦！'],[4,'恭喜！大家好好休息'],[3,'小朋友長大以前不要先把玩具買完啊']];
