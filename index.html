@@ -74,6 +74,24 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 @media(max-height:650px){.home{gap:1.7cqh}.extraApps{margin-top:0}}
  .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
  .vaultLock{text-align:center;padding:26px 20px}.vaultLock>svg{width:35px;height:35px;color:#747478;margin:14px auto}.vaultLock h1{font-size:26px}.vaultLock p{font-size:15px;line-height:1.6;color:#666}.vaultDots{display:flex;justify-content:center;gap:17px;margin:24px 0 4px}.vaultDots i{border:1.5px solid #999;border-radius:50%;height:15px;width:15px}.vaultDots i.filled{background:#303030;border-color:#303030}.vaultLock .vaultError{font-size:13px;color:#bc3434;height:23px;min-height:23px;margin:4px}.vaultKeys{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:265px;margin:12px auto 20px}.vaultKey{border-radius:50%;background:#e9e9ec;color:#222;font-size:27px;aspect-ratio:1;border:0;display:grid;place-items:center}.vaultKey:active{background:#bbb}.vaultLock .copy{font-size:11px;color:#888}.archiveSearch{display:flex;gap:6px;margin:15px;background:#ececf0;border-radius:12px;padding:8px;align-items:center}.archiveSearch input{border:0;background:transparent;font:inherit;flex:1;min-width:0;color:#222;padding:6px}.archiveSearch button,.archiveSearchBtn{color:#1688ec;font-size:12px;font-weight:600;padding:6px 10px;white-space:nowrap}.archivebar{display:flex;align-items:center;gap:5px}.archivebar select{flex:1;min-width:0}.deletedGrid{margin-top:14px}
+</style><style>
+.albumIntro{color:#76767b;font-size:.78rem;padding:1px 15px 4px}
+.albumDate{display:flex;align-items:baseline;gap:8px;justify-content:space-between;padding:14px 15px 8px;color:#222;background:#fff}
+.albumDate b{font-size:.98rem;font-weight:650}.albumDate small{font-size:.69rem;color:#8f8f94;white-space:nowrap}
+.gallery .photos{padding-bottom:2px}
+</style><style>
+#welcomeDialog{position:fixed;inset:0;margin:auto;width:min(360px,calc(100vw - 42px));max-height:calc(100dvh - 40px);overflow:auto;background:#fbfaf8;color:#25282f;border:1px solid #fff9;border-radius:25px;padding:28px 24px 22px;box-shadow:0 20px 75px #101d3b4d;z-index:9999;text-align:left;}
+#welcomeDialog[open]{animation:welcomeIn .32s ease-out both}
+#welcomeDialog::backdrop{background:#13213880;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#welcomeDialog .welcomeEyebrow{font-size:11px;letter-spacing:3px;color:#8d8a85;margin:0 0 10px;text-align:center}
+#welcomeDialog h1{font-size:27px;letter-spacing:2px;line-height:1.4;margin:0 0 21px;text-align:center;font-weight:650}
+#welcomeDialog .welcomeCopy{font-size:15px;line-height:1.95;letter-spacing:.15px;margin:0 0 14px;color:#41444b}
+#welcomeDialog .welcomeFinal{font-size:15px;line-height:1.85;margin:0 0 24px;font-weight:600;color:#25282f}
+#welcomeStart{display:block;width:100%;min-height:48px;border:0;border-radius:14px;background:#2c405d;color:white;font-size:15px;font-weight:650;letter-spacing:.6px}
+#welcomeStart:focus-visible{outline:3px solid #91bbf5;outline-offset:3px}
+#welcomeDialog .welcomeFiction{color:#92908c;font-size:10px;text-align:center;margin:12px 0 0;letter-spacing:.5px}
+@keyframes welcomeIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#welcomeDialog[open]{animation:none}}
 </style></head>
 <body>
 <noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
@@ -88,6 +106,14 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 </div>
 </main>
 
+<dialog id="welcomeDialog" aria-modal="true" aria-labelledby="welcomeTitle" aria-describedby="welcomeText welcomeTask">
+ <p class="welcomeEyebrow">序章</p>
+ <h1 id="welcomeTitle">借我九秒</h1>
+ <p id="welcomeText" class="welcomeCopy">你撿到了溫尚翊和陳信宏的手機。那些沒來得及說出口的話、捨不得刪掉的照片，以及只有彼此才懂得的日常，都藏在這兩部小小的手機里。</p>
+ <p id="welcomeTask" class="welcomeFinal">而你要做的，是想辦法把手機還給他們。</p>
+ <button id="welcomeStart" type="button">開始探索</button>
+ <p class="welcomeFiction">架空同人故事 · 非真實私人手機</p>
+</dialog>
 <script>
 (()=>{
 'use strict';
@@ -1350,7 +1376,19 @@ const filmChat=[
 const designChat=[
 ['','2026年6月26日'],[12,'信哥，這次五球怪的圖改好了！','15:08'],[1,'紅色那個可以再圓一點嗎','15:15'],[12,'再圓？它已經很圓了哈哈哈','15:16'],[1,'就再一點點','15:17'],
 ['','2026年7月2日'],[12,'最後的展場小圖已經整理好','10:36'],[1,'好喔 把五個一起排的那版留著','10:44'],[12,'OK','10:46'],
-['','2026年12月11日'],[12,'電影樂園開展了，照片傳給你看','12:24'],[1,'紅球的嘴巴好欠揍喔哈哈哈哈','12:30'],[12,'你自己確認過的欸','12:31'],[1,'很可愛啦','12:32']
+['','2026年12月11日'],[12,'電影樂園開展了，照片傳給你看','12:24'],[1,'紅球的嘴巴好欠揍喔哈哈哈哈','12:30'],[12,'你自己確認過的欸','12:31'],[1,'很可愛啦','12:32'],
+['','2026年12月24日'],
+[1,'對了 想問一個小修改','14:36'],
+[1,'可以幫我畫一版五怪嗎 粉色的阿信抱著紅色的怪獸','14:36'],
+[12,'兩個抱在一起？可是信哥，他們的手好短欸哈哈哈','14:38'],
+[1,'那就讓他們靠近一點呀 可以把兩顆球擠在一起','14:39'],
+[12,'紅色的也伸手回抱嗎？','14:40'],
+[1,'嗯啊','14:41'],
+[1,'嘴巴不要改成笑臉 紅色那個原本的表情就好','14:41'],
+[12,'好～另外三隻照原本的位置？','14:43'],
+[1,'對 五個都要在喔','14:44'],
+[12,'收到！等一下先傳你抱抱那版','14:45'],
+[1,'好耶 謝謝你！！','14:45']
 ];
 names.push('阿沚','VanNess','電影製作','吉他組','設計組');
 avatars.push('av_azhi','av_van','av_film','av_guitar','av_design');
@@ -2043,6 +2081,15 @@ function replayReturn(){
  state.returnPhone=[0,0];chapterState().handoff=[null,null];save();change(0);
 }
 
+// 創作者親自修訂的備忘錄全文，保留全部原始編號、附件及解謎索引。
+const authorNotesV14={"W01":["待辦","2026年12月24日 21:22","☐ 洗衣精（無香）\n☐ 雞蛋\n☐ 去工作室拿外套\n☐ 記得買他上次說好吃的那種麵\n☐ 陳信宏\n\n最後一個到底誰加的？\n\n要買陳信宏去哪裡買，線上有免運嗎。"],"W20":["備份","2026年12月23日 22:46","要整理手機了。重複的照片好多。\n\n相簿和備忘錄還是設置一個密碼吧。不過林北年紀大了，能記住的東西變少了。\n\n但是柏林那天的日期，我不會忘記。\n\n整理到最後，明明一張照片看過無數次了，還是有些捨不得每張都放大看了一次。"],"W13":["桌上的畫","2026年12月23日 21:03","詠詠畫了四個人。很大的一張紙，爸爸的頭髮佔掉快四分之一張。詠說，爸爸的頭髮越來越長了。\n\n……好吧。\n\n翻箱倒櫃找了一個夠大的資料夾，把詠畫的畫全都收藏了起來。她和阿信一樣很喜歡很喜歡畫畫呢，噢對了她的阿信爸爸給她買了一大盒水彩顏料。"],"W12":["上海 · 手冷","2026年12月21日 02:14","今天暖氣是不是壞了，後台哪怕三個暖氣機還是好冷。衣服在台北還沒送到，今天上台的時候前五首歌還不錯，後面逐漸感覺不到自己在彈什麼了。\n\n剛進房間的時候陳信宏抓著我的手摸了一下，又把他的兩隻手疊上來。\n\n「你幹嘛？」\n\n「測一下還有沒有知覺啊。」\n\n靠北。那你不要笑得這麼開心好嗎，明明你的話筒也是一個大冰棍。\n\n明天多拿幾個暖暖包給大家。尤其是那個只顧著問別人冷不冷的白痴。"],"W09":["客廳 03","2026年12月20日 03:12","錄音最後九秒不要剪。\n\n那人打了個呵欠，把腳伸到我的腿中間。我以為他要睡了，結果問我等一下吃什麼。\n\n要吃早餐還是晚餐都分不清楚，也不知道這個傢伙到底需不需要睡眠。\n\n好久沒有看到他這麼放鬆的樣子。\n\n音檔存起來吧。不要被別人聽到了，不然他一定又要說自己的聲音好難聽。"],"W08":["11/28","2026年11月28日 23:58","第一個願望，大家都平平安安。\n第二個願望，明年吉他彈得越來越好。\n\n他問怎麼沒許第三個。還說不可以把願望浪費在吉他上，要許有點難度的。\n\n我覺得明年要再把吉他彈得更好就是很有難度的事，陳信宏你根本不懂。"],"W19":["今天留一口","2026年11月28日 23:49","詠幫我把蠟燭插得歪歪斜斜。\n\n今年過生日家裡變得熱鬧了起來。一家四口在家一起佈置聖誕樹，詠長大了不少，最近不喜歡別人給她拍照。不過詠詠在我心裡一直是最最最重要的小公主。\n\n冰箱裡有一塊草莓蛋糕，留給陳信宏。"],"W07":["剪輯批註","2026年9月26日 01:36","重看 2024–2025 跨年那段 VCR，電影版批註：\n阿信媽媽的背影，然後鏡頭推進。\n門打開，詠詠跑過去喊阿嬤。\n畫面停留九秒。\n\n那年知道是阿信的媽媽來演，本來以為自己應該可以很平靜地看完。結果聽到那聲阿嬤，眼睛就糊掉了。\n\n沒有想過有一天可以這樣聽到詠詠喊阿嬤，還以為這輩子沒有機會了。\n\n轉過頭，陳信宏也在哭，還一直捧著我拿給他的水不喝，睜著眼睛怕被別人發現。\n\n靠北，眼睛紅成這樣還跟我說是因為冷氣吹的眼睛敏感。\n\n我也沒好到哪裡去。把他的手握得很緊，到走出影廳的時候才發現自己忘了放開。\n\n很想跟你講謝謝。\n\n但你要記得，你不是欠我一聲阿嬤才做這些事的。"],"W15":["詠詠的畫","2026年8月21日 23:14","她今天畫了一隻恐龍。說爸爸在恐龍旁邊，我找了半天找不到，那個黑色小點原來是我。\n\n問她為什麼爸爸這麼小，她說因為恐龍太大了啊。\n\n很合理。哈哈哈。\n\n找一個放畫的資料夾。以前我媽會把我的東西收得很好，我小時候還嫌她佔地方。現在想一想，靠北，原來我也一樣。"],"W18":["休息第一天","2026年7月14日 14:03","睡到下午。醒來的時候摸到手機，本來要看今天的場館流程，沒有，原來真的可以休息了。\n\n群組裡有人說要繼續睡，有人問要不要吃飯。陳信宏傳訊息給我，說手還是習慣去拿耳機。\n\n晚點去找他吃東西吧。有人跟你一起工作了這麼久，突然不用每天很早起床，突然不知道幾點會看到他，還真有點不習慣。"],"W14":["七月十二日","2026年7月13日 01:52","收工的時候已經不太記得今天是第幾場。把耳機摘下來的瞬間，才聽到後台工作人員聊天的聲音。很普通的一天，卻讓人覺得今天真的結束了。\n\n陳信宏問我回家之後還會不會彈吉他。\n\n廢話。不然這麼多把琴是買來幹嘛的。\n\n他說，喔，那我寫了一段東西，你幫我聽一下。\n\n好啊。\n\n二十幾年了，這句話他還是會問。"],"W16":["詠詠的吉他","2026年7月6日 20:49","她坐在沙發上要我把琴給她。詠的手太小，按不到弦，學我把頭低下來看琴頸的樣子倒是學得很像。\n\n「爸爸，你聽。」\n\n叮。\n\n「很好聽欸。」\n\n又叮了一聲。她笑得很開心，我也笑了。她想不想彈琴都好，不用很厲害。是她自己喜歡的就好。"],"W06":["柏林","2026年6月12日 02:14","那頂帽子本來是我的。他在牆邊一直弄頭髮，髮尾被風吹進嘴巴裡面，索性把帽子給他好了，帽子被他拉到眼睛下面。\n\n我拍完怕被旁邊的粉絲發現，就往前走，他還站在原地。問他是不是要我背他，他居然真的把手搭到我肩上。\n\n兩個人笑到蹲在地上。那天路邊的咖啡很苦，回去以後他還說睡不著，隔著兩張輩子一直踢我。\n\n日期是後來他幫我補的。2015.09.26。\n\n他說這麼重要的事情怎麼可以忘記。\n\n白痴，我哪有忘記。"],"W17":["母親節","2026年5月11日 01:23","今天唱到那一首歌的時候，有一點想我媽。\n\n想起以前從附中回家的時候，還沒推開門就知道有人在裡面。媽媽會從廚房探出頭來問我有沒有餓，馬上就能開飯了。\n\n詠詠有時候不肯吃飯和蔬菜，她的阿信爸爸就會打電話來說，乖小孩都是吃很多蔬菜的，詠很聽阿信爸爸的話。\n\n我有時候會叫她多少吃一口，她會皺眉頭。媽以前是不是也是這樣看著挑食的我的。"],"W10":["20260421","2026年4月21日 10:36","他早上發了很長一篇文。謝謝這個人，謝謝那個人，謝謝大家一起走過這些年。看到最後有一點想哭。\n\n訊息傳過去的時候本來想說你不用這麼辛苦。\n\n後來才覺得我講這些對他也沒有用。陳信宏自己下定決心想做的事情，誰有辦法不讓他做啊。\n\n所以只是說：\n\n「可是你也是五月天啊。」\n\n他隔了一分鐘才回，說我今天很會講話。明明就是很普通的一句話欸。\n\n希望我們都可以記得，最小的成員在慢慢長大，我們也在慢慢變老。在一起的時間不需要每一秒都成為紀念日。一頓晚飯、一個沒唱好的高音，也是我們曾經存在於這個世界的證據。\n\n回頭再問問他，他那份蔥抓餅有沒有吃完。"],"W05":["4/20","2026年4月20日 23:48","下午發文以後手機就一直在震，大家都好開心。看了一下群組，石頭跟冠佑回得很快，瑪莎又在亂講話了。\n\n只是一直沒有看到陳信宏。\n\n等到晚上快要吃飯，還是沒有收到他的訊息。本來想直接打電話找他，後來想起來香港那一晚他低著頭跟我說對不起的樣子，就先把電話放回桌上了。\n\n我在意的是那件事情的決定權，不是不讓他參與我的快樂啊。\n\n到十點多終於收到他的恭喜。字打得很官方，沒有很多驚嘆號，連愛心都沒有，和他以前傳給我的那些訊息好不一樣。\n\n後來他說，原來一整個下午都在想要怎麼回我。\n\n我想跟他說，只要是你真的想講的祝福，我都很想聽到。\n\n結果說完兩句話就又問他有沒有吃東西了。\n\n靠北，陳信宏這個人真的很讓人操心。\n\n今天這麼值得高興的日子，希望身邊的人都可以一起笑，希望他知道。"],"W04":["香港","2026年3月31日 03:12","他又問我同一個問題。\n\n早上叫了酒店的早餐，蛋煎得有點硬，他用叉子戳了半天，轉過來問我要不要吃掉他盤子裡的培根。本來以為這個早上還不錯，沒想到下午排完練，他坐到我旁邊突然問我：「阿翊，你那時候真的沒有想過不要和我組團嗎？」\n\n我回答沒有。\n\n他說喔，然後笑了一下。\n\n明明該說的也已經說了，為什麼我看到他那麼乖地點頭，反而很想把他拉過來？\n\n我很愛我走過的這些年，有很多時候當然也很辛苦，也會想家，也有好多來不及的事沒有做到。\n\n我當然也會想，如果那天我能在一點見到媽媽，事情會不會不一樣。\n\n但是今天早上他把叉子伸進我盤子裡的時候，我是真的很開心啊。\n\n我不知道怎麼說才會讓他相信。\n\n晚點去買他喜歡的麵包，我們都要向前看，繼續一起走下去。"],"W11":["3/28 · 香港","2026年3月29日 00:06","今天有一點生氣。\n\n下午他很興奮地來問我，能不能把家裡即將迎來新成員的事情跟大家分享。我知道他只是覺得那是很值得高興的事情，也知道這些年他很喜歡看大家一起迎接新的開始。\n\n可是這是家裡的事，公開不公開不是我一個人說了算，更不是我們可以在後台臨時決定的事。\n\n我說先不要講。他乖乖點頭。後來在台上聽到他講起新的起點，雖然沒有講是什麼，心還是緊了一下。\n\n下台我跟他講了。他原本還笑笑地說沒有明講啊, 等我說這次是真的生氣了，眼睛就慢慢垂下去。\n\n我不是不喜歡他今天說的那些祝福。只是希望他也聽到我的那句先不要。\n\n回房間的時候想了一下，我是不是話講太重，但也不想為了怕他難過，就把自己在意的事情收回去。\n\n明天五月天生日。\n我希望我們都能好好唱完。\n\n再找個時間跟他講。"],"W03":["跨年","2026年1月1日 05:18","剛剛在車上他嫌我剝的橘子有白白的絲。說吃到嘴裡很不舒服。幫他弄乾淨他又說不餓。\n\n我自己把那顆橘子吃掉了。他大概沒看到，還閉著眼睛靠在我肩膀上。\n\n想問他今天很累嗎。才講完第一個字，他就說你回去好好睡喔。\n\n也不是生氣，只是我不想每次一和他講話，他就要問我要不要先回家。好疏離，這不是之前的我們。\n\n我的外套落他那邊。明天去拿。"],"W02":["上海 22–23","2025年12月23日 02:46","陳信宏睡著了，從醫院回酒店已經兩點了，看他卸妝後洗漱完回到床上，哪怕睏得不行了還要和我說今天遇到什麼好笑的事情。\n\n其實你很痛吧陳信宏，你這樣是不想讓我擔心嗎？可是這樣我反而會更加擔心你。\n\n睡著了才看到他原本還把受傷的那隻手藏在被子裡。是在怕我罵他嗎？\n\n靠北。\n\n我哪裡捨得。"],"WD01":["去年那通電話","2025年12月22日 23:48","2026年12月24日","陳信宏的電話是突然打過來的。\n\n那天我在看手機，一直在看對岸傳來的訊息，聽到聲音的時候還以為自己按錯了。他在電話裡說喂，接著說沒事啦。\n\n電話掛掉，螢幕上寫九秒。\n\n我盯著那兩個數字看了很久。沒有問出他在哪裡，沒有問出來還痛不痛，甚至沒有來得及跟他說我很害怕，很害怕他真的出事了。\n\n不要再讓我擔心了好嗎陳信宏。"],"WD02":["等一下再說","2026年3月28日 23:47","2026年12月24日","今天我是真的生氣。可是一回房間還是在想，不知道他有沒有吃東西。\n\n打了幾個字，又一個一個刪掉。明天再說吧。我不希望他不知道自己為什麼要道歉。"],"C14":["待處理的工作","2026年12月26日 09:12","□ 回艾姐訊息\n□ 影片字幕最後一版\n□ 確認跨年公開播出資訊\n□ 把相簿的照片傳給怪獸（他說不要每張都拍得那麼近）\n□ 去買咖啡豆\n\n最後那個人昨天說家裡的咖啡豆明明還有。\n\n可是那個豆子不好喝嘛。"],"C01":["採買","2026年12月24日 23:32","黑色搖粒絨外套\n洗衣精（不要香味）\n高麗菜\n雞蛋\n尺\n\n\n帽子洗小了……\n不可以丟掉。\n（去找一顆跟阿翊頭一樣大的高麗菜。）"],"C24":["手機整理","2026年12月24日 21:07","把最近刪除鎖起來了。這個密碼不要用生日了，不然要是有人撿到我的手機一下子就打開了。\n\n用那個日子吧，那通只有九秒的電話，我一直沒有忘。還好你還在我身旁，溫尚翊。"],"C23":["又看了一次之前的影片","2026年12月24日 18:04","2024–2025 跨年拍好的片段。\n\n那時候請媽媽幫忙，是因為想讓詠詠有一次叫阿嬤的機會。今天再想起來，才發現有好多事情不是努力就能讓它重新來過的。我總覺得虧欠阿翊，如果我不叫他一起組樂隊，獸媽會不會現在還好好的？\n\n我只是在努力做一些，還可以留下來的東西，讓大家不要遺憾。\n\n阿翊說他有很多和媽媽的合照，等回去跟他一起看。"],"C16":["撤回的那些話","2026年12月24日 00:26","3/28 記：想跟他說的話很多，講出來的卻不是自己想說的。\n\n4/20 補：有時候為一個人開心，不需要急著得到他的回應。也不用急著把每一件事情都解釋清楚。\n\n7/5 補：台上那個姊姊說要保護弟弟，阿翊突然安靜下來。那一瞬間我才想起，阿翊真的是一個心思很細膩的男人，他是想到了詠詠和弟弟了嗎？\n\n12/24 補：今天有話就好好講吧。不要再寫了。"],"C12":["暖暖包","2026年12月21日 03:02","本來想將手裡最後一個暖暖包塞進溫尚翊的外套口袋。誰知道伸進去才發現裡面有兩個。\n\n已經用過很久的，倒也還是暖的。\n\n他沒有發現我在摸他的口袋，還在一邊低頭找手機。甚至他還懷疑手機被我順手拿走。刻板印象，這次沒有。\n\n「欸，怪獸。」\n\n「蛤？」\n\n「明天還有一場欸。」\n\n「知道啦，回去睡覺啦。」\n\n明明還有一場，怎麼就已經有點捨不得了。"],"C09":["客廳 03","2026年12月20日 03:19","今天回家的時候想牽他的手就牽了。想跟他說我好餓哦，就真的說出來了。\n\n書房裡抱著吉他的溫尚翊轉頭看我，說都幾點了還餓。\n\n我說那你不煮麵給我吃嗎？\n\n他把吉他放下來。去廚房路上還捏了我的臉一下。\n\n真的是好奇怪哦。\n\n明明這麼多年都在看那一雙眼睛，還是會因為他偏偏轉頭看向我而覺得好幸福。\n\n我好愛你哦，阿翊。"],"C22":["生日當天","2026年12月6日 17:48","花籃上四個字，「一場夠嗎？」\n\n靠北，這個人真的沒有要放過我。\n\n坐在休息室的椅子上，手機看了一次又一次，忽然發現今天最想聽到的不是什麼很厲害的祝福。\n\n知道他有來，好像就沒有剛剛那麼緊張了。"],"C08":["11/28","2026年11月28日 11:52","壽星今天許願：\n第一，大家都平平安安。\n第二，明年吉他彈得越來越好。\n\n\n很想跟他說以後不要再許這麼笨的願望了。\n\n可是這樣的溫尚翊真的好可愛，他的生命裡好像真的只有吉他和樂隊。\n\n所以我也偷偷許了一個願望。\n\n明年還要一起繼續唱歌。"],"C21":["9/26","2026年9月26日 23:43","杭州收工。回飯店才發現手機螢幕還亮著，是十一年前那天的照片。\n\n他那頂帽子到現在都還在家裡，據說已經不讓我洗了。\n\n我傳給他一個笑臉。他也傳回來一個。沒什麼話，再過十一年也還可以這樣就好了。好想回台北，馬上就到他的身邊。"],"C13":["關於那兩個版本","2026年9月26日 02:12","今天把影片看了兩次。\n\n電影播完很久之後我還坐在那裡，手指停在滑鼠上。大抵是怕一動，那個背影就會不見了。\n\n後來去樓下買了杯咖啡。忘記問溫尚翊要喝什麼，索性買了兩杯美式。打開門的時候他正在找插座，把杯子接過去說，啊你買冰的喔。\n\n「不然咧？」\n\n他喝了一口，還是笑了。\n\n沒有跟他說我剛剛看了什麼，下一次和他一起看吧。"],"C07":["5525／備註","2026年9月25日 02:11","那一年我媽媽答應來幫忙拍攝演唱會的串場vcr。後來出了點事，2024–2025 跨年的時候才播出來。\n\n今天把詠詠朝那個背影喊阿嬤的段落又看了一遍。明明知道那是我的媽媽，是自己請她演的，卻還是在聽到那聲阿嬤的時候鼻子發酸。\n\n好想看看如果阿翊的媽媽還在，聽到詠詠這樣叫她的時候會不會笑得很開心哦。\n\n我不知道我做的這些事情對阿翊來說算不算有意義。又怕他知道我有多想彌補那麼久以前的遺憾，阿翊一定會生氣地說我到底在想什麼。\n\n看完影片的時候想去找他，手指已經打了幾個字。\n\n「你後不後悔……」\n\n刪掉。\n\n「阿翊，我好想你哦。」"],"C19":["兩個不同的檔案","2026年7月29日 00:39","阿翊給我傳來了他那部分的錄音，周董的新歌很好聽，我立刻把耳機戴上。\n\n分開錄音的好處是不需要等他。壞處是我想講垃圾話的時候，只有自己一個人。\n\n都已經這麼多年了，我還是覺得他的吉他好好聽。"],"C20":["台北的雨","2026年7月13日 23:52","原本是10號的那場，結果改來改去，今天才真的結束。聽到冠佑說不捨，才發現自己根本也沒有準備好。\n\n下次我們再見面會是什麼時候呢。大概是很普通的一天吧。去工作室寫歌，也可能只是約吃飯。\n\n如果是那樣就好了，明明我們已經沒有那麼多理由見面了。"],"C15":["還有多久","2026年7月12日 23:48","好累喔。坐在後台休息室突然發現自己連鞋帶也沒有力氣解開。溫尚翊蹲下來替我拉了一下，解開了一邊。我抬起另一隻腳，他叫我自己來。\n\n靠北喔。\n\n他笑得要死。手還是伸過來了。\n\n今天好像有很多話想說。等一下，等回到車上再說好了。\n\n後來在車上睡著了。"],"C18":["跆拳道姊姊","2026年7月5日 23:57","今天那個女孩說想保護弟弟，我一時不知道怎麼接話，身旁那個人也不太會講話了。\n\n回程路上一直想到詠詠。阿翊說她不用保護任何人，她開心就好。\n\n好像突然懂了一件事。那樣簡單的願望，其實不是每個大人都會記得。"],"C17":["7/3 · 鬼才回訊","2026年7月4日 00:13","怪獸回後台第一件事就是問我三天才回訊息是怎樣。跟他說三秒好了，他還笑。\n\n這個人也很煩。有時候根本不用傳訊息，回頭就看見他在後面。"],"C06":["2015.09.26","2026年6月12日 03:02","如果那時候知道後來會發生那麼多事情，我應該再多拍幾張的。\n\n那頂帽子裡面還有他的溫度。我故意把帽沿拉到眼睛前面，想看看這個人到底要走幾步才發現我不見了。\n\n三步。就三步他就回頭了。\n\n還很得意地說「啊你不是很會走。」\n\n靠北，我沒有眼睛要怎麼走啦！\n\n他笑起來的樣子好好看。可惜拍照的是他，我沒有拍到他的影片。本來想讓他和我一起復刻那個姿勢的。\n\n過了這麼久，我還是會把手伸出去，等他走過來握住我。"],"C10":["4/21 · 寫完","2026年4月21日 09:46","今天很認真地寫了一段字。\n\n這一路不是只有我。有人在鼓前坐了宛如定海神針，有人拿著貝斯彈著那些很難聽見的節奏，有人好不容易回到我們身邊，也有團長大人和家裡的人，讓我們可以走完這麼長的路。很想讓每一個人都知道，我有把這些放在心裡。\n\n可是發出去之後阿翊突然傳了一句「可是你也是五月天啊」。\n\n本來在床上坐得好好的，突然又有點想哭。蔡昇晏還在另一個聊天框裡面叫我去買蔥抓餅。\n\n覺得能認識這些人真的好幸福哦。\n\n溫尚翊的訊息一直停在上面，忍不住又點開一次。\n\n那就答應他吧。\n先好好吃飯。\n下一站也一起認真地唱。"],"C05":["4/20 · 草稿","2026年4月20日 23:45","下午四點多看到阿翊的那篇文章。\n\n第一個反應是好高興。那麼小小的一個人來到這個世界，好想看阿翊以後教他打球，再把自己最喜歡的吉他借給他。\n\n打了好多字。\n\n「阿翊恭喜！！！」\n覺得好像太吵，刪掉。\n\n「你之前說不想講，原來今天可以了。」\n這一句光是看著就覺得自己好笨。刪掉。\n\n「真的好替你們開心哦。」\n這句是真的。可是打完又想到 3/28 那天他很認真地跟我說，那不是只有他一個人的消息。\n\n我好怕我說了什麼不夠好的話，又要讓他在這麼開心的一天特地來安慰我。\n\n直到螢幕暗掉，我都不知道該給他傳什麼訊息。拿起來又看到他po的那篇文，真的很幸福吧團長大人。\n\n\n蔡昇晏說不要每次想到自己以前做錯什麼，就連現在可以做好的事情都不敢去做。\n\n好。\n\n阿翊，恭喜你呀。\n我是真的好高興。\n\n（22:42 傳送。）"],"C04":["寄不出去的信","2026年4月1日 01:02","阿翊：\n\n早餐培根不好吃，下次不點了。\n\n有時候我真的好想問你，如果那一年沒有答應我，你會過著什麼樣的生活。你一定還是很喜歡彈吉他。也許還是會在某個我不知道的地方，抱著琴把自己忙到忘記時間，等肚子餓了才想起要吃東西。\n\n可是那樣的你，在過去的很多個晚上，是不是可以早一點回家呢。\n\n我知道你一定又要跟我說你沒有後悔，也知道你最討厭我反覆問你這些事情。可我真的不知道要怎麼把那麼多來不及的事放下。\n\n我真的好愛你哦，溫尚翊。\n\n好愛你，也好怕有一天你想到自己走過的這麼多年，會覺得好辛苦好後悔。\n\n如果你今天很累，不用急著回我這封信。\n\n……\n\n算了。阿翊很討厭我這種寫這種文字。"],"C11":["3/28 · 想跟他說的話","2026年3月29日 01:12","好久沒看到溫尚翊那麼嚴肅的樣子了。\n\n下午本來興沖沖地跟他講我好想在演唱會上跟大家分享這個開心的消息。他說這件事先不要講，還沒有跟家人決定好。我明明答應了，後來在台上還是忍不住想說一點跟他有關的話。\n\n沒有真的說出口的事情，也是可能被粉絲猜出來的。\n\n下台以後他說他以為我們下午講好了。我才發現自己是真的讓阿翊不舒服了。想說我只是好高興，可是連自己也知道這不能當成理由。\n\n他說他現在真的有點生氣。\n\n我說對不起了。他說明天再講。\n\n有點想去敲他的門，想把頭埋在他胸口撒撒嬌，讓他像以前一樣揉揉我的頭髮。可是這次好像不應該這樣。我想讓他知道，我是真的有聽到他的意思。\n\n所以把已經打好的「抱抱我好不好」刪掉了。\n\n等他們自己準備好了，再一起開心就好。\n\n明天是五月天的生日，還有最後一場演唱會。\n\n阿翊，晚安。"],"C03":["1月1日","2026年1月1日 06:12","台中。\n\n新的一年第一餐是溫尚翊剝的橘子，吃了一瓣。叫他把白絲剝掉，他叫我自己去買橘子機。\n\n跨年的時候好冷，好像燈亮到最後一秒，也沒有辦法把人曬暖。阿翊趁沒人注意摸了一下我的手背。我知道他在找我的手。\n\n沒有牽好。\n\n不是不想牽。\n\n有時候我會覺得自己好貪心，想把舞臺留住，想把時間留住，又想他明明已經好累了還能陪在我旁邊。"],"C02":["未寄出","2025年12月23日 04:08","昨天很怕他看到我的手。\n\n其實沒有想過他會出現在那個地方。一抬頭看到溫尚翊，剛才辛辛苦苦維持住的笑容好像一下子就沒有了。\n\n回酒店以後他去拿東西，我想自己把外套脫掉。袖口卡住了，好半天也弄不下來，只好站在那裡等他回來。\n\n好丟臉哦。\n\n他幫我把袖子往外拉的時候也沒有罵我，動作好慢，讓我突然想起二十幾歲那時候出去工作，溫尚翊也會幫我整理歪掉的領口。那時候大家都很年輕，什麼都不用害怕。\n\n等他忙完，我拉住他的衣擺。\n\n其實想說好想你。\n\n可是大概一開口就要哭了。\n\n所以我就這樣拉著他，不想放手。"],"CD01":["九秒","2025年12月22日 23:51","2026年12月24日","電話裡面阿翊問我怎麼了。我說沒事。\n\n明明想跟他說的不是沒事。那個時候我最想要他在旁邊，偏偏又很怕他會因為我放下手上的事情。\n\n九秒。通話時間只有九秒。\n\n聽見他的聲音就已經有一點想哭了，趕緊掛掉，怕他聽出來。\n\n後來我問過他好多次後不後悔和我組團。他每一次都認認真真地回答，倒是我一直沒有問他，今天晚上想吃什麼。\n\n如果再借我九秒，不用解釋，不用說對不起。只想和他一起好好吃一頓飯。"],"CD02":["沒有送出的祝福","2026年4月20日 18:37","2026年12月24日","阿翊，恭喜你。\n\n這短短幾個字，刪了又打，打了又刪。今天其實好想直接去找你。可是我還想再多等一下，等自己可以很平靜地說恭喜，而不是把心裡其他的事情也一股腦塞給你。\n\n想看小朋友的照片。想看詠詠當姐姐的樣子。想知道你今天有沒有吃飽。\n\n恭喜你。真的。"],"CD03":["3/28 草稿","2026年3月28日 23:58","2026年12月23日","對不起。不是因為你不高興我才覺得自己講錯話。而是那本來就該由你和家人決定。\n\n打完這些又不知道怎麼傳出去。\n\n明明已經認識二十幾年了，好像還是需要重新學怎麼好好說話。"]};
+for(const [key,r] of Object.entries(authorNotesV14)){
+ const i=key[0]==='W'?0:1,n=Number(key.slice(-2))-1;
+ if(key[1]==='D'){
+  deletedNotes[i][n]=r.slice();
+  notes[i][deletedNoteBase[i]+n]=[r[0],r[1],r[3],...notes[i][deletedNoteBase[i]+n].slice(3)];
+ }else notes[i][n]=[...r,...notes[i][n].slice(3)];
+}
 const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],returnPhone:[0,0],version:5});
 const key='nine-seconds-a-year-v5';
 let state=fresh();
@@ -2093,7 +2140,7 @@ function find(){
  return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','歸還尾聲','已歸還兩部手機','',ic('check')):''))))
 }
 function about(){
- return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；最近刪除與密碼是虛構遊戲機關，並非本人資訊；2024–2025 跨年已公開阿嬤 VCR，2026 年僅重看舊影像。日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).filter(([k])=>!deletedPhotoIds.flat().includes(+k)).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。<br>LINE 頭像：阿沚、怪獸、阿邦由創作者提供；<a href="https://www.facebook.com/ashin555" target="_blank" rel="noopener noreferrer">阿信</a>、<a href="https://www.facebook.com/MaydayMing728" target="_blank" rel="noopener noreferrer">冠佑</a>、<a href="https://www.facebook.com/maydayfenderstone" target="_blank" rel="noopener noreferrer">石頭</a>、<a href="https://www.facebook.com/imayday555" target="_blank" rel="noopener noreferrer">五月天</a>、<a href="https://www.facebook.com/vanness" target="_blank" rel="noopener noreferrer">VanNess</a> 使用公開 Facebook 頭像；<a href="https://www.sina.cn/media/2661627953" target="_blank" rel="noopener noreferrer">瑪莎</a> 使用公開微博頭像。其他未確認的工作聯絡人使用文字圖示。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
+ return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；最近刪除與密碼是虛構遊戲機關，並非本人資訊；2024–2025 跨年已公開阿嬤 VCR，2026 年僅重看舊影像。日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).filter(([k])=>!deletedPhotoIds.flat().includes(+k)).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。相簿未標明實際日期的影像使用架空故事中的收藏日期（並非實際拍攝日期），已知的原有日期保留。<br>LINE 頭像：阿沚、怪獸、阿邦由創作者提供；<a href="https://www.facebook.com/ashin555" target="_blank" rel="noopener noreferrer">阿信</a>、<a href="https://www.facebook.com/MaydayMing728" target="_blank" rel="noopener noreferrer">冠佑</a>、<a href="https://www.facebook.com/maydayfenderstone" target="_blank" rel="noopener noreferrer">石頭</a>、<a href="https://www.facebook.com/imayday555" target="_blank" rel="noopener noreferrer">五月天</a>、<a href="https://www.facebook.com/vanness" target="_blank" rel="noopener noreferrer">VanNess</a> 使用公開 Facebook 頭像；<a href="https://www.sina.cn/media/2661627953" target="_blank" rel="noopener noreferrer">瑪莎</a> 使用公開微博頭像。其他未確認的工作聯絡人使用文字圖示。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
 }
 function linkPic(k,name,href){return `<a class="cell" target="_blank" rel="noopener noreferrer" href="${href}">${pic(k,'smallpic')}${name}</a>`}
 function reset(){return page(top('','find','返回')+scroll(`<h1>重新開始？</h1><p class="copy">清除這一次的閱讀記錄、故事內新增訊息及喜好項目。</p><br>${btn('wipe','重新開始','primary') }${btn('find','取消','secondary')}`))}
@@ -2281,18 +2328,34 @@ function note(n){
  return page(top('','notes','備忘錄')+scroll('<time>'+safe(date)+'</time><h1>'+safe(title)+'</h1><p>'+safe(body)+'</p>'+(photo!==undefined?btn('photo'+photo,pic(photo,'paperpic','查看附圖'),'fullwidth'):'')+(n===8?btn('rec2','客廳 03.m4a　00:09','attachmentLink'):'')),'paper')
 }
 
-function gallery(favs=false){
- const r=photoRows().filter(n=>!favs||state.hearts[id].includes(n));
- return page(top('','home','主畫面',favs?'全部照片':'喜好項目',favs?'photos':'loved')+scroll(`<h1>${favs?'喜好項目':'照片'}</h1><div style="padding:10px 15px 14px">最近項目</div><div class="photos">${r.map(n=>btn('photo'+n,pic(n)+(state.hearts[id].includes(n)?ic('heart'):''),'',photos[n][0]+' '+photos[n][1])).join('')}</div><div class="center" style="padding:22px 0"><small>${r.length} 張照片</small></div>`+(!favs?sub('工具程式')+group(cell('vaultPhotos','最近刪除','','',ic('lock'))):''),''),'gallery')
+// Album chronology: original known dates are retained. Unspecified dates are fictional saved dates, not claims about actual photography.
+const storySavedPhotoDate={"0":"2026年7月28日","1":"2026年3月30日","3":"2026年4月20日","4":"2026年9月25日","5":"2026年7月28日","6":"2026年12月23日","7":"2026年12月24日","8":"2026年5月10日","9":"2026年12月20日","10":"2026年11月28日","11":"2026年9月26日","12":"2026年6月20日","13":"2026年7月12日","14":"2026年9月25日","15":"2026年3月29日","16":"2026年7月13日","17":"2026年11月28日","18":"2026年5月10日","19":"2026年7月28日","20":"2026年11月28日"};
+const albumDate=n=>storySavedPhotoDate[n]||photos[n][0];
+const albumDateKind=n=>storySavedPhotoDate[n]?'故事收藏日期':'原有照片日期';
+function sortedAlbum(favs=false){
+ return photoRows().filter(n=>!favs||state.hearts[id].includes(n)).map((n,i)=>({n,i})).sort((a,b)=>storyDateKey(albumDate(b.n))-storyDateKey(albumDate(a.n))||a.i-b.i).map(x=>x.n);
 }
-function film(){return routeAfterPhoto==='loved'?photoRows().filter(n=>state.hearts[id].includes(n)):photoRows()}
+function albumGroups(nums){
+ let groups=[];
+ for(const n of nums){
+  const date=albumDate(n),kind=albumDateKind(n),label=date+' · '+kind;
+  if(groups.at(-1)?.label!==label) groups.push({date,kind,label,nums:[]});
+  groups.at(-1).nums.push(n);
+ }
+ return groups.map(({date,kind,nums})=>'<div class="albumDate"><b>'+safe(date)+'</b><small>'+safe(kind)+'</small></div><div class="photos">'+nums.map(n=>btn('photo'+n,pic(n)+(state.hearts[id].includes(n)?ic('heart'):''),'',albumDate(n)+' '+photos[n][1])).join('')+'</div>').join('');
+}
+function gallery(favs=false){
+ const r=sortedAlbum(favs);
+ return page(top('','home','主畫面',favs?'全部照片':'喜好項目',favs?'photos':'loved')+scroll(`<h1>${favs?'喜好項目':'照片'}</h1><div class="albumIntro">最近項目 · 最新優先</div>${albumGroups(r)}<div class="center" style="padding:22px 0"><small>${r.length} 張照片</small></div>`+(!favs?sub('工具程式')+group(cell('vaultPhotos','最近刪除','','',ic('lock'))):''),''),'gallery')
+}
+function film(){return sortedAlbum(routeAfterPhoto==='loved')}
 function photo(n){
  if(deletedPhotoIds.flat().includes(n)&&!chapterState().restoredPhotos[id].includes(n))return page(top('最近刪除','photos','返回')+scroll(btn('vaultPhotos','開啟最近刪除','secondary')));
  const p=photos[n],fav=state.hearts[id].includes(n),credit=photoSources[n],r=film();
  let tag=fav?ic('heart'):'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="'+paths.heart+'"/></svg>';
  if(zoomed)return `<div class="full enlarged">${btn('zoom',pic(n,'','縮小'),'bigpic','縮小照片') }</div>${btn('zoom',ic('close'),'exitzoom','關閉')}`;
- const info=`<div class="caption"><small>${p[1]}　·　${owners[id]}</small>${p[2+id]}${showInfo?'<div class="source">'+(credit?'<a href="'+credit[1]+'" target="_blank" rel="noopener noreferrer">圖片來源　'+credit[0]+'</a>':(n===2?'IMG_6029.JPG　·　1320 × 1846':'個人收藏'))+'</div>':''}</div>`;
- return page(top(p[0],routeAfterPhoto,'返回','照片','photos')+scroll(btn('zoom',pic(n,'fullpic',p[1]),'picture','放大照片')+info+`<div class="strip">${r.map(i=>btn('photo'+i,pic(i),i===n?'sel':'',photos[i][0]+' '+photos[i][1])).join('')}</div><div class="photools">${btn('heart',tag,fav?'liked':'',fav?'移出喜好項目':'加入喜好項目')}${btn('info',ic('info'),showInfo?'active':'','照片資訊')}</div>`,''),'photo')
+ const info=`<div class="caption"><small>${p[1]}　·　${owners[id]}<br>${safe(albumDate(n))}　·　${albumDateKind(n)}</small>${p[2+id]}${showInfo?'<div class="source">'+(credit?'<a href="'+credit[1]+'" target="_blank" rel="noopener noreferrer">圖片來源　'+credit[0]+'</a>':(n===2?'IMG_6029.JPG　·　1320 × 1846':'個人收藏'))+'</div>':''}</div>`;
+ return page(top(albumDate(n),routeAfterPhoto,'返回','照片','photos')+scroll(btn('zoom',pic(n,'fullpic',p[1]),'picture','放大照片')+info+`<div class="strip">${r.map(i=>btn('photo'+i,pic(i),i===n?'sel':'',photos[i][0]+' '+photos[i][1])).join('')}</div><div class="photools">${btn('heart',tag,fav?'liked':'',fav?'移出喜好項目':'加入喜好項目')}${btn('info',ic('info'),showInfo?'active':'','照片資訊')}</div>`,''),'photo')
 }
 function photoStep(dir){const r=film(),cur=r.indexOf(+screen.slice(5));if(r.length>1)go('photo'+r[(cur+dir+r.length)%r.length])}
 
@@ -2456,7 +2519,28 @@ phone.addEventListener('touchend',e=>{
 },{passive:true});
 phone.addEventListener('submit',e=>{if(e.target.id==='archiveSearchForm'){e.preventDefault();archiveQuery=e.target.querySelector('input').value.trim().slice(0,80);paint();return;}let f=e.target.closest('.composer');if(!f)return;e.preventDefault();sendText(+f.dataset.chat,f.querySelector('input').value)});
 phone.addEventListener('click',e=>{if(Date.now()<ignoreClick)return;let b=e.target.closest('[data-act]');if(b)act(b.dataset.act)});
+// Independent introductory overlay; never resets the game or its saved progress.
+const welcomeDialog=document.querySelector('#welcomeDialog'),welcomeStart=document.querySelector('#welcomeStart'),welcomeKey='nine-seconds-welcome-v1';
+let welcomeOpen=false;
+function showWelcome(){
+ let seen=false;try{seen=localStorage.getItem(welcomeKey)==='1'}catch(e){}
+ if(seen)return;
+ welcomeOpen=true;
+ if(typeof welcomeDialog.showModal==='function')welcomeDialog.showModal();
+ else welcomeDialog.setAttribute('open','');
+ welcomeStart.focus?.();
+}
+function closeWelcome(){
+ if(!welcomeOpen)return;
+ welcomeOpen=false;
+ try{localStorage.setItem(welcomeKey,'1')}catch(e){}
+ if(typeof welcomeDialog.close==='function')welcomeDialog.close();
+ else welcomeDialog.removeAttribute?.('open');
+}
+welcomeStart.addEventListener('click',closeWelcome);
+welcomeDialog.addEventListener('cancel',e=>{e.preventDefault();closeWelcome()});
 document.addEventListener('keydown',e=>{
+ if(welcomeOpen)return;
  if(screen==='vaultPin'&&/^[0-9]$/.test(e.key)){e.preventDefault();vaultInput(e.key);return;}if(screen==='vaultPin'&&e.key==='Backspace'){e.preventDefault();act('vaultBack');return;}
 
 
@@ -2464,7 +2548,7 @@ document.addEventListener('keydown',e=>{
  if(!zoomed&&/^photo\d/.test(screen)&&['ArrowLeft','ArrowRight'].includes(e.key))return photoStep(e.key==='ArrowRight'?1:-1);
  if(e.key==='Escape'){if(zoomed)return act('zoom');act($('.top button')?.dataset.act||'base')}
 });
-setToday();paint();setInterval(tickClock,1000);
+setToday();paint();showWelcome();setInterval(tickClock,1000);
 })();
 </script>
 </body></html>
