@@ -33,6 +33,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .appview{display:flex;flex-direction:column;background:var(--paper);padding:var(--top) 0 var(--bot);--accent:var(--blue)}.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 10px;min-height:49px;flex:none;gap:3px}.top button{height:44px;display:flex;align-items:center;color:var(--accent);white-space:nowrap;justify-self:start;font-size:.96rem;gap:1px}.top button:last-child{justify-self:end;padding:0 5px}.top strong{font-size:1.05rem;text-align:center}.top small{display:block;font-size:.73rem;font-weight:400}.scroll{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;position:relative}.scroll::-webkit-scrollbar{display:none}.in{padding:10px 18px 22px}.in h1{margin-bottom:20px}.group{display:flex;flex-direction:column;background:#fff;border-radius:15px;overflow:hidden;margin-bottom:20px}.cell{background:white;color:#18181c;text-align:left;display:flex;align-items:center;gap:12px;padding:14px;width:100%;overflow-wrap:anywhere}.cell+.cell{border-top:.55px solid var(--line)}.cell small{display:block;margin-top:3px}.cell p{margin:4px 0;font-size:.92rem;line-height:1.55}.cell svg{color:var(--mut);width:19px}.cell.checked svg{color:#29b568}.section{color:#71717b;font-size:.87rem;margin:16px 4px 9px}.ellipsis{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.primary{display:block;background:#0676ed;border-radius:16px;color:white;width:100%;padding:13px 10px;font-weight:520}.secondary{color:var(--blue);padding:12px;text-align:center;width:100%}.copy{line-height:1.75;font-size:.95rem;color:#53535e}
 .chatlist{background:#fff}.chatlist .cell{padding:14px 0;gap:13px}.chatlist .avatar{width:55px;height:55px}.chatlist .cell b{font-size:1.03rem}.chatlist p{color:#7a7c85}.chatlist .badge{position:static;display:inline-block;text-align:center;background:#00bc53}.chat{background:#96b0d2}.chat .top{background:#9ab3d4;--accent:#192431;border-bottom:.5px solid #57719033}.messages{padding:10px 12px 12px;background:linear-gradient(#9ab3d4,#adc6df);display:flex;flex-direction:column;gap:9px}.messages>*{flex:none}.bubbleRow{display:flex;align-items:end;gap:6px}.bubbleRow.me{flex-direction:row-reverse}.bubble{position:relative;background:white;border-radius:17px;max-width:73%;padding:9px 12px;white-space:pre-line;line-height:1.45;font-size:1rem;overflow-wrap:anywhere;text-align:left}.bubbleRow.me .bubble{background:#9af07e;border-top-right-radius:5px}.bubbleRow:not(.me) .bubble{border-top-left-radius:5px}.bubbleRow .avatar{width:33px;height:33px;align-self:start}.bubbleRow small{color:#304967;font-size:.69rem;margin-bottom:2px;white-space:pre-line;text-align:right}.bubble .who{font-size:.75rem;font-weight:600;display:block;color:#4272ac;margin-bottom:3px}.when{align-self:center;padding:4px 11px;border-radius:40px;background:#405a7f61;color:white;font-size:.75rem;margin:5px 0}.bubble.image{background:transparent!important;padding:0}.bubble.image img{width:min(49cqw,192px);aspect-ratio:1;border-radius:13px}.bubble.attach{display:flex;align-items:center;gap:9px;padding:11px}.attach svg{width:30px;height:30px;background:#ffffffac;color:#304659;padding:5px;border-radius:50%}.attach div{font-weight:530;font-size:.94rem}.attach small{display:block;text-align:left;font-size:.78rem}.chatfoot{padding:9px 10px;background:white;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;font-size:.88rem;min-height:51px;width:100%;color:#294665}.appview.chat{padding-bottom:0}.chatbase{background:white;padding-bottom:var(--bot)}
  .composer{display:flex;gap:9px;align-items:center;padding:7px 12px;background:#fff;border-top:1px solid #e8e8eb}.composer input{min-width:0;flex:1;border:1px solid #e4e4e8;border-radius:20px;background:#f5f5f7;padding:9px 13px;font-size:16px;outline:none}.composer .sender{flex:none}.chatbase .draft{padding-top:3px;padding-bottom:4px}
+ .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
 </style>
 
 <style>
@@ -42,7 +43,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 .photo .picture{display:block;flex:1;min-height:21cqh;width:100%;height:0;overflow:hidden;cursor:zoom-in}.picture img.fullpic{height:100%;width:100%;object-fit:contain;display:block;flex:none}.photo .caption{font-size:.94rem;line-height:1.5;flex:none}.photo .strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;flex:none;margin:0 auto;padding:12px 17px;width:100%}.strip button{min-width:0;max-width:45px;justify-self:center}.photo .strip img{width:100%;height:9cqw;max-height:42px;min-width:0}.photools{display:flex;justify-content:center;gap:40px;align-items:center;flex:none}.photools button{display:grid;place-items:center;width:46px;height:40px}.photools .liked{color:#ff526b}.photools .active,.source a{color:#78baff}.source{margin-top:8px;font-size:.82rem;color:#cfd6e2}.enlarged{overflow:auto;background:black;scrollbar-width:none;display:block}.bigpic{display:block;min-width:100%;min-height:100%;width:max-content;cursor:zoom-out}.bigpic img{width:max(199cqw,78cqh);height:auto;max-width:none}.exitzoom{position:absolute;z-index:6;top:calc(var(--top) + 5px);right:15px;border-radius:50%;background:#0007;width:40px;height:40px;display:grid;place-items:center;color:white}
 @media(max-height:670px){.twin .plan small{display:none}.twin button{border-radius:17px}}
 @media(max-height:530px){.twin{display:none}.photo .picture{min-height:47cqh}.lockbase .hintbtn{padding:4px}.notify{top:57%;font-size:.9rem}}
-.sender{width:41px;height:42px;display:grid;place-items:center}.draft{gap:4px;padding-right:0}.draft span{text-align:left}.bubble.image img[alt]{object-position:50% 41%}.exitzoom{border:1px solid #fff4}.fin p{margin-bottom:.90em}.plan{overflow:hidden}.home>.grow{min-height:0}.photo .strip{display:flex;gap:4px;overscroll-behavior:contain;overflow:auto;scrollbar-width:none}.photo .strip button{flex:1;max-width:40px}.photo .strip img{max-width:100%}</style>
+.sender{width:41px;height:42px;display:grid;place-items:center}.draft{gap:4px;padding-right:0}.draft span{text-align:left}.bubble.image img[alt]{object-position:50% 41%}.exitzoom{border:1px solid #fff4}.fin p{margin-bottom:.90em}.plan{overflow:hidden}.home>.grow{min-height:0}.photo .strip{display:flex;gap:4px;overscroll-behavior:contain;overflow:auto;scrollbar-width:none}.photo .strip button{flex:1;max-width:40px}.photo .strip img{max-width:100%} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+</style>
 
 <style>
 .paper{background:#fff;--accent:#ac7200}.paper .scroll{padding:9px 22px 25px}.paper time{display:block;text-align:center;color:#84848a;font-size:.84rem;margin:0 0 24px}.paper h1{font-size:1.58rem;margin-bottom:17px}.paper p{white-space:pre-line;line-height:1.83;font-size:1.06rem;color:#272625;letter-spacing:.012em}.paper .paperpic{width:100%;max-height:29cqh;border-radius:8px;margin:18px 0}.gallery{background:#fff}.gallery h1{margin-left:14px}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.photos button{position:relative}.photos img{width:100%;aspect-ratio:1;object-position:center}.photos svg{position:absolute;bottom:6px;left:5px;color:#fff;width:19px;filter:drop-shadow(0 0 3px #0004)}.photo{background:#08080c;color:white;--accent:white}.photo .scroll{display:flex;flex-direction:column}.photo .top small{color:#bbc0c8}.fullpic{height:0;min-height:24cqh;width:100%;flex:1;object-fit:contain}.caption{line-height:1.63;padding:15px 20px 7px;font-size:.96rem;color:#f1efeb}.caption small{display:block;margin-bottom:5px;color:#b4b4b7}.strip{display:flex;justify-content:center;gap:4px;padding:12px 0}.strip img{width:9cqw;height:11cqw}.strip .sel{outline:2px solid #fff;outline-offset:1px;margin:0 4px}.finder{font-size:.97rem;margin:16px auto 0;width:100%;display:flex;align-items:center;justify-content:center;gap:7px;padding:12px;background:#edf4ff;color:#1a5899;border-radius:14px}.finder svg{width:20px}.photo .finder{background:#28292e;color:#d1e4fc;width:calc(100% - 34px);margin:6px auto 0;font-size:.91rem;padding:9px}.player{text-align:center;white-space:normal;display:flex;flex-direction:column;align-items:center;padding:2cqh 19px 0;min-height:fit-content}.player .cover{width:min(50cqw,25cqh);aspect-ratio:1;border-radius:20px;box-shadow:0 10px 25px #19233829;margin-bottom:3cqh}.player small{display:block;margin-top:5px}.wave{display:flex;position:relative;width:100%;height:10cqh;align-items:center;gap:2px;margin:3cqh 0 0}.wave i{flex:1;background:#cbcbd3;border-radius:2px}.wave i.past{background:#ee453d}.wave input{opacity:0;width:100%;position:absolute;inset:0;margin:0;cursor:pointer}.playrow{display:flex;justify-content:center;align-items:center;gap:29px;margin:1.8cqh auto 2.6cqh}.playrow button{padding:9px}.playrow button:nth-child(2){border-radius:50%;background:#1e1f26;color:white;padding:16px}.playrow svg{width:28px;height:28px}.playrow button:nth-child(2) svg{width:34px;height:34px}.timecode{width:100%;font-variant-numeric:tabular-nums}.safari .input{background:#e4e5e9;color:#535361;border-radius:18px;padding:10px 12px;display:flex;gap:8px;align-items:center;margin-bottom:18px;font-size:.92rem}.safari .cell p{background:#f5f6fb;padding:10px;border-radius:9px;font-size:.95rem}.safari .cell svg{color:#0578eb}.entry{display:flex;align-items:center;gap:10px;border-radius:15px;padding:15px;background:white;margin:12px auto}.entry:before{content:"";width:4px;background:#fd645c;height:40px;border-radius:4px}.entry strong{display:block;font-size:1rem;margin-bottom:3px}.week{display:grid;grid-template-columns:repeat(7,1fr);margin:0 0 21px;text-align:center}.week span{display:grid;place-items:center;gap:6px}.week b{font-size:1rem;font-weight:450;width:33px;line-height:33px}.week .today{color:white;background:#fa4b4a;border-radius:50%}.week small{font-size:.79rem}.center{text-align:center}.room{border-radius:19px;position:relative;overflow:hidden;color:white;display:flex;align-items:end;text-align:left;padding:18px 16px;width:100%;height:22cqh;margin:14px 0;background:linear-gradient(transparent 10%,#03152cec),var(--bg) center 57%/cover}.room small{color:#fff;margin-top:5px;display:block}.room .me{background:#ffffff35;color:white;padding:5px 10px;font-size:.83rem;border-radius:20px}.progress{display:flex;gap:7px;justify-content:center;flex-flow:column}.progress .cell{border-radius:12px;border:none;padding:12px 13px}.progress .cell b{font-weight:540}.progress .cell small{color:#73757a}.progress .cell svg{width:22px}.progress .here{background:#e1edff;color:#245892}.progress .here small{color:#466088}
@@ -52,19 +54,24 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;padding:0;border:0
 @media(max-height:580px){#phone{--top:31px;--bot:22px;width:min(100vw,420px);height:100dvh;border-radius:0;padding:0}#screen{border-radius:0}.island,.locktop>svg,.hintbtn small,.pinText>svg{display:none}.home{gap:2cqh}.widget{padding:8px 12px}.top{min-height:36px}.top button{height:36px}.pad small{display:none}.dots{margin:0}.locktop{top:9cqh}.notify{top:59%;padding:9px 10px}.lockbase{bottom:var(--bot)}.clock{font-size:14cqh}.circle{width:10cqh}.dock{padding:6px 8px}.app{gap:2px}.player{padding-top:0}.strip{padding:4px}.photo .scroll{display:block}.fullpic{min-height:52cqh}.pinAction button{padding:4px}.pad{gap:1.5cqh 6cqw}.pad button{font-size:5.5cqh}.home>.grow{display:none}.home{justify-content:space-between}.shortcut{padding:4px 12px}}
 @media(max-width:355px){:root{font-size:15px}.notify{padding:11px;gap:8px}.top button{font-size:.9rem}.home{padding-left:5%;padding-right:5%}.cal strong{font-size:8cqw}.lockbase{padding:0 6%}}
 @media(prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+ .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
 </style>
-<style>.portrait{width:92px;height:92px;border-radius:50%;margin:12px auto}.entry{width:100%;text-align:left}.fullwidth{width:100%}.entry strong{display:block}.notes{--accent:#a46b00}</style><style>
+<style>.portrait{width:92px;height:92px;border-radius:50%;margin:12px auto}.entry{width:100%;text-align:left}.fullwidth{width:100%}.entry strong{display:block}.notes{--accent:#a46b00} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+</style><style>
 .archivebar{padding:7px 12px 0;background:#fff}.archivebar select,#calendarMonth{background:#f1f2f6;border:1px solid #e0e1e7;border-radius:12px;padding:8px 12px;font:inherit;font-size:.83rem;color:#3a4553;max-width:100%}
 .recicon{display:grid;place-items:center;background:#fce0de;color:#ef4244;border-radius:10px;width:43px;height:43px;flex:none}.recicon.big{width:78px;height:78px;margin:0 auto 18px;border-radius:22px}.recicon.big svg{width:38px;height:38px}.altPlayer{padding-bottom:12px!important}.smallcopy{font-size:.79rem;margin:14px auto 0;text-align:center}.transcript{background:#fff;border-radius:17px;padding:16px;margin:12px 14px 18px}.transcript h2{margin:0 0 12px;font-size:1.02rem}.transcriptline{padding:8px 6px;color:#474952;line-height:1.75;border-radius:8px;transition:background .18s}.transcriptline.readNow{background:#ffe8d7;color:#222;font-weight:550}
 .attachmentLink{display:block;background:#f4f2ec;border-radius:13px;color:#926500;margin-top:24px;padding:14px 12px;width:100%;text-align:left}.paper p{overflow-wrap:anywhere;font-size:1.02rem;line-height:1.93}.paper .scroll{padding-bottom:36px}.notecell b{white-space:normal}.photo .picture{height:45cqh;min-height:34cqh}.caption{white-space:normal;overflow-wrap:anywhere}
 @media(max-width:360px){.chatbase{padding-left:5px;padding-right:5px}.home{gap:2cqh}.app{font-size:.76rem}}
+ .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
 </style><style>
 .extraApps{margin-top:-.6cqh}.fileglyph{width:42px;height:50px;display:grid;place-items:center;background:linear-gradient(135deg,#edf7ff,#d7edff);color:#217cc0;border-radius:9px;font-size:1.6rem;flex:none}
 .filedetail{background:#dbe3e7}.filepaper{background:#fff;padding:22px 18px;margin:8px 0 20px;border-radius:4px;box-shadow:0 4px 15px #132e4519;min-height:60cqh;overflow-wrap:anywhere}.fileheader{display:flex;align-items:center;gap:10px;border-bottom:1px solid #dbe3ea;padding-bottom:17px}.fileheader h1{font-size:1.42rem;margin:4px 0 0!important}.filebig{width:40px;display:grid;place-items:center;color:#28769c;font-size:2rem;flex:none}.filedate{color:#767d89;font-size:.82rem;margin:16px 0}.filebody{white-space:pre-wrap;font-size:1.03rem;line-height:1.95;color:#30343c}.filestamp{border-top:1px dotted #ccd2d4;margin-top:30px;padding-top:12px;text-align:right;color:#8b959a;font-size:.75rem}.filepaper.receipt .filebody{font-family:ui-monospace,monospace}.filepaper.air{border-top:8px solid #247cae}.filepaper.draft{border-top:6px solid #97bb98}.filepaper .paperpic{max-width:100%;margin-top:18px}
 @media(max-height:650px){.home{gap:1.7cqh}.extraApps{margin-top:0}}
+ .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
 </style></head>
 <body>
-<noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px}</style><h1>借我九秒</h1><p>這個預覽視窗沒有啟用 JavaScript，暫時無法解鎖故事裡的手機。</p><p>請先儲存完整的 HTML 檔，再用支援 JavaScript 的瀏覽器開啟。若手機只顯示預覽，可以用電腦瀏覽器開啟同一份檔案。</p></noscript>
+<noscript><style>body{background:#081a36;color:#f4f7ff}main{display:none}noscript{display:block;line-height:1.8;padding:22px;max-width:420px}noscript p{margin-top:18px} .returnInline{padding:8px 8px 15px}.returnInline button{margin:0 auto}.returnStory{padding:28px 24px 18px;color:#242424}.returnStory h1{font-size:27px;line-height:1.4;letter-spacing:1px;margin:17px 0 22px}.returnStory p{font-size:15px;line-height:2.1;white-space:pre-wrap;word-break:break-word;color:#343434}.returnEyebrow{color:#8b827a;font-size:12px;letter-spacing:1.8px}.returnEnd{text-align:center;font-size:13px;line-height:2;color:#827c73;padding:28px 0 16px;border-top:1px solid #e8e4df;margin-top:28px}.endingStory{background:#f9f7f2;border-radius:14px;margin:12px}
+</style><h1>借我九秒</h1><p>這個預覽視窗沒有啟用 JavaScript，暫時無法解鎖故事裡的手機。</p><p>請先儲存完整的 HTML 檔，再用支援 JavaScript 的瀏覽器開啟。若手機只顯示預覽，可以用電腦瀏覽器開啟同一份檔案。</p></noscript>
 <main id="phone" aria-label="借我九秒，虛構互動番外">
 <div id="screen">
 <div id="bar"></div>
@@ -1492,7 +1499,125 @@ rows[0].unshift(21,25,26,27,28);
 rows[1].unshift(22,23,24,26,27);
 for(const [n,s,u] of [[21,'怪獸公開微博','https://www.sina.cn/news/detail/5289813175437903.html'],[22,'相信音樂・上海公開影像',shSource],[23,'相信音樂・電影樂園','https://www.bin-music.com.tw/news/2601'],[24,'相信音樂・電影樂園','https://www.bin-music.com.tw/news/2601'],[25,'相信音樂・上海公開影像',shSource],[26,'相信音樂・上海公開影像',shSource],[27,'相信音樂・台北公開影像','https://www.bin-music.com.tw/news/2460'],[28,'相信音樂・電影樂園','https://www.bin-music.com.tw/news/2601']])photoSources[n]=[s,u];
 
-const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],version:5});
+/* V9 · 歸還手機支線。本段及接待地點、辨識暗號均為虛構，不聯絡真實人物。 */
+const returnClues=[
+ {contact:'阿邦',speaker:5,token:'白色紙鶴',match:/白(?:色)?紙鶴|白(?:色)?纸鹤|紙鶴|纸鹤/,description:'接待桌上放了白色紙鶴，旁邊是寫給吉他組的牛皮紙袋。'},
+ {contact:'艾姐',speaker:6,token:'藍色信封',match:/[藍蓝](?:色)?信封/,description:'接待桌的另一側有一封藍色信封，用於交接主唱的物品。'}
+];
+const returnStart=/找(?:到|著|着)(?:了)?.{0,8}(?:手機|手机)|[撿捡拾](?:到|獲|获|了)?.{0,10}(?:手機|手机)|(?:[歸归還还]|交還|交还|送[還还回]).{0,6}(?:手機|手机)|(?:手機|手机).{0,8}(?:[撿捡拾]到|[還还]給|[還还]给|失主|[遺遗]失)|不是本人|lost phone/i;
+const returnStaff=()=>returnClues[id];
+function returnProgress(){
+ if(!Array.isArray(state.returnPhone)||state.returnPhone.length!==2)state.returnPhone=[0,0];
+ return state.returnPhone;
+}
+const returnComplete=()=>returnProgress().every(x=>x===3);
+names.push('拾獲者');avatars.push(1);
+const finderSpeaker=names.length-1;
+function returnEventRows(){
+ return daykey(day)==='2026-12-25'?[['14:10','工作室 · 物品交接','returnInfo']]:[];
+}
+function returnInfo(){
+ const p=returnProgress()[id],c=returnStaff();
+ return page(top('行事曆','cal','返回')+scroll(
+ '<article class="filepaper"><div class="fileheader"><div><small>私人行程 · 架空故事</small><h1>工作室・物品交接</h1></div></div><div class="filedate">2026年12月25日　14:10</div><div class="filebody">北廊接待桌（本作虛構場景）\n\n'+c.description+'\n\n聯絡人：'+c.contact+'</div></article>'+
+ btn('chat3','聯絡 '+c.contact,'primary')+
+ (p>=2?btn('returnDesk','前往接待桌','secondary'):'')
+ ));
+}
+// 當且僅當玩家主動表示拾獲手機，才進入拾獲者身份；其餘訊息仍沿用原有玩法。
+function returnMessage(n,msg){
+ const p=returnProgress(),c=returnStaff();
+ const staff=n===3||(id===0&&n===4);
+ const isStart=returnStart.test(msg);
+ if(!staff){
+  if(!isStart)return false;
+  toast('如果想歸還手機，先在 LINE 聯絡 '+c.contact+'。');
+  go('chat3');
+  return true;
+ }
+ const isClue=c.match.test(msg);
+ const isMissionReply=p[id]>0&&/接待[桌台]|暗號|暗号|線索|线索|找不到|不知道|在哪|物品交接|找到了|找到了嗎|找到了吗|[還还]手機|[還还]手机|[歸归還还]|失主/.test(msg);
+ if(!isStart&&!isClue&&!isMissionReply)return false;
+ // 另一位工作人員可發現任務，但統一至各部手機的主要聯絡人。
+ if(n!==3){go('chat3');return returnMessage(3,msg)}
+ const arr=state.extra[id][n]??=[],stamp=currentTime();
+ arr.push([finderSpeaker,safe(msg),stamp]);
+ let reply=[];
+ if(p[id]===3)reply=['這部手機已經交到本人手上了，謝謝你！'];
+ else if(p[id]===2)reply=['確認過了！接待桌那邊有人在等，直接過來就好。'];
+ else if(p[id]===1&&isClue){
+  p[id]=2;reply=['對，就是那個。謝謝你特地找一下。','我已經請他在接待桌旁等了，手機可以直接交給本人喔。'];
+ }else if(p[id]===0){
+  p[id]=1;
+  reply=['你好！原來手機是你撿到的，謝謝你願意幫忙。','我們先確認一下：麻煩看這部手機的行事曆，12月25日 14:10 有一筆「物品交接」。','接待桌上留了辨識用的東西，可以告訴我它是什麼嗎？'];
+ }else{
+  reply=['還不是那個喔。不要急，12月25日 14:10 的行事曆點進去就會看到接待桌的備註。'];
+ }
+ arr.push(...reply.map(v=>[c.speaker,safe(v),stamp]));
+ delete returnScroll['chat'+n];paint();return true;
+}
+function returnAction(n){
+ if(n!==3)return '';
+ const p=returnProgress()[id];
+ if(p===1)return '<div class="returnInline">'+btn('returnCalendar','查看 12/25 行事曆','secondary')+'</div>';
+ if(p===2)return '<div class="returnInline">'+btn('returnDesk','前往接待桌','primary')+'</div>';
+ if(p===3)return '<div class="returnInline">'+btn(returnComplete()?'returnEnding':'switch',returnComplete()?'回想那一天':'查看另一部手機','secondary')+'</div>';
+ return '';
+}
+function returnDesk(){
+ const p=returnProgress(),c=returnStaff();
+ if(p[id]<2)return returnInfo();
+ if(p[id]===3)return returnAfter();
+ const prose=id
+ ?'走廊裡的人不算多。艾姐坐在接待桌後面，看到我手上的手機，朝旁邊招了招手。\n\n陳信宏推開門走出來，身上的外套還沒拉好。他低頭看了看我手裡的東西，露出一個有些不好意思的笑。\n\n「真的找到了喔？謝謝你欸。」'
+ :'接待桌旁有一個紙袋，袋口夾著白色紙鶴。阿邦伸手指了指身後。\n\n溫尚翊正拿著兩杯咖啡從走廊的另一頭走過來。看見我手裡的手機，他停了一下，把其中一杯放在桌上。\n\n「喔！原來在你這裡，謝謝謝謝。」';
+ return page(top('接待桌','chat3','LINE')+scroll('<article class="returnStory"><div class="returnEyebrow">北廊 · 架空場景</div><h1>終於找到你了。</h1><p>'+safe(prose)+'</p></article>'+
+ btn('returnGive','把手機交給'+owners[id],'primary')+btn('home','晚點再還','secondary')));
+}
+function givePhone(){
+ const p=returnProgress();if(p[id]<2)return go('returnInfo');
+ if(p[id]!==3){
+  p[id]=3;const c=returnStaff();
+  (state.extra[id][3]??=[]).push([c.speaker,'已經交回本人了，謝謝你幫忙。',currentTime()]);
+ }
+ save();go(returnComplete()?'returnEnding':'returnAfter');
+}
+function returnAfter(){
+ const p=returnProgress(),c=returnStaff();
+ if(returnComplete())return returnEnding();
+ const prose=id
+ ?'陳信宏接過手機，按亮螢幕確認了一下，又抬起頭。\n\n「你有沒有……一起看到另一支手機啊？」\n\n他想了想，補充：「黑色的，桌布是一隻貓。」'
+ :'溫尚翊把手機塞進外套裡，手才伸出來，就看向了走廊另一頭。\n\n「你有沒有也撿到另外一支？他剛剛還找很久。」\n\n我點了點頭。他的肩膀好像一下子鬆了下來。';
+ return page(top('歸還完成','chat3','LINE')+scroll('<article class="returnStory"><div class="returnEyebrow">已交回 · '+owners[id]+'</div><h1>還有一部手機。</h1><p>'+safe(prose)+'</p></article>'+btn('switch','去還另一部手機','primary')+btn('home','返回手機故事','secondary')));
+}
+const returnedStory=`兩支手機都亮起來了。
+ 
+我打算離開的時候，才發現溫尚翊手上那兩杯咖啡一直沒有少掉一杯。靠近門口的位置，陳信宏正低頭試著解鎖手機，輸錯了一次，又輸了一次。
+ 
+「你連自己的密碼都忘了喔？」
+ 
+「靠北啦，你不要看。」
+ 
+溫尚翊把咖啡放到他手邊，沒再笑他。陳信宏終於打開手機，第一件事不是檢查訊息，而是把對話框滑到最後一行看了很久。然後抬頭，問溫尚翊晚餐要吃什麼。
+ 
+「你不是說要吃麵？」
+ 
+「喔，對欸。」
+ 
+他們一邊討論要不要加蛋，一邊往門外走。快要出門的時候，溫尚翊回過頭，又向我說了一次謝謝。
+ 
+陳信宏跟著回過頭，笑著揮了揮手。後來不知道說了什麼，兩個人都笑了起來。
+ 
+我突然覺得，其實不必再知道更多了。
+ 
+那些照片、備忘錄，那些沒能在對話框裡說出口的句子，都已經回到了它們本來的地方。`;
+function goViewGuard(){return returnProgress()[id]===3?returnAfter():returnInfo()}
+function returnEnding(){
+ if(!returnComplete())return goViewGuard();
+ return page(top('歸還完成','find','返回')+scroll('<article class="returnStory endingStory"><div class="returnEyebrow">尾聲 · 架空同人故事</div><h1>物歸原主</h1><p>'+safe(returnedStory)+'</p><div class="returnEnd">兩部手機，已歸還。<br>謝謝你替他們保管這些日子。</div></article>'+btn('home','回到故事收藏','secondary')));
+}
+
+const fresh=()=>({id:0,read:[false,false],hearts:[[2,15,16],[2,18,19,20]],extra:[{},{}],returnPhone:[0,0],version:5});
 const key='nine-seconds-a-year-v5';
 let state=fresh();
 try{const v=JSON.parse(localStorage.getItem(key));if(v?.version===5&&[0,1].includes(v.id)&&Array.isArray(v.hearts)&&Array.isArray(v.extra))state=v}catch(e){}
@@ -1538,10 +1663,10 @@ function home(){
  <div class="dock row">${app('line','LINE',!state.read[id])}${app('photos','照片')}${app('notes','備忘錄')}${app('player','語音備忘錄')}</div></div>`
 }
 function find(){
- return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh')))))
+ return page(top('尋找','home','主畫面','關於','about')+scroll('<h1>裝置</h1>'+owners.map((s,i)=>btn(i===id?'home':'switch',`<span class="grow"><h2>${s}的 iPhone</h2><small>${i?'家裡':'住家附近'}</small></span><span class="me">${i===id?'此裝置':'切換'}</span>`,'room').replace('class="room"','class="room" style="--bg:var(--'+(i?'rabbit':'cat')+')"')).join('')+group(cell('lock','鎖定這部手機','','',ic('lock'))+cell('reset','重新開始','','',ic('refresh'))+cell('chat3','遺失聯絡',returnStaff().contact,'',ic('next'))+(returnComplete()?cell('returnEnding','物歸原主','已歸還兩部手機','',ic('check')):''))))
 }
 function about(){
- return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
+ return page(top('關於','find','尋找')+scroll(`<h1>借我九秒</h1><div class="copy">一年的時間　·　架空同人故事<br><br>本篇的感情設定、私人行程、聊天、文字與時間均屬虛構；日曆標記「公開」的活動另附官方來源，鎖屏顯示裝置日期與時間。公開影像（包含相片裁切）用作故事插圖，與人物的實際私生活、感情及健康無關。<br><br>所有私人訊息與檔案、行程均為虛構故事道具；關鍵詞回覆由遊戲內建，不會向本人或 LINE 發送。手機歸還任務為虛構互動，不涉及任何真實地址或聯絡方式。<br><br>公開背景資料：2026/04/20 為怪獸公開報喜日，實際出生日期未公開；2026/04/21 上午阿信發文回應。<br><a href="https://www.sina.cn/news/detail/5289813175437903.html" target="_blank" rel="noopener noreferrer">怪獸 4/20 公開貼文</a>　<a href="https://news.tvbs.com.tw/entertainment/3183483" target="_blank" rel="noopener noreferrer">4/21 TVBS 公開報導</a>。3/28 的爭執、人物心理與 4/20 私訊回覆時間均為本作架空設定；並無公開證據能確認現實中的私下爭吵或延遲回覆原因。其餘私下交流純屬想像。此檔案不會存取手機上的聯絡人、相簿或麥克風。</div>${sub('相片來源')}<div class="group credits">${Object.entries(photoSources).map(([k,[name,href]])=>linkPic(k,name,href)).join('')}</div><div class="copy">柏林照片由創作者提供。場景和動物桌布沿用原作。錄音為虛構文字轉錄與情境重現，沒有真人錄音或實際私人訊息。</div>`))
 }
 function linkPic(k,name,href){return `<a class="cell" target="_blank" rel="noopener noreferrer" href="${href}">${pic(k,'smallpic')}${name}</a>`}
 function reset(){return page(top('','find','返回')+scroll(`<h1>重新開始？</h1><p class="copy">清除這一次的閱讀記錄、故事內新增訊息及喜好項目。</p><br>${btn('wipe','重新開始','primary') }${btn('find','取消','secondary')}`))}
@@ -1592,7 +1717,7 @@ function pairReply(person,msg){
 }
 
 function sendText(n,raw){
- const msg=raw.trim().slice(0,160);if(!msg)return;
+ const msg=raw.trim().slice(0,160);if(!msg)return;if(returnMessage(n,msg))return;
  const arr=state.extra[id][n]??=[];const other=n===0?1-id:n===1?3:n===2?3:n===3?(id?6:5):id?7:6;
  const stamp=currentTime();let answer;
  if(n===0)answer=pairReply(id,msg).map(v=>[other,safe(v),stamp]);
@@ -1642,7 +1767,7 @@ function chat(n){
  if(n===0)state.read[id]=true;
  let messages=records.map(([a,v,time],k)=>{
  if(a===''||v==='已收回訊息')return '<span class="when" data-date="'+k+'">'+(v==='已收回訊息'?(a===id?'您':names[a])+'已收回訊息':v)+'</span>';
- let me=a===id,idx=v.slice(1);
+ let me=a===id||a===finderSpeaker,idx=v.slice(1);
  let b=/^#\d+$/.test(v)&&img(idx)&&k<records.length-(state.extra[id][n]||[]).length?btn('photo'+idx,pic(idx,'','查看照片'),'bubble image'):v==='@'&&k<records.length-(state.extra[id][n]||[]).length?btn('rec2',ic('play')+'<div>客廳 03.m4a<small>00:09 · 轉錄</small></div>','bubble attach'):'<div class="bubble">'+(!me&&n===1?'<span class="who">'+names[a]+'</span>':'')+v+'</div>';
  return `<div class="bubbleRow ${me?'me':''}">${me?'':pic(avatars[a],'avatar')}${b}<small>${me&&!n&&!(k===records.length-1&&!state.read[1-id])?'已讀<br>':''}${time}</small></div>`
  }).join('');
@@ -1653,7 +1778,7 @@ function chat(n){
    const stamps=records.map(([a,v],k)=>a===''?[k,v]:null).filter(Boolean);
    foot='<div class="archivebar"><select id="archive" aria-label="跳至聊天日期"><option value="">聊天日期 ⋯</option>'+stamps.map(([k,v])=>'<option value="'+k+'">'+safe(v)+'</option>').join('')+'</select></div>'+foot;
  }
- return page(top(t+'<small>架空故事</small>','line','聊天',ic('home'),'home')+scroll(messages,'messages')+'<div class="chatbase">'+foot+'</div>','chat')
+ return page(top(t+'<small>架空故事</small>','line','聊天',ic('home'),'home')+scroll(messages+returnAction(n),'messages')+'<div class="chatbase">'+foot+'</div>','chat')
 }
 
 function noteList(){
@@ -1691,7 +1816,7 @@ function safari(){
 
 function daykey(d){return year+'-'+String(month).padStart(2,'0')+'-'+String(d).padStart(2,'0')}
 function cal(){
- const first=new Date(year,month-1,1).getDay(),size=new Date(year,month,0).getDate(),events=calendarData[daykey(day)]||[];
+ const first=new Date(year,month-1,1).getDay(),size=new Date(year,month,0).getDate(),events=[...(calendarData[daykey(day)]||[]),...returnEventRows()];
  const grid=Array.from({length:size},(_,i)=>btn('day'+(i+1),i+1,(i+1===day?'pick ':'')+(calendarData[daykey(i+1)]?'eventday':''))).join('');
  const choices=Array.from({length:Math.max(13,(year-2025)*12+month-11,(new Date().getFullYear()-2025)*12+new Date().getMonth()-10)},(_,i)=>{let d=new Date(2025,11+i,1),y=d.getFullYear(),m=d.getMonth()+1;return '<option value="'+y+'-'+m+'" '+(y===year&&m===month?'selected':'')+'>'+y+'年'+m+'月</option>'}).join('');
  return page(top('行事曆','home','主畫面','今天','today')+scroll('<div class="between"><h1 style="margin:0">'+month+'月</h1><select id="calendarMonth" aria-label="選擇月份">'+choices+'</select></div><div class="days">'+Array.from('日一二三四五六').map(s=>'<small>'+s+'</small>').join('')+'<span></span>'.repeat(first)+grid+'</div>'+sub(year+'年'+month+'月'+day+'日　星期'+'日一二三四五六'[new Date(year,month-1,day).getDay()])+ (events.map(([tm,t,a])=>btn(a,'<span>'+tm+'</span><span class="grow"><strong>'+t+'</strong></span>'+ic('next'),'entry')).join('')||'<div class="empty">沒有行程</div>')))
@@ -1776,7 +1901,7 @@ function file(n){
 }
 
 function paint(){
- const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files}[screen];
+ const v={lock,home,line,photos:gallery,loved:()=>gallery(true),notes:noteList,about,find,reset,player,calls,safari,cal,scene,files,returnInfo,returnDesk,returnAfter,returnEnding}[screen];
  let html=v?v():/^public\d+$/.test(screen)?publicEvent(+screen.slice(6)):screen.startsWith('chat')?chat(+screen.slice(4)):screen.startsWith('photo')?photo(+screen.slice(5)):screen.startsWith('note')?note(+screen.slice(4)):screen.startsWith('call')?calls(+screen.slice(4)):screen.startsWith('rec')?rec(+screen.slice(3)):/^file\d+$/.test(screen)?file(+screen.slice(4)):home();
  phone.style.setProperty('--wall',id?'var(--rabbit)':'var(--cat)');phone.classList.toggle('lamp',light);root.innerHTML=html;status();save();
  const sc=$('.scroll');
@@ -1801,6 +1926,8 @@ function change(person){stopRecording();id=person;routeAfterPhoto='photos';retur
 function act(a){
  if(!a)return;
  if(a==='base')return go('home');
+ if(a==='returnCalendar'){year=2026;month=12;day=25;return go('cal')}
+ if(a==='returnGive')return givePhone();
  if(a==='light'){light=!light;paint();return}
  if(a==='switch')return change(1-id);
  if(a==='wipe'){state=fresh();return change(0)}
